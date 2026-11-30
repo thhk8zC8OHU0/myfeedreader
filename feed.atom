@@ -2,10 +2,112 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-11-29T19:04:47.222Z</updated>
+    <updated>2026-11-30T01:19:10.682Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[『魔女の旅々』のオンラインくじが登場　「パティシエ」がテーマの新規描き下ろし＆描き起こしイラストを使用したオリジナルグッズがラインナップ]]></title>
+        <id>https://ln-news.com/articles/127263</id>
+        <link href="https://ln-news.com/articles/127263"/>
+        <updated>2026-11-30T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[GAノベル発のアニメ『魔女の旅々』より、オリジナルグッズが手に入る「TVアニ...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大電流と高速負荷応答を両立 ロームのサーバ向けDC-DCコン]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2611/30/news031.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2611/30/news031.html"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ロームは、サーバなどの産業機器や民生機器向けに、最大12A出力のMOSFETを内蔵した同期整流降圧DC-DCコンバーターIC「BD9DA00MF」を開発した。独自の高速負荷応答技術「QuiCur」を採用し、優れた負荷応答性能によってコンデンサーの容量低減や電源回路の小型化、低コスト化に貢献する。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「おじゃる丸」12月8、9日放送に氷川きよしが出演　本人役＆ヘンテコなおばあさんの魔法使い役]]></title>
+        <id>https://anime.eiga.com/news/127967/</id>
+        <link href="https://anime.eiga.com/news/127967/"/>
+        <updated>2026-11-29T23:35:00.000Z</updated>
+        <summary type="html"><![CDATA[テレビアニメ「おじゃる丸」の12月8、9日放送回に、第29シリーズのエンディングテーマを歌う氷川きよしが声の出演をすることがわかった。 12月8日放送の「ほどよいプリン」は、氷川きよし本人として...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【今週のモチベ】「Freestyle Football 2」や「WH40K: Dawn of War IV」が発売される 2026年11月30日〜12月6日]]></title>
+        <id>https://www.4gamer.net/games/954/G095479/20261129002/</id>
+        <link href="https://www.4gamer.net/games/954/G095479/20261129002/"/>
+        <updated>2026-11-29T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，5対5のオンラインサッカーゲーム「FreestyleFootball2」や，「Warhammer40,000」の世界を舞台とする，シリーズの原点回帰を掲げたRTS「DawnofWarIV」が発売される。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週の新刊情報：ファミ通文庫、HJ文庫、スニーカー文庫、講談社ラノベ文庫など]]></title>
+        <id>https://ln-news.com/articles/127330</id>
+        <link href="https://ln-news.com/articles/127330"/>
+        <updated>2026-11-29T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月30日（月）～2026年12月6日（日）に発売するライト...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年11月23日〜11月29日]]></title>
+        <id>https://www.4gamer.net/games/040/G004099/20261129005/</id>
+        <link href="https://www.4gamer.net/games/040/G004099/20261129005/"/>
+        <updated>2026-11-29T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月23日〜11月29日，4Gamerに掲載された記事は244本でした。先々週に引き続き先週も「G-STAR2026」や「WePlay2026」のレポート記事やいろいろな新作情報をお届けした4Gamerと世界のゲーム業界の1週間を非常に軽めに振り返ってみましょう。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[手頃な価格でプロ仕様の信頼性！ 最初の1枚に選ぶべきSDカード「Lexar Professional SILVER」]]></title>
+        <id>https://gadget.phileweb.com/?p=138082</id>
+        <link href="https://gadget.phileweb.com/post-138082/"/>
+        <updated>2026-11-29T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[最初に選ぶSDカードとして、おすすめしたいのが「Lexar Professional SILVER SDXC UHS-I Card」。導入しやすい手頃な価格と優れたパフォーマンスを兼ね備えた、SDXCメモリーカードの代表選手だ。 メモリーカードはもはや「カメラの重要なパーツの一部」と言っていい。本製 […]]]></summary>
+        <author>
+            <name>桃井 一至</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『捨てられ社畜、古代の宇宙戦艦を手に入れたので自由気ままな傭兵に転職、無双する！』のコミカライズ連載が開始]]></title>
+        <id>https://ln-news.com/articles/127313</id>
+        <link href="https://ln-news.com/articles/127313"/>
+        <updated>2026-11-29T21:00:00.000Z</updated>
+        <summary type="html"><![CDATA[モンスター文庫刊『捨てられ社畜、古代の宇宙戦艦を手に入れたので自由気ままな傭...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【事件】「お兄さん、おっパブ行かん」客引き容疑で女を逮捕 広島中央署]]></title>
+        <id>http://www.2nn.jp/dqnplus/1795985220/</id>
+        <link href="http://www.2nn.jp/dqnplus/1795985220/"/>
+        <updated>2026-11-29T20:47:00.000Z</updated>
+        <summary type="html"><![CDATA[2026/11/25
+広島中央署と広島県警繁華街・歓楽街総合対策推進本部は24日、広島市中区の無職の女(65)を県迷惑防止条例違反(客引き)の疑いで逮捕した。逮捕容疑は、5月8日午後11時15分ごろ、中区銀山町の路上で、取り...
+https://egg.5ch.io/test/read.cgi/dqnplus/1795985220/]]></summary>
+        <author>
+            <name>朝一から閉店までφ ★</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[徳島市の高速道路で乗用車と歩行者が衝突 高齢男性が死亡(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/98a715b2bac8f49491427fdeeb6fb80da08da4b8?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/98a715b2bac8f49491427fdeeb6fb80da08da4b8?source=rss"/>
+        <updated>2026-11-29T20:37:44.000Z</updated>
+        <summary type="html"><![CDATA[徳島市で３０日、高速道路上を歩いていた高齢男性と乗用車が衝突する事故があり、男性はその後死亡しました。無免許の高校生が運転する原付と車衝突 意識不明の重体 現場は信号のない交差点 奈良・王寺町 ３０日]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[「餓狼伝説 City of the Wolves」のシーズン4「RISE OF THE ECLIPSE」が2027年1月に開幕へ。世界大会「SWC 2027」は日本で開催決定]]></title>
         <id>https://www.4gamer.net/games/649/G064915/20261130001/</id>
@@ -18093,154 +18195,6 @@ https://egg.5ch.io/test/read.cgi/dqnplus/1793524951/]]></summary>
         <updated>2026-10-31T13:54:50.000Z</updated>
         <author>
             <name>【子ライオン】みにら日記‐MINIRA‐Diary‐</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[フランスの国民的作家の人生と少年時代を描くシルバン・ショメ最新作「マルセル＆ムッシュ・パニョル」本編映像]]></title>
-        <id>https://anime.eiga.com/news/127719/</id>
-        <link href="https://anime.eiga.com/news/127719/"/>
-        <updated>2026-10-31T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[「ベルヴィル・ランデブー」(2002)、「イリュージョニスト」(10)を手掛けたシルバン・ショメ監督最新作「マルセル＆ムッシュ・パニョル」(25)が11月6日から公開される。7分間の冒頭映像（h...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[徳島・阿波市の住宅火災で1人の遺体発見　住人の91歳・1人暮らしの女性と連絡取れず(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/827e2b535e78d84ec9091bb2f8328e8e6989d14e?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/827e2b535e78d84ec9091bb2f8328e8e6989d14e?source=rss"/>
-        <updated>2026-10-31T12:44:21.000Z</updated>
-        <summary type="html"><![CDATA[３１日夜、徳島県阿波市の住宅で火事があり、焼け跡から１人の遺体が見つかりました。この家に住む９１歳の女性と連絡が取れておらず、警察が身元の特定を進めています。「ハロウィーンのあとが気になる」大阪のメイ]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[七瀬つむぎの初写真集「つむぎ」発売中　上坂すみれが帯にコメント「まぶしくて、清洌で、変幻自在で…」]]></title>
-        <id>https://anime.eiga.com/news/127744/</id>
-        <link href="https://anime.eiga.com/news/127744/"/>
-        <updated>2026-10-31T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[スマホ向けゲーム「学園アイドルマスター」有村麻央役で知られる声優・七瀬つむぎの初写真集「つむぎ」が、10月30日に発売された。価格は3960円（税込）。 同書には、2026年の春に膝下まで伸ばし...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[最近、ごはんへのこだわりが強いもちとはなです笑]]></title>
-        <id>https://www.youtube.com/watch?v=dzVtOcQGH9w</id>
-        <link href="https://www.youtube.com/watch?v=dzVtOcQGH9w"/>
-        <updated>2026-10-31T11:01:22.000Z</updated>
-        <author>
-            <name>もちまる日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[東京ドームシティで「超かぐや姫！」コラボイベント開催　劇中曲がアトラクションを彩り、「ツクヨミ」AR体験も]]></title>
-        <id>https://anime.eiga.com/news/127755/</id>
-        <link href="https://anime.eiga.com/news/127755/"/>
-        <updated>2026-10-31T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[「超かぐや姫！」と東京ドームシティによるコラボレーションイベント「超かぐや姫！×東京ドームシティ～MEMORIAL WONDER LAND～」が、11月27日～2027年1月3日に開催されること...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「ハロウィーンのあとが気になる」大阪のメインストリート・御堂筋をきれいに　ロータリークラブのメンバーら約７０人が清掃活動(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/08dfc53c33bb8723ac25f4df90745e845dbd1201?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/08dfc53c33bb8723ac25f4df90745e845dbd1201?source=rss"/>
-        <updated>2026-10-31T10:53:59.000Z</updated>
-        <summary type="html"><![CDATA[大阪のメインストリート・「御堂筋」をきれいにしようと、ロータリークラブのメンバーが清掃活動を実施しました。トップは70％・ワーストは10％未満 自転車ヘルメット着用率に大きな地域差 ぞれぞれの背景と原]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ゲリラちびみちゅ！]]></title>
-        <id>https://www.youtube.com/watch?v=4lmWahvTeiE</id>
-        <link href="https://www.youtube.com/watch?v=4lmWahvTeiE"/>
-        <updated>2026-10-31T10:09:51.000Z</updated>
-        <author>
-            <name>でえだらもっち!!</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「芥見下々『呪術廻戦』完結展」でスピンオフ「呪術廻戦 ≡」を追加展示　ネームなど公開]]></title>
-        <id>https://anime.eiga.com/news/127733/</id>
-        <link href="https://anime.eiga.com/news/127733/"/>
-        <updated>2026-10-31T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[12月25日～2027年1月25日に東京・新宿住友ビル 三角広場で開催される「芥見下々『呪術廻戦』完結展」（新宿会場）の、追加展示エリア「領域之 ≡（モジュロ）」の概要が発表された。 芥見下々氏...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アニメ『弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった』第5話「弱気な悪役と強気なヒロイン」のあらすじ＆先行カット解禁]]></title>
-        <id>https://ln-news.com/articles/127087</id>
-        <link href="https://ln-news.com/articles/127087"/>
-        <updated>2026-10-31T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[ビーズログ文庫発のアニメ『弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってし...]]></summary>
-        <author>
-            <name>ラノベニュースオンライン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【米中間選挙2026】 トランプ氏は不正投票が「横行」と主張　だが証拠によると極めて珍しい]]></title>
-        <id>https://www.bbc.com/japanese/articles/cmde85n8pngdo#0</id>
-        <link href="https://www.bbc.com/japanese/articles/cmde85n8pngdo?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-10-31T09:44:57.000Z</updated>
-        <summary type="html"><![CDATA[アメリカの中間選挙を前にトランプ大統領は、郵便投票や、投票権をもたない非市民の投票によって、不正が「横行」していると主張している。しかし、研究では、そうしたことは実際には極めて珍しいとされる。BBCヴェリファイ（検証チーム）は、関連する証拠を検証した。]]></summary>
-        <author>
-            <name>BBC Japanese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[大阪・泉佐野市で「赤ちゃんポスト」の理解深めるシンポジウム　熊本・慈恵病院の院長らも登壇(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/9e27466222d85002931653a0c636da5fd9afe745?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/9e27466222d85002931653a0c636da5fd9afe745?source=rss"/>
-        <updated>2026-10-31T09:41:30.000Z</updated>
-        <summary type="html"><![CDATA[大阪府泉佐野市で開かれたシンポジウムに「赤ちゃんポスト」設置の先行例である熊本の病院長らが登壇し、妊産婦への理解を呼びかけました。「非常に経過も順調」ｉＰＳ細胞由来の再生医療製品アムシェプリ １例目の]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ポーランド憲法裁に治安部隊が出動、政府と裁判所トップの対立激化]]></title>
-        <id>https://www.bbc.com/japanese/articles/cj20v22qyxyqo#0</id>
-        <link href="https://www.bbc.com/japanese/articles/cj20v22qyxyqo?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-10-31T09:24:14.000Z</updated>
-        <summary type="html"><![CDATA[ポーランドの警察は30日、憲法裁判所に治安部隊を配備した。同国では、ドナルド・トゥスク首相率いる親欧派政権と、右派「法と正義」（PiS）の前政権が任命した憲法裁トップの対立が激化しているが、政府がトップ判事2人を停職処分とし、刑事訴追に踏み切ったことで事態が加速した。]]></summary>
-        <author>
-            <name>BBC Japanese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【米中間選挙2026】11月3日にアメリカで中間選挙　勝敗はどこで決まるのか]]></title>
-        <id>https://www.bbc.com/japanese/articles/cmvgxvgrk9w1o#0</id>
-        <link href="https://www.bbc.com/japanese/articles/cmvgxvgrk9w1o?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-10-31T09:05:06.000Z</updated>
-        <summary type="html"><![CDATA[アメリカ国民は11月3日に投票所へ向かい、ドナルド・トランプ大統領の残る任期がどのように展開するかを決定する。主要な世論調査、選挙戦、そして争点について分析する。]]></summary>
-        <author>
-            <name>BBC Japanese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[11月の「日曜アニメ劇場」は「幻魔大戦」「攻殻機動隊」「イノセンス」「装甲騎兵ボトムズ ペールゼン・ファイルズ」]]></title>
-        <id>https://anime.eiga.com/news/127758/</id>
-        <link href="https://anime.eiga.com/news/127758/"/>
-        <updated>2026-10-31T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[BS12トゥエルビで毎週日曜午後7時から放送中の「日曜アニメ劇場」にて、11月1日から以下の作品が放送される。11月1日 「幻魔大戦」（1983／りんたろう監督）11月8日 「GHOST IN ...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『不遇な前世を持つ辺境伯家三男は、家族と優しさで異世界を救済する』のコミカライズ連載が開始]]></title>
-        <id>https://ln-news.com/articles/127060</id>
-        <link href="https://ln-news.com/articles/127060"/>
-        <updated>2026-10-31T08:30:00.000Z</updated>
-        <summary type="html"><![CDATA[ツギクルブックス刊『不遇な前世を持つ辺境伯家三男は、家族と優しさで異世界を救...]]></summary>
-        <author>
-            <name>ラノベニュースオンライン</name>
         </author>
     </entry>
 </feed>
