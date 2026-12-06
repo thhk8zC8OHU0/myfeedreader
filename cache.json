@@ -2244,26 +2244,6 @@
           "wordCount": 8178,
           "title": "復讐の果てに待つ運命のADV「LunaReverse（ルナリバース）」発表。「終遠のヴィルシュ」の中山智美氏らがシナリオを担当",
           "imageUrl": "https://www.4gamer.net/games/056/G105632/20261106044/SS/001.png"
-        },
-        {
-          "id": "https://www.4gamer.net/games/055/G105594/20261106002/",
-          "author": null,
-          "description": "ヒューネックスは本日（2026年11月7日），「アルカナ・ファミリア幽霊船の魔術師」のPC/NintendoSwitch版を2027年にリリースすると発表した。本作は，2012年のPSP作品を移植し，CGをフルHD化したものだ。幽霊船を巡る物語が，コミック風の演出で描かれる。",
-          "link": "https://www.4gamer.net/games/055/G105594/20261106002/",
-          "publishedOn": "2026-11-07T08:00:00.000Z",
-          "wordCount": 825,
-          "title": "PC/Switch版「アルカナ・ファミリア 幽霊船の魔術師」が2027年発売へ。さらちよみ氏が手掛けるイベントCGがフルHD化",
-          "imageUrl": "https://www.4gamer.net/games/055/G105594/20261106002/SS/002.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/199/G019924/20261106033/",
-          "author": null,
-          "description": "スクウェア・エニックスは，10月31日と11月1日にMMORPG「ファイナルファンタジーXIV」のリアルイベント，「FFXIVファンフェスティバル2026in東京」を開催した。LIVEQ＆Aや直樹の部屋，そしてTHEPRIMALSのライブまで熱いステージが目白押しだったDAY2の模様をレポートしよう。",
-          "link": "https://www.4gamer.net/games/199/G019924/20261106033/",
-          "publishedOn": "2026-11-07T00:00:00.000Z",
-          "wordCount": 10101,
-          "title": "吉田氏とのバトル（？）に注目のLIVE Q＆Aから，THE PRIMALSのライブまで，熱い展開が目白押しの「FFXIV ファンフェスティバル 2026 in 東京」DAY2のレポートをお届け",
-          "imageUrl": "https://www.4gamer.net/games/199/G019924/20261106033/SS/001.jpg"
         }
       ]
     },
@@ -2272,6 +2252,36 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/c8010efbd2228963596414fa5a1034e44c3bbcd4?source=rss",
+          "author": null,
+          "description": "神戸市須磨区の交差点で、車で男性と衝突し死亡させ現場を立ち去った疑いで、兵庫県警は４０歳の会社役員の男を逮捕しました。神戸ポートライナーで分岐故障 7日は北埠頭方面へ代替バスが運行 警察によりますと、",
+          "link": "https://news.yahoo.co.jp/articles/c8010efbd2228963596414fa5a1034e44c3bbcd4?source=rss",
+          "publishedOn": "2026-12-06T19:09:08.000Z",
+          "wordCount": 1662,
+          "title": "【速報】「事故起こした認識ない」死亡ひき逃げ事件で40歳会社役員の男逮捕　神戸・須磨区(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00084003-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/b213369258befc7d0d4b75abc517d5924af0a4c9?source=rss",
+          "author": null,
+          "description": "自家用車で不特定の旅客の需要に応じ有償で運送させたとして、兵庫県警は６日、パキスタン国籍の男を逮捕しました。ひき逃げ事件 衝突後に車から降りて確認も救護せずか 53歳男性死亡 神戸・須磨区 兵庫県警が",
+          "link": "https://news.yahoo.co.jp/articles/b213369258befc7d0d4b75abc517d5924af0a4c9?source=rss",
+          "publishedOn": "2026-12-06T16:06:35.000Z",
+          "wordCount": 1681,
+          "title": "有償で旅客の求めに応じ運送か　パキスタン国籍の男逮捕　兵庫県警(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00084002-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/ce8e39df2a9eaa4bbf46a0f7fd07c615255502b0?source=rss",
+          "author": null,
+          "description": "神戸市のポートアイランド線（ポートライナー）では分岐器の故障により、７日午前５時半から北埠頭（きたふとう）駅方面へは代替バスが運行します。衝突後に車から降りて確認も救護せずか ひき逃げ事件で男性死亡",
+          "link": "https://news.yahoo.co.jp/articles/ce8e39df2a9eaa4bbf46a0f7fd07c615255502b0?source=rss",
+          "publishedOn": "2026-12-06T13:22:23.000Z",
+          "wordCount": 1674,
+          "title": "神戸ポートライナーで分岐故障　7日は北埠頭方面へ代替バスが運行(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00084001-asahibcv-000-2-view.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/4c48612dbd3c0f322e99ab257d1691921abcfb46?source=rss",
           "author": null,
@@ -7301,36 +7311,6 @@
           "wordCount": 1640,
           "title": "「優しい気持ちで見守って」　早産や低体重で生まれた‶リトルベビー“の成長伝える写真展　大阪市(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00083473-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/59ecb044b75b92018c0467f0b1181a76b53c0740?source=rss",
-          "author": null,
-          "description": "立冬の７日、京都では冬の味覚「千枚漬」の漬け込み作業が本格化しています。 京都市左京区にある漬物会社「大安」の本店では、職人たちが「かんな」で京野菜の「聖護院かぶら」を薄く切り、樽に敷き詰めていきます",
-          "link": "https://news.yahoo.co.jp/articles/59ecb044b75b92018c0467f0b1181a76b53c0740?source=rss",
-          "publishedOn": "2026-11-07T03:16:46.000Z",
-          "wordCount": 1646,
-          "title": "京都特有の底冷え始まる時期に作業本格化　冬の味覚「千枚漬」の漬け込み　きょう立冬(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00083469-asahibcv-000-2-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/a3a0d0369a05abbcc3f6e40cbfe50dcd807ec9db?source=rss",
-          "author": null,
-          "description": "北欧のグルメや雑貨を集めたイベントが、大阪梅田の百貨店で開催されています。 阪神梅田本店で開かれている「北欧フェア」には、期間中約５０店舗が出店しています。【岩本計介ニュースの現場から】「飛行場でも作",
-          "link": "https://news.yahoo.co.jp/articles/a3a0d0369a05abbcc3f6e40cbfe50dcd807ec9db?source=rss",
-          "publishedOn": "2026-11-07T03:15:33.000Z",
-          "wordCount": 1657,
-          "title": "限定のシナモンロールが人気！　「北欧フェア」に雑貨やグルメが集結　阪神梅田本店　(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00083470-asahibcv-000-2-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/4ca6f62b03880f70b1e5f5bcf20e97b917e2da2d?source=rss",
-          "author": null,
-          "description": "夜は美しいイルミネーションが冬の風物詩となっている大阪の大動脈・御堂筋は来年、完成９０周年を迎えます。その記念イベントや御堂筋の由来に、岩本計介アナウンサーが迫りました。そして、将来像としてフランス・",
-          "link": "https://news.yahoo.co.jp/articles/4ca6f62b03880f70b1e5f5bcf20e97b917e2da2d?source=rss",
-          "publishedOn": "2026-11-07T03:02:00.000Z",
-          "wordCount": 1820,
-          "title": "大阪・御堂筋の将来像はパリのシャンゼリゼ通り！　来年90周年を前に魅力高めるイベント　「パン食い競争」も　御堂筋の名前の由来も調査(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00083471-asahibcv-000-1-thumb.jpg?exp=10800"
         }
       ]
     },
@@ -9208,56 +9188,6 @@
           "wordCount": 1755,
           "title": "イスラエル大統領、野党指導者アイゼンコット氏に組閣要請",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/1ff8/live/d9aea170-daf1-11f1-a701-fddedf244c16.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/c92033jxgmm6o#0",
-          "author": null,
-          "description": "南米パラグアイの上院は6日、サンティアゴ・ペニャ大統領の弾劾罷免を可決した。大統領は自宅軟禁下に置かれた。ペドロ・アリアナ副大統領が暫定大統領に就任した。大手デジタル銀行「ウエノバンク」が破綻し、取り付け騒ぎが起きたことへの関与を問われ、議会に罷免された。",
-          "link": "https://www.bbc.com/japanese/articles/c92033jxgmm6o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-07T06:52:22.000Z",
-          "wordCount": 1735,
-          "title": "パラグアイ大統領を弾劾罷免、自宅軟禁に　デジタル銀行破綻で",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/4792/live/ca5fa8c0-da58-11f1-93e1-3b657b665bcf.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/c6lyeee3lpn3o#0",
-          "author": null,
-          "description": "人工知能（AI）をめぐる、いわゆるゴールドラッシュは終わりを迎えつつあるのか。それとも、これは単に現実に立ち返っているだけなのか。",
-          "link": "https://www.bbc.com/japanese/articles/c6lyeee3lpn3o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-07T06:31:56.000Z",
-          "wordCount": 1818,
-          "title": "【米中間選挙 2026】 AI関連株の急落、なぜ起きたのか",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/f055/live/19529fe0-d9fb-11f1-93e1-3b657b665bcf.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/cj62yye5krz3o#0",
-          "author": null,
-          "description": "アメリカのドナルド・トランプ大統領は6日、スティーヴン・ミラー大統領次席補佐官（41）を新しく大統領首席補佐官に任命した。ミラー氏は、トランプ政権で強硬な移民政策を打ち出してきたことで知られる。トランプ氏率いる共和党は、3日投開票の中間選挙で歴史的敗北を喫した。これを受けて、前任スージー・ワイルズ首席補佐官（69）が辞表を提出した。",
-          "link": "https://www.bbc.com/japanese/articles/cj62yye5krz3o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-07T04:20:48.000Z",
-          "wordCount": 1879,
-          "title": "トランプ氏、首席補佐官に強硬派ミラー氏任命　中間選挙の歴史的敗北受け人事刷新",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/5751/live/463b6050-da19-11f1-bba7-b50f1faa7672.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/c8e364xewn5ko#0",
-          "author": null,
-          "description": "この1カ月、ヨーロッパ各地で若者主導のデモが相次いだ。デモの共通項は何なのか。",
-          "link": "https://www.bbc.com/japanese/articles/c8e364xewn5ko?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-07T02:53:46.000Z",
-          "wordCount": 1834,
-          "title": "【解説】抗議活動で勢いづく欧州の若者たち、何で結びついているのか",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/64cf/live/0f06e8c0-d2e9-11f1-b441-2b33b063138f.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/c6vg005njxzro#0",
-          "author": null,
-          "description": "イギリス王室ハリー王子の妻、メガン妃の父親が6日、児童性的虐待の画像を所持していた疑いで逮捕・訴追され、フロリダ州の裁判所に出廷した。米司法省とカリフォルニア州中部の連邦検察局は同日、フロリダ州在住のトーマス・マークル被告（82）を、児童ポルノ画像を所持していた罪1件で訴追したと発表した。",
-          "link": "https://www.bbc.com/japanese/articles/c6vg005njxzro?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-07T02:12:37.000Z",
-          "wordCount": 1831,
-          "title": "英メガン妃の父、児童性的虐待の画像所持で訴追され出廷",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/7ee4/live/9c7c73d0-da1b-11f1-bba7-b50f1faa7672.jpg"
         }
       ]
     },
@@ -11321,6 +11251,26 @@
       "siteUrl": "http://www.2nn.jp/dqnplus/",
       "articles": [
         {
+          "id": "http://www.2nn.jp/dqnplus/1796565713/",
+          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
+          "description": "毎年1000人が亡くなる低体温症「コタツに入りっぱなし」が引き金に…?深部体温《生死のライン》を専門家が解説週刊現代\n低体温症の約8割が「屋内」で発症している\n「『冷えは万病のもと』と言いますが、体を冷やすと...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796565713/",
+          "link": "http://www.2nn.jp/dqnplus/1796565713/",
+          "publishedOn": "2026-12-06T14:01:53.000Z",
+          "wordCount": 1552,
+          "title": "【こたつ記事】毎年1000人が亡くなる低体温症「コタツに入りっぱなし」が引き金に…?深部体温《生死のライン》を専門家が解説",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796565713.jpg"
+        },
+        {
+          "id": "http://www.2nn.jp/dqnplus/1796565409/",
+          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
+          "description": "英機内で泥酔し下半身露出の女性実刑判決トイレ使用要求し「ここで小便してやる」2026/12/06\nタイムズ・オブ・インディア(日本語版)\nフロリダ行きの航空機内で泥酔し、下半身を露出したとして敗北役10カ月前の刑罰を...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796565409/",
+          "link": "http://www.2nn.jp/dqnplus/1796565409/",
+          "publishedOn": "2026-12-06T13:56:49.000Z",
+          "wordCount": 1555,
+          "title": "英機内で泥酔し英機内で泥酔し下半身露出の女性に実刑判決 トイレ使用要求し「ここで小便してやる」",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796565409.jpg"
+        },
+        {
           "id": "http://www.2nn.jp/dqnplus/1796546503/",
           "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
           "description": "アルミサッシ盗んだ疑いで74歳男逮捕　群馬県警吾妻署\n事件・事故 地域の話題\n公開:2026/12/1 17:30\n群馬県警吾妻署は30日、窃盗の疑いで、住所不定、無職の男(74)を逮捕した。逮捕容疑は8月20日午前9時半ごろ、東吾...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796546503/",
@@ -13338,6 +13288,36 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/127984/",
+          "author": null,
+          "description": "川栄李奈が主演を務めるドラマ「わたしたちは無痛恋愛がしたい」が、2027年1月31日からPrimeVideoで独占配信されることがわかった。 原作は、「このマンガがすごい！2023」オンナ編第1...",
+          "link": "https://anime.eiga.com/news/127984/",
+          "publishedOn": "2026-12-06T13:00:00.000Z",
+          "wordCount": 719,
+          "title": "川栄李奈主演「わたしたちは無痛恋愛がしたい」1月31日からPrimeVideoで配信　“痛みのない”恋愛、人間関係って本当にあるの？",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/127946/",
+          "author": null,
+          "description": "シリーズ累計発行部数3000万部を超え、今でも圧倒的人気を誇る「カイジ」の7年ぶり4作目となる映画「カイジ 人生リベンジゲーム」の本予告（https://youtu.be/3mNGGgIRryI...",
+          "link": "https://anime.eiga.com/news/127946/",
+          "publishedOn": "2026-12-06T12:00:00.000Z",
+          "wordCount": 759,
+          "title": "ゲームの全貌が明らかに――「カイジ 人生リベンジゲーム」本予告＆本ポスター公開　生瀬勝久＆光石研続投、新キャストも",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128018/",
           "author": null,
@@ -16382,21 +16362,6 @@
             "length": ""
           },
           "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127804/",
-          "author": null,
-          "description": "テレビアニメ「僕の心のヤバイやつ」の第3期が2027年4月より放送されることが決まり、ティザービジュアルとティザーPV（https://youtu.be/_D0hm_akpFw）が公開された。 ...",
-          "link": "https://anime.eiga.com/news/127804/",
-          "publishedOn": "2026-11-07T03:00:00.000Z",
-          "wordCount": 853,
-          "title": "「僕の心のヤバイやつ」第3期は27年4月放送開始　“新たな関係性”に期待高まるティザービジュアル＆PV公開",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
         }
       ]
     },
@@ -18794,46 +18759,6 @@
           "wordCount": 313,
           "title": "『とある科学の超電磁砲』×アパレルブランド「arti-mate」のオリジナルアパレルが登場　アニメイト通販にて事前予約受付を開始",
           "imageUrl": "https://assets.ln-news.com/images/medias/5b4f76c3b712499ba29d201a51f1220b.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127126",
-          "author": null,
-          "description": "スニーカー文庫発のアニメ『涼宮ハルヒの憂鬱』の放送20周年を記念したイベント...",
-          "link": "https://ln-news.com/articles/127126",
-          "publishedOn": "2026-11-07T07:00:00.000Z",
-          "wordCount": 238,
-          "title": "イベント「SOS展〜世界を大いに盛り上げた涼宮ハルヒの展〜」大阪での巡回展があべのand3階 ラクバスホールにて開催決定",
-          "imageUrl": "https://assets.ln-news.com/images/medias/2ed995e8d82f49cbbc87273297d434de.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127147",
-          "author": null,
-          "description": "発売されたばかりのライトノベルから面白い作品を発信していくラノベニュー...",
-          "link": "https://ln-news.com/articles/127147",
-          "publishedOn": "2026-11-07T05:30:00.000Z",
-          "wordCount": 275,
-          "title": "ラノベニュースオンラインアワード2026年9月刊の投票アンケート結果を発表",
-          "imageUrl": "https://assets.ln-news.com/images/medias/e33c95597b6a453497bfd5c337d639b1.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127157",
-          "author": null,
-          "description": "電撃文庫発のアニメ『ソードアート・オンライン』シリーズの劇場3作品の無料一挙...",
-          "link": "https://ln-news.com/articles/127157",
-          "publishedOn": "2026-11-07T04:00:00.000Z",
-          "wordCount": 269,
-          "title": "アニメ『ソードアート・オンライン』劇場版3作品の無料一挙配信がクリア記念日である本日11月7日に実施",
-          "imageUrl": "https://assets.ln-news.com/images/medias/34c114140f2c46c599a5a0e353293e91.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127139",
-          "author": null,
-          "description": "2026年11月5日に発売されたベリーズファンタジー11月刊行のラインナップ...",
-          "link": "https://ln-news.com/articles/127139",
-          "publishedOn": "2026-11-07T01:00:00.000Z",
-          "wordCount": 258,
-          "title": "ベリーズファンタジー2026年11月刊行のラインナップをご紹介。『双子王子の継母になりまして5』『未練なんてありませんが？』など7冊",
-          "imageUrl": "https://assets.ln-news.com/images/medias/e8c398aa0c31413d8b9c922f49eebe8d.jpg"
         }
       ]
     },
@@ -19086,6 +19011,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8dQYBMH_mW_gXlSIusty7g",
       "siteUrl": "https://www.youtube.com/channel/UC8dQYBMH_mW_gXlSIusty7g",
       "articles": [
+        {
+          "id": "https://www.youtube.com/shorts/KZgLegPmfKE",
+          "author": null,
+          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+          "link": "https://www.youtube.com/shorts/KZgLegPmfKE",
+          "publishedOn": "2026-12-06T12:53:18.000Z",
+          "wordCount": 3419,
+          "title": "【狩りの瞬間】ハスキーの狩りに入る瞬間が凄すぎる #シベリアンハスキー #柴犬 #shorts",
+          "imageUrl": "https://i.ytimg.com/vi/KZgLegPmfKE/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLBgMpsoPj_8jlOdtA6zJ3-gX4SrMA"
+        },
         {
           "id": "https://www.youtube.com/watch?v=0jnioF6hohI",
           "author": null,
@@ -19685,6 +19620,16 @@
       "siteUrl": "https://logipara.com",
       "articles": [
         {
+          "id": "https://logipara.com/?p=13775",
+          "author": "watanabe@logipara.com",
+          "description": "AIに任せたいのは出欠返信ではなく、仕事。",
+          "link": "https://logipara.com/diary-text/2026-12-07/",
+          "publishedOn": "2026-12-06T13:45:19.000Z",
+          "wordCount": 2743,
+          "title": "AIにお任せ",
+          "imageUrl": "https://logipara.com/wp/wp-content/uploads/2026/12/image-5.png"
+        },
+        {
           "id": "https://logipara.com/?p=13772",
           "author": "watanabe@logipara.com",
           "description": "「終活セミナーと、人形供養祭って、両立するんだ」と知らされた冬の朝。",
@@ -20096,16 +20041,6 @@
           "wordCount": 3124,
           "title": "【 #モンハンNow  お悩みあるある】 「フィールドに狩猟したいモンスターがいない！」 とお困りの方必見👀",
           "imageUrl": "https://i.ytimg.com/vi/1tiTB-XEQ-w/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCSOq3mR_bHd0i9FYJErX5BR8oYrQ"
-        },
-        {
-          "id": "https://www.youtube.com/shorts/-i4yMDKlVW8",
-          "author": null,
-          "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-          "link": "https://www.youtube.com/shorts/-i4yMDKlVW8",
-          "publishedOn": "2026-11-07T01:15:26.000Z",
-          "wordCount": 3068,
-          "title": "#アマツマガツチ #モンハンNowカーニバル大阪",
-          "imageUrl": "https://i.ytimg.com/eb/vi/-i4yMDKlVW8/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCDV_1ZpVbzh2zhgCl3iOhdWg1oGg&usqp=CCA"
         }
       ]
     }
