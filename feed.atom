@@ -2,10 +2,110 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-06T20:01:47.898Z</updated>
+    <updated>2026-12-07T01:52:19.858Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[『スレイヤーズ』のオンラインくじが登場　豪華イラストレーター陣とのコラボイラストを使用したオリジナルグッズがラインナップ]]></title>
+        <id>https://ln-news.com/articles/127063</id>
+        <link href="https://ln-news.com/articles/127063"/>
+        <updated>2026-12-07T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ファンタジア文庫刊『スレイヤーズ』より、オリジナルグッズが手に入る「【KAD...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【移転オープン】海老名にあった人気博多ラーメンのお店「うまい軒」が厚木に移転だって！工事の様子を見てきた♪]]></title>
+        <id>https://atsugi-lab.com/?p=63823</id>
+        <link href="https://atsugi-lab.com/news-umaiken-atsugi-2026/"/>
+        <updated>2026-12-07T00:58:52.000Z</updated>
+        <summary type="html"><![CDATA[寒くなってくると、熱～いラーメンが食べたくなるふみえ＠あつらぼです！ 今回はラーメン店の移転オープン情報が入ってきました♪ 22年間海老名で営業していた博多ラーメン店「うまい軒」が、2026年7月26日に移転のため閉店しましたが、 その移転…]]></summary>
+        <author>
+            <name>fumie</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【速報】「海遊館のスターになってほしい」ラッコの一般公開始まる　大阪・海遊館(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/d4d8511b00a1847d7091442371b4442960b38bb8?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/d4d8511b00a1847d7091442371b4442960b38bb8?source=rss"/>
+        <updated>2026-12-07T00:23:44.000Z</updated>
+        <summary type="html"><![CDATA[アメリカのアラスカ州の海岸で保護され大阪の海遊館にやってきた４頭のラッコが７日から一般公開されます。接客を担当するのは「分身ロボット」 出発点は“心を運びたい” 東京・日本橋のカフェから京都に広がる新]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[端部連結で組み込みやすい表面実装DIPスイッチ]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/07/news034.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/07/news034.html"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[リテルヒューズジャパンは、表面実装DIPスイッチ「C＆K SDEシリーズ」を発表した。モジュール式の端部連結構造により、プリント基板を再設計することなく極数を拡張できる。上面テープシール構造を採用し、自動実装や洗浄工程にも対応する。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【今週のモチベ】「レイトン教授と蒸気の新世界」や「ガンズ・オブ・エスカトン」が発売される 2026年12月7日〜12月13日]]></title>
+        <id>https://www.4gamer.net/games/998/G099824/20261206015/</id>
+        <link href="https://www.4gamer.net/games/998/G099824/20261206015/"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[「え？あれって今週発売だったの!?」となりがちな人のための週刊連載「今週のモチベ」。今週は，蒸気機関で急速な発展を遂げた町を舞台とする「レイトン教授と最後の時間旅行」や，終末の19世紀アメリカ西部を舞台とするソウルライクFPS「ガンズ・オブ・エスカトン」が発売される。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ひらやすみ」星野源のOPテーマ流れるメインPV公開　キャラクターボイス一挙披露]]></title>
+        <id>https://anime.eiga.com/news/128017/</id>
+        <link href="https://anime.eiga.com/news/128017/"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[真造圭伍氏の漫画をテレビアニメ化する「ひらやすみ」が2027年1月9日から放送されることが決まり、星野源が書き下ろしたオープニングテーマ（楽曲タイトルは未発表）を使用したメインPV（https:...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週の新刊情報：アルファポリス、電撃文庫、カドカワBOOKS、ツギクルブックスなど]]></title>
+        <id>https://ln-news.com/articles/127405</id>
+        <link href="https://ln-news.com/articles/127405"/>
+        <updated>2026-12-06T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月7日（月）～2026年12月13日（日）に発売するライト...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年11月30日〜12月6日]]></title>
+        <id>https://www.4gamer.net/games/040/G004099/20261206017/</id>
+        <link href="https://www.4gamer.net/games/040/G004099/20261206017/"/>
+        <updated>2026-12-06T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月30日〜12月6日，4Gamerに掲載された記事は339本でした。台湾ではインディーイベントの「G-EIGHT2026」が，そして韓国ではサブカルイベントの「AnimexGameFestival2026」が開催され，大忙しもいいところだった4Gamerと世界のゲーム業界の1週間を振り返りましょう。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『結婚するとは言っていません ～元英雄のスパダリ男装騎士、前世から騎士団長に愛されています～』のコミカライズ連載が開始]]></title>
+        <id>https://ln-news.com/articles/127360</id>
+        <link href="https://ln-news.com/articles/127360"/>
+        <updated>2026-12-06T21:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mノベルスf刊『結婚するとは言っていません ～元英雄のスパダリ男装騎士、前世...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【速報】大型トラック事故で運転手意識なし　神戸・兵庫区の国道2号　柳原インター入り口で通行止めも(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/8a5b936216380652b0f7316057a10af4dc7ece5c?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/8a5b936216380652b0f7316057a10af4dc7ece5c?source=rss"/>
+        <updated>2026-12-06T20:56:59.000Z</updated>
+        <summary type="html"><![CDATA[兵庫県警によりますと、７日午前４時ごろ、神戸市兵庫区の国道２号（浜手幹線）の浜崎通交差点で大型トラックが橋脚などに衝突したとみられ、運転手の５０歳くらいの男性が意識がない状態で病院に搬送されたというこ]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【速報】「事故起こした認識ない」死亡ひき逃げ事件で40歳会社役員の男逮捕　神戸・須磨区(ABCニュース)]]></title>
         <id>https://news.yahoo.co.jp/articles/c8010efbd2228963596414fa5a1034e44c3bbcd4?source=rss</id>
@@ -19004,157 +19104,6 @@ https://egg.5ch.io/test/read.cgi/dqnplus/1794087484/]]></summary>
         <summary type="html"><![CDATA[７日夜、兵庫県淡路市の神戸淡路鳴門自動車道で、大阪から高知に向かっていた高速バスが炎上しました。 運転手と乗客、合わせて２２人にけがはありません。劇場の控室で不審火 放火の可能性も視野に捜査 兵庫・明]]></summary>
         <author>
             <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「大阪維新の会」新代表に吉村洋文氏　２０２０年から3期連続　「大阪都構想は絶対にプラス」と意気込み語る(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/480f3da284d0ae56a17bd790dac12e4cec6c839d?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/480f3da284d0ae56a17bd790dac12e4cec6c839d?source=rss"/>
-        <updated>2026-11-07T13:13:56.000Z</updated>
-        <summary type="html"><![CDATA[「大阪維新の会」は７日、吉村洋文氏を新代表に選出しました。 ２０２０年から３期続けて代表を務めることになった吉村氏は、「大阪都構想は絶対にプラスになる」と都構想の実現へ意欲を見せました。「大阪都構想」]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[実写映画版「エルデンリング」、製作費約2億ドルの超大作に]]></title>
-        <id>https://anime.eiga.com/news/127801/</id>
-        <link href="https://anime.eiga.com/news/127801/"/>
-        <updated>2026-11-07T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A24が人気ゲームを実写映画化する「エルデンリング（原題）」の実写映画版が、11月に米ロサンゼルスで開催されるアメリカン・フィルム・マーケット（AFM）に出品される。米Deadlineが報じた。...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[奈緒、「コロニー　群体」で日本語吹き替えに初挑戦　梶裕貴、早見沙織、江口拓也、七海ひろき、関智一らも出演]]></title>
-        <id>https://anime.eiga.com/news/127776/</id>
-        <link href="https://anime.eiga.com/news/127776/"/>
-        <updated>2026-11-07T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[俳優の奈緒が、ヨン・サンホ監督の最新作「コロニー 群体」（2027年1月1日公開）で日本語吹き替え声優に初挑戦していることがわかった。チョン・ジヒョン演じる主人公クォン・セジョン役に息吹を注ぐ。...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[兄にお気に入りのボールを取られちゃった猫がまさかの行動に…]]></title>
-        <id>https://www.youtube.com/watch?v=ngB_ImtQAGw</id>
-        <link href="https://www.youtube.com/watch?v=ngB_ImtQAGw"/>
-        <updated>2026-11-07T11:01:01.000Z</updated>
-        <author>
-            <name>もちまる日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[オトナ向けファンタジーコメディ漫画「33歳独身女騎士隊長。」アニメ化決定　記念MVが公開]]></title>
-        <id>https://anime.eiga.com/news/127818/</id>
-        <link href="https://anime.eiga.com/news/127818/"/>
-        <updated>2026-11-07T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[「異種族レビュアーズ」「平穏世代の韋駄天達」などで知られる天原氏の漫画「33歳独身女騎士隊長。」の連載10周年を記念して、アニメ化が決定した。あわせて、アニメ化記念ミュージックビデオ（https...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【茶髪マッシュルーム】稲城市向陽台5丁目で下半身露出 11月7日]]></title>
-        <id>http://www.2nn.jp/dqnplus/1794047917/</id>
-        <link href="http://www.2nn.jp/dqnplus/1794047917/"/>
-        <updated>2026-11-07T10:38:37.000Z</updated>
-        <summary type="html"><![CDATA[(東京)稲城市向陽台5丁目で下半身露出　11月7日
-日本不審者情報センター11/7(土)18:07警視庁によると、11月7日午後2時40分頃、稲城市向陽台5丁目のマンションで、下半身露出が発生しました。(実行者の特徴:男性、20...
-https://egg.5ch.io/test/read.cgi/dqnplus/1794047917/]]></summary>
-        <author>
-            <name>朝一から閉店までφ ★</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[いきなり出てきた手にびっくり顔になる猫が面白すぎた]]></title>
-        <id>https://www.youtube.com/watch?v=A7hMLLdyyUI</id>
-        <link href="https://www.youtube.com/watch?v=A7hMLLdyyUI"/>
-        <updated>2026-11-07T10:16:16.000Z</updated>
-        <author>
-            <name>【子ライオン】みにら日記‐MINIRA‐Diary‐</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「傷口と包帯」追加キャストに盆子原康、高梨謙吾　杉田智和がナレーション担当　本PVでOP主題歌を初披露]]></title>
-        <id>https://anime.eiga.com/news/127816/</id>
-        <link href="https://anime.eiga.com/news/127816/"/>
-        <updated>2026-11-07T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[テレビアニメ「傷口と包帯」に、盆子原康、高梨謙吾、杉田智和が出演し、オープニング主題歌をMIYAVIが歌うことが決定した。本PV（https://youtu.be/DyimnIi9nJk）とキー...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アニメ『弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった』第6話「攻略アイテムとヒロインのひみつ」のあらすじ＆先行カット解禁]]></title>
-        <id>https://ln-news.com/articles/127149</id>
-        <link href="https://ln-news.com/articles/127149"/>
-        <updated>2026-11-07T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[ビーズログ文庫発のアニメ『弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってし...]]></summary>
-        <author>
-            <name>ラノベニュースオンライン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[復讐の果てに待つ運命のADV「LunaReverse（ルナリバース）」発表。「終遠のヴィルシュ」の中山智美氏らがシナリオを担当]]></title>
-        <id>https://www.4gamer.net/games/056/G105632/20261106044/</id>
-        <link href="https://www.4gamer.net/games/056/G105632/20261106044/"/>
-        <updated>2026-11-07T09:35:00.000Z</updated>
-        <summary type="html"><![CDATA[サイバードは本日（2026年11月7日），新作タイトル「LunaReverse（ルナリバース）」（PC/NintendoSwitch）を発表した。本作は同社がアニプレックスとタッグを組んで送り出す初のタイトルだ。ジャンルは「復讐の果てに待つ運命のADV」とされている。]]></summary>
-        <author>
-            <name>4Gamer.net − Switch</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「今の時代にはないイベント」スーツ姿で大阪の歴史的な建造物巡る　かつての繊維産業の街で「船場スタイルウォーク」(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/a905d3c89e5a1a4a3cdb3732141cbcc7f557656e?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/a905d3c89e5a1a4a3cdb3732141cbcc7f557656e?source=rss"/>
-        <updated>2026-11-07T09:25:06.000Z</updated>
-        <summary type="html"><![CDATA[繊維産業で栄えた大阪で、スーツ姿の人たちが歴史的な建物を歩いて巡る「船場スタイルウォーク」がありました。【岩本計介ニュースの現場から】「飛行場でも作る気か」と言われた御堂筋 来年で誕生から90年 記念]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「優しい気持ちで見守って」　早産や低体重で生まれた‶リトルベビー“の成長伝える写真展　大阪市(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/a1a19cacb7daabb87c36b4bbaaded177b37ae64f?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/a1a19cacb7daabb87c36b4bbaaded177b37ae64f?source=rss"/>
-        <updated>2026-11-07T09:23:34.000Z</updated>
-        <summary type="html"><![CDATA[早産や低体重で生まれた赤ちゃんのその後の成長を伝える写真展が、大阪市住之江区で開かれています。【岩本計介ニュースの現場から】「飛行場でも作る気か」と言われた御堂筋 来年で誕生から90年 記念イベントに]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【マクドナルド】チーチーダブチソーセージマフィンセット【朝マック・新メニュー】]]></title>
-        <id>https://foodfighter.jp/?p=321525</id>
-        <link href="https://foodfighter.jp/mcdonalds-dabuchi-muffin-set"/>
-        <updated>2026-11-07T09:02:00.000Z</updated>
-        <summary type="html"><![CDATA[毎日、デカ盛り、大盛り、おかわり自由、食べ放題のお店を探しています。   今回は、朝マックメニュー、日本で最も有名なハンバーガーチェーン「マクドナルド」へ進撃しました。   【マクドナル […]
-投稿 【マクドナルド】チーチーダブチソーセージマフィンセット【朝マック・新メニュー】 は 進撃のグルメ に最初に表示されました。]]></summary>
-        <author>
-            <name>foodfighter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「キンツア」新作CGライブを盛り込んだ新ルート「route1.5」「route5.5」が27年1月上映　4DX演出強化版も2月上映]]></title>
-        <id>https://anime.eiga.com/news/127815/</id>
-        <link href="https://anime.eiga.com/news/127815/"/>
-        <updated>2026-11-07T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[劇場アニメ「KING OF PRISM‐Your Endless Call‐み～んなきらめけ！プリズム☆ツアーズ」（略称「キンツア」）に新作CGライブを盛り込んだ新ルート「route1.5：われ...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『とある科学の超電磁砲』×アパレルブランド「arti-mate」のオリジナルアパレルが登場　アニメイト通販にて事前予約受付を開始]]></title>
-        <id>https://ln-news.com/articles/127141</id>
-        <link href="https://ln-news.com/articles/127141"/>
-        <updated>2026-11-07T08:30:00.000Z</updated>
-        <summary type="html"><![CDATA[電撃文庫刊『とある魔術の禁書目録』のスピンオフアニメ『とある科学の超電磁砲T...]]></summary>
-        <author>
-            <name>ラノベニュースオンライン</name>
         </author>
     </entry>
 </feed>
