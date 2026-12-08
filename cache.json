@@ -6,6 +6,26 @@
       "siteUrl": "https://www.4gamer.net/",
       "articles": [
         {
+          "id": "https://www.4gamer.net/games/421/G042182/20261207038/",
+          "author": null,
+          "description": "「TheGameAwards2026」通訳字幕付き配信は12月11日に実施される。今回もこの1週間で予定されている，ゲームに関連した公式配信番組を中心に，いくつかをピックアップして紹介しよう。",
+          "link": "https://www.4gamer.net/games/421/G042182/20261207038/",
+          "publishedOn": "2026-12-07T23:00:00.000Z",
+          "wordCount": 8319,
+          "title": "「The Game Awards 2026」通訳字幕付き配信は12月11日に実施。忘れずに見たい「今週の公式配信番組」ピックアップ",
+          "imageUrl": "https://www.4gamer.net/games/421/G042182/20261207038/SS/003.jpg"
+        },
+        {
+          "id": "https://www.4gamer.net/games/819/G081980/20261207041/",
+          "author": null,
+          "description": "レベルファイブは2026年12月7日，「イナズマイレブン英雄たちのヴィクトリーロード」の体験版を12月14日に配信すると発表した。本体験版では「ストーリーモード」を3章まで遊べるほか，「クロニクルモード」の1戦目「帝国学園戦」を丸ごとプレイできるなど，ボリュームたっぷりの内容だ。",
+          "link": "https://www.4gamer.net/games/819/G081980/20261207041/",
+          "publishedOn": "2026-12-07T11:20:44.000Z",
+          "wordCount": 8466,
+          "title": "「イナズマイレブン 英雄たちのヴィクトリーロード」，体験版を12月14日に配信。「ストーリーモード」を3章まで遊べる",
+          "imageUrl": "https://www.4gamer.net/games/819/G081980/20261207041/SS/001.jpg"
+        },
+        {
           "id": "https://www.4gamer.net/games/013/G101375/20261207029/",
           "author": null,
           "description": "コーエーテクモゲームスは本日，「進撃の巨人3」の完成発表会を開催した。発表会では，ゲストの錦鯉の2人と菅井友香さんが登場し，実機デモやトークセッションで会場を沸かせたほか，本作のオープニングムービーが披露された。",
@@ -2284,16 +2304,6 @@
           "wordCount": 9422,
           "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年11月2日〜11月8日",
           "imageUrl": "https://www.4gamer.net/games/040/G004099/20261108001/SS/028.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/054/G105426/20261105038/",
-          "author": null,
-          "description": "ボルテージと東映アニメーションは，2027年発売予定のSwitch用ソフト「枷檻累々―うら黄泉照らす鬼灯夜―」の初報映像と5人のキャラクター情報を公開した。和風ダークファンタジーの世界観を描いた背景美術も公開されている。",
-          "link": "https://www.4gamer.net/games/054/G105426/20261105038/",
-          "publishedOn": "2026-11-08T08:00:00.000Z",
-          "wordCount": 899,
-          "title": "新作乙女ゲーム「枷檻累々―うら黄泉照らす鬼灯夜―」の初報映像が公開。和風ダークファンタジーの世界と5人の登場キャラクターを紹介",
-          "imageUrl": "https://www.4gamer.net/games/054/G105426/20261105038/SS/008.jpg"
         }
       ]
     },
@@ -2302,6 +2312,36 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/7f3eba0bc7df806dcadb8eafe2f964c3b4a1c61d?source=rss",
+          "author": null,
+          "description": "大阪の海遊館で、９年ぶりにラッコの一般公開が始まりました。 大阪市港区の海遊館で７日から一般公開が始まったのは、オスの「ニピ」と「イマック」、メスの「ウーナ」と「チャリィ」の、４頭のラッコたち。海遊館",
+          "link": "https://news.yahoo.co.jp/articles/7f3eba0bc7df806dcadb8eafe2f964c3b4a1c61d?source=rss",
+          "publishedOn": "2026-12-07T22:00:00.000Z",
+          "wordCount": 1736,
+          "title": "海遊館にラッコが帰ってきた！　９年ぶりに一般公開　混雑必至で「事前のチケット購入」がオススメ(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00084017-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/df63bf5fd0b80f7f86051a75a31a008e3669820e?source=rss",
+          "author": null,
+          "description": "先月１６日、大阪市東住吉区の路上で車からバッグを盗み逃げる際に、８３歳の男性を押し倒し頭を負傷させたとして、京都市に住む２６歳の男が逮捕されました。「うめきた」の自転車専用レーンで違法駐車が問題に 警",
+          "link": "https://news.yahoo.co.jp/articles/df63bf5fd0b80f7f86051a75a31a008e3669820e?source=rss",
+          "publishedOn": "2026-12-07T13:11:16.000Z",
+          "wordCount": 1680,
+          "title": "バッグ盗み逃げる途中で男性押し倒し負傷させたか　強盗致傷容疑で26歳男逮捕　大阪・東住吉区(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00084019-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/7546ae2ffcce211d27aa7590833bae4c8e53ee0c?source=rss",
+          "author": null,
+          "description": "京都府南丹市で３月、男の子が殺害され山林に遺棄された事件で、殺人などの罪に問われている父親の初公判が、京都地裁で来年１月１８日に開かれることがわかりました。「うめきた」の自転車専用レーンで違法駐車が問",
+          "link": "https://news.yahoo.co.jp/articles/7546ae2ffcce211d27aa7590833bae4c8e53ee0c?source=rss",
+          "publishedOn": "2026-12-07T13:07:44.000Z",
+          "wordCount": 1645,
+          "title": "南丹市・男児殺害事件の初公判は来年１月１８日　養子殺害し山林に遺体遺棄した罪に問われた父親の裁判(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00084018-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/1d7af41288efdf600f04ce332abd41e43171a7bc?source=rss",
           "author": null,
@@ -7381,66 +7421,6 @@
           "wordCount": 1675,
           "title": "発生から約54時間でようやく鎮火…大阪市港区の倉庫火災　消防車のべ187台が出動(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083483-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/239fb25619fcdf08c5d0df58b8deb35d2ee01f2f?source=rss",
-          "author": null,
-          "description": "ＪＲ西日本は１０７人が亡くなった福知山線脱線事故の被害者や遺族らに向けた説明会を開きました。「しあわせ運べるように」の作者 臼井真さんをしのぶイベント 神戸 ２００５年４月２５日、ＪＲ福知山線の快速電",
-          "link": "https://news.yahoo.co.jp/articles/239fb25619fcdf08c5d0df58b8deb35d2ee01f2f?source=rss",
-          "publishedOn": "2026-11-08T12:11:25.000Z",
-          "wordCount": 1690,
-          "title": "ＪＲ西日本　福知山線脱線事故の被害者・遺族らに説明会(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261107-00083482-asahibcv-000-2-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/a8734e4a8ccb9f9ffe23f4fe3ee08623b7dadde4?source=rss",
-          "author": null,
-          "description": "健康な歯の大切さを学ぼうと、兵庫県の城崎マリンワールドで、子どもたちが、セイウチの歯磨きを体験しました。人気パーソナリティが勢ぞろい「ＡＢＣラジオまつり２０２６」 大阪・万博記念公園で開催 このイベン",
-          "link": "https://news.yahoo.co.jp/articles/a8734e4a8ccb9f9ffe23f4fe3ee08623b7dadde4?source=rss",
-          "publishedOn": "2026-11-08T10:01:07.000Z",
-          "wordCount": 1666,
-          "title": "１１月８日は「いい歯の日」　子どもたちがセイウチの歯磨き体験　兵庫・城崎マリンワールド(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083481-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/7f34bfa89c8704624a8349fd1ab2ebb515b96c47?source=rss",
-          "author": null,
-          "description": "震災からの復興を願う歌「しあわせ運べるように」の作者で、７月に亡くなった臼井真さんをしのぶイベントが、神戸市の小学校跡地で開かれました。「優しい気持ちで見守って」 早産や低体重で生まれた‶リトルベビー",
-          "link": "https://news.yahoo.co.jp/articles/7f34bfa89c8704624a8349fd1ab2ebb515b96c47?source=rss",
-          "publishedOn": "2026-11-08T10:01:07.000Z",
-          "wordCount": 1655,
-          "title": "「しあわせ運べるように」の作者　臼井真さんをしのぶイベント　神戸(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083480-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/88a2b375fe8bf133e91c9216a4a09fd2d4877c04?source=rss",
-          "author": null,
-          "description": "８日午前、大阪・梅田の繁華街にある書店内で、男性店員が太ももを刺され、救急搬送されました。警察は、事件後、店内に座り込んでいた男を現行犯逮捕しました。神戸淡路鳴門自動車道で高速バス炎上 運転手と乗客計",
-          "link": "https://news.yahoo.co.jp/articles/88a2b375fe8bf133e91c9216a4a09fd2d4877c04?source=rss",
-          "publishedOn": "2026-11-08T06:16:41.000Z",
-          "wordCount": 1691,
-          "title": "大阪・梅田の書店内で男性店員が刺され搬送　３３歳男を傷害容疑で現行犯逮捕　「社会全体に恨みがあった」(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083478-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/05f64167b3af099c4530eaa591ebf57233e9b390?source=rss",
-          "author": null,
-          "description": "ＡＢＣラジオの人気イベント「ラジオまつり」が、大阪の万博記念公園で開かれています。限定のシナモンロールが人気！ 「北欧フェア」に雑貨やグルメが集結 阪神梅田本店 「ＡＢＣラジオまつり２０２６」は、会場",
-          "link": "https://news.yahoo.co.jp/articles/05f64167b3af099c4530eaa591ebf57233e9b390?source=rss",
-          "publishedOn": "2026-11-08T03:41:23.000Z",
-          "wordCount": 1644,
-          "title": "人気パーソナリティが勢ぞろい「ＡＢＣラジオまつり２０２６」　大阪・万博記念公園で開催(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083477-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/253be0c8bbf38bb1bdc75a4f2445a2a43d7e80fe?source=rss",
-          "author": null,
-          "description": "和歌山県海南市の酒造メーカーで、６月に漬け込んだ梅酒の新酒「梅酒ＮＯＵＶＥＡＵ」が仕上がりました。大阪・御堂筋の将来像はパリのシャンゼリゼ通り！ 来年90周年を前に魅力高めるイベント 「パン食い競争」",
-          "link": "https://news.yahoo.co.jp/articles/253be0c8bbf38bb1bdc75a4f2445a2a43d7e80fe?source=rss",
-          "publishedOn": "2026-11-08T03:41:23.000Z",
-          "wordCount": 1652,
-          "title": "上々の出来栄え「梅酒ＮＯＵＶＥＡＵ」　アルコール度数は２０度　和歌山・海南市(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261108-00083476-asahibcv-000-1-thumb.jpg?exp=10800"
         }
       ]
     },
@@ -11541,6 +11521,16 @@
       "siteUrl": "http://www.2nn.jp/dqnplus/",
       "articles": [
         {
+          "id": "http://www.2nn.jp/dqnplus/1796645917/",
+          "author": "朝一から閉店までφ ★",
+          "description": "2026/12/05 12:20\n在日米軍司令部は4日、米兵の基地外での行動を規制する制度を改定し、飲酒や外出の基準を厳格化したと明らかにした。国内の全軍人を対象に7日から適用する。司令部などによると、これまで午前1A...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796645917/",
+          "link": "http://www.2nn.jp/dqnplus/1796645917/",
+          "publishedOn": "2026-12-07T12:18:37.000Z",
+          "wordCount": 1542,
+          "title": "在日米軍司令部、基地外での飲酒や外出の基準を厳格化…国内の全軍人を対象に7日から",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796645917.jpg"
+        },
+        {
           "id": "http://www.2nn.jp/dqnplus/1796633527/",
           "author": "朝一から閉店までφ ★",
           "description": "[2026年12月7日9時36分]\n福岡国際マラソンが6日、悪天候の影響で中止となった。28年ロサンゼルス五輪代表選考会MGC(マラソングランドチャンピオンシップ)の出場権をかけたレースの中止となり、大会主催者は「大雨に...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796633527/",
@@ -12479,36 +12469,6 @@
           "wordCount": 1620,
           "title": "【愛知で震度5強】「あいち防災フェスタ」中止",
           "imageUrl": "http://www.2nn.jp/img/dqnplus/1794145392.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1794139139/",
-          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
-          "description": "2026年11月2日(月) 15:23\n早朝の学校に侵入して10代女性の靴に体液を付着させる　小学校教諭の男を建造物侵入と不同意わいせつの疑いで再逮捕　北海道北広島市　　　|　北海道のニュース｜HBC北海道放送\n2026年8月、...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1794139139/",
-          "link": "http://www.2nn.jp/dqnplus/1794139139/",
-          "publishedOn": "2026-11-08T11:58:59.000Z",
-          "wordCount": 1574,
-          "title": "早朝の学校に侵入して10代女性の靴に体液を付着させる 小学校教諭の男を建造物侵入と不同意わいせつの疑いで再逮捕 北海道北広島市",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1794139139.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1794138126/",
-          "author": "朝一から閉店までφ ★",
-          "description": "【愛知で震度5強】転倒や避難する際に飛び降りけが豊田市消防本部によりますと、地震の影響で43歳男性と88歳女性が転倒、いずれも頭を打ち病院に搬送されましたが軽傷だということです。また、常滑市によりますと、5...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1794138126/",
-          "link": "http://www.2nn.jp/dqnplus/1794138126/",
-          "publishedOn": "2026-11-08T11:42:06.000Z",
-          "wordCount": 1561,
-          "title": "【愛知で震度5強】地震の揺れに驚いてアパートの2階から避難しようと1階に飛び降りた際にけがをした",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1794138126.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1794121498/",
-          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
-          "description": "夜行列車に乗って「星空・雲海」観賞　 黄金の〝筋斗雲〟に歓声　西武鉄道が秩父ツアー\n時間やお金を効率的に使い旅行を楽しむ〝タイパ旅〟が注目を浴びる中、西武鉄道は7日、東京・池袋を...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1794121498/",
-          "link": "http://www.2nn.jp/dqnplus/1794121498/",
-          "publishedOn": "2026-11-08T07:04:58.000Z",
-          "wordCount": 1605,
-          "title": "夜行列車に乗って星をみるひと",
-          "imageUrl": "http://www.2nn.jp/img/og/default.png"
         }
       ]
     },
@@ -12517,6 +12477,16 @@
       "feedUrl": "https://atsugi-lab.com/feed",
       "siteUrl": "https://atsugi-lab.com",
       "articles": [
+        {
+          "id": "https://atsugi-lab.com/?p=63938",
+          "author": "田原",
+          "description": "こんにちは、タハラ＠あつらぼです！ 姉妹サイト「海老名らぼ」で特に話題になっている情報だけ、不定期ですが厚木らぼでもピックアップでお伝えしています。 今回は年末から来年にかけての気になる開店情報が盛りだくさん！ 移転オープンした人気イタリア…",
+          "link": "https://atsugi-lab.com/ebinanews-202612-1/",
+          "publishedOn": "2026-12-07T23:46:09.000Z",
+          "wordCount": 894,
+          "title": "【海老名】湘南パンケーキの新業態が登場！｜スギ薬局の工事が進行中｜人気イタリアンの絶品生パスタも♪海老名最新情報まとめ",
+          "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2026/12/ebinamatome202612.jpg"
+        },
         {
           "id": "https://atsugi-lab.com/?p=63823",
           "author": "fumie",
@@ -12855,6 +12825,16 @@
       "siteUrl": "https://image-sensors-world.blogspot.com/",
       "articles": [
         {
+          "id": "https://image-sensors-world.blogspot.com/2026/12/vissa-2026-conference-report.html",
+          "author": null,
+          "description": "The conference titled VISible detection for Space Applications (VISSA) was held in the Netherlands on 24 & 25 November 2025. Here is a brief report from the Chairpersons Matthew Soman and Valérian Lalucaa\n---\n\nThe\n 9th edition of the Space & Scientific CMOS Image Sensors workshop, \nnow renamed VISSA (VISible detection for Space Applications), took place\n on November 24–25, 2026, at ESA-ESTEC\n in The Netherlands. The event brought together members of the space and\n image-sensor communities in the impressive setting of the ESTEC Erasmus\n High Bay, surrounded by models and exhibits from past and present space\n missions. Organised by ESA, CNES, Airbus\n Defence and Space, Thales Alenia Space, SODERN, OHB and ISAE-SUPAERO, \nVISSA focused on the latest developments in advanced image sensors for \n…",
+          "link": "https://image-sensors-world.blogspot.com/2026/12/vissa-2026-conference-report.html",
+          "publishedOn": "2026-12-07T18:46:19.406Z",
+          "wordCount": 4124,
+          "title": "VISSA 2026 Conference Report",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMUOr3g2P8IQl9JfRUAfgcnw56hosXt0Oxf89u0jp-V8zNzKqx0j7-yADf3E3sMoZV4RN57_QkzNseYOSU85kwXoRhRc8ISc0Y1sZK9E-SYvizT95adma8knYl7vOkgDb8QlTcalK4AtM6a_famiYPbhhphZJmGf393Mki6xvt5XD6VkF3TasQOw/w1200-h630-p-k-no-nu/VISSA_picture_small.jpg"
+        },
+        {
           "id": "https://image-sensors-world.blogspot.com/2026/12/more-on-kaimou.html",
           "author": null,
           "description": "A little research turns up the following:\nThe name: Kaimou could be either 凯眸 (Kǎimóu — \"Triumphant Eye / Pupil\") or 开眸 (Kāimóu — \"Open Eye\"), both relevant to machine vision. There are other possibilities but these seem most likely.\nOwnership and management: Nothing is stated about either of these on the website but there appears to be a real office in Shenzhen. No registration papers show up in external searches of the Chinese databases. If anyone has the 18-digit Unified Social Credit Code for Kaimou, I will try again. Interestingly, the domain is registered in Europe and the nameservers are there. This may imply some European ownership or management connection.\nPurpose: Kaimou seems to have been established solely to fill a void in the supply pipeline for images sensors used in robotics. This make their request for funding and especially the storefront looking for small orders a little odd. One would presume that a customer needing these chips would have already contracted for enough devices to make the company viable.\nIf anyone has direct contact with Kaimou, let us know what you find.",
@@ -12931,6 +12911,16 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=323145",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、セブンイレブンの新商品「日清のどん兵衛 おあげ風アイス」を世界一詳しく調査しました。   【セブンイレブン】日清のど […]\n投稿 【セブンイレブン】日清のどん兵衛 おあげ風アイス【新作コンビニアイス】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/711sej-donbe-ice",
+          "publishedOn": "2026-12-07T13:01:54.000Z",
+          "wordCount": 1917,
+          "title": "【セブンイレブン】日清のどん兵衛 おあげ風アイス【新作コンビニアイス】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/0f6400a47c509caa88a6e7e605c4dc11.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=323129",
           "author": "foodfighter",
@@ -13560,16 +13550,6 @@
           "wordCount": 1915,
           "title": "【マクドナルド】倍マックチキン（倍バーガー）【夜マックメニュー】",
           "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/11/6e680544ef11525eb48ddd4a99383dfe.jpg"
-        },
-        {
-          "id": "https://foodfighter.jp/?p=321541",
-          "author": "foodfighter",
-          "description": "毎日、コンビニ、チェーン店、スーパーの最新グルメを紹介しています。   今回は、カップヌードルの新商品「カップヌードル カギンダコヌーンダコ」を世界一詳しく調査しました。   【日清食品 […]\n投稿 【日清食品】カップヌードル カギンダコヌーンダコ（築地銀だこコラボ）【新作カップ麺】 は 進撃のグルメ に最初に表示されました。",
-          "link": "https://foodfighter.jp/cupnoodle-gindaco",
-          "publishedOn": "2026-11-08T07:21:45.000Z",
-          "wordCount": 1921,
-          "title": "【日清食品】カップヌードル カギンダコヌーンダコ（築地銀だこコラボ）【新作カップ麺】",
-          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/11/fbc34040094b90cf3586da3b572ff7ec.jpg"
         }
       ]
     },
@@ -13578,6 +13558,51 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/128024/",
+          "author": null,
+          "description": "上映中の劇場総集編「タコピーの原罪 ありがとう、また明日」の本編冒頭約13分映像（https://youtu.be/91bAF5Of5AE）、メインビジュアル第2弾が公開された。応援上映企画「ハ...",
+          "link": "https://anime.eiga.com/news/128024/",
+          "publishedOn": "2026-12-07T13:00:00.000Z",
+          "wordCount": 710,
+          "title": "劇場総集編「タコピーの原罪」高校生に成長したしずかたちを描いたメインビジュアル第2弾公開　応援上映が決定",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128028/",
+          "author": null,
+          "description": "放送中のテレビアニメ「おねがいアイプリ」の第2期製作が決定し、特報映像（https://youtu.be/-l5ICqh3cc0?si）が公開されている。続報は、2027年2月下旬に発表予定。 ...",
+          "link": "https://anime.eiga.com/news/128028/",
+          "publishedOn": "2026-12-07T12:00:00.000Z",
+          "wordCount": 682,
+          "title": "「おねがいアイプリ」第2期が製作決定　謎のシルエットを収録した特報映像を公開",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128025/",
+          "author": null,
+          "description": "「劇場版 薬屋のひとりごと 亡妃の秘宝」の最終予告映像（https://youtu.be/svtWY6BoTek）が公開された。あわせて、「名探偵コナン」の青山剛昌氏ら小学館、スクウェア・エニッ...",
+          "link": "https://anime.eiga.com/news/128025/",
+          "publishedOn": "2026-12-07T11:00:00.000Z",
+          "wordCount": 817,
+          "title": "劇場版「薬屋のひとりごと」最終予告が公開　青山剛昌ら22人による応援イラスト企画実施中",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128035/",
           "author": null,
@@ -16592,81 +16617,6 @@
             "length": ""
           },
           "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127802/",
-          "author": null,
-          "description": "「アトランタ」のドナルド・グローバーが、人気ゲーム「PUBG」を原作にした実写ドラマをNetflixで企画していると、米ハリウッド・リポーターが報じている。 「PUBG」とは、韓国のゲーム会社ク...",
-          "link": "https://anime.eiga.com/news/127802/",
-          "publishedOn": "2026-11-08T12:00:00.000Z",
-          "wordCount": 743,
-          "title": "ドナルド・グローバー、人気ゲーム「PUBG」をNetflixでドラマ化",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127809/",
-          "author": null,
-          "description": "「ウォレスとグルミット」「ひつじのショーン」などで知られる英アードマン・アニメーションズの監督が、AIはクレイアニメの脅威にはならないと、米バラエティのインタビューで語った。 アードマンは、19...",
-          "link": "https://anime.eiga.com/news/127809/",
-          "publishedOn": "2026-11-08T11:00:00.000Z",
-          "wordCount": 749,
-          "title": "アードマンの監督が明言、AIはクレイアニメの脅威にはならない",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127812/",
-          "author": null,
-          "description": "人気ライトノベルが原作のテレビアニメ「ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～」（通称・ダン活）の追加キャストが発表され、4人のヒロインを七瀬彩...",
-          "link": "https://anime.eiga.com/news/127812/",
-          "publishedOn": "2026-11-08T10:00:00.000Z",
-          "wordCount": 855,
-          "title": "「ダン活」ヒロイン役は七瀬彩夏、和泉琴音、飯田ヒカル、浅倉千颯　ティザーPVも公開",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127821/",
-          "author": null,
-          "description": "テレビアニメ「カラダにイイ男」が2027年1月から「AnimeFestaオリジナル」として放送・配信されることが分かった。あわせてキービジュアルが披露されている。 メインキャストも発表され、触れ...",
-          "link": "https://anime.eiga.com/news/127821/",
-          "publishedOn": "2026-11-08T09:00:00.000Z",
-          "wordCount": 808,
-          "title": "「カラダにイイ男」27年1月放送開始　メインキャスト・スタッフも発表",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127792/",
-          "author": null,
-          "description": "テレビアニメ「ペロペロ★スパ～クルズ」が2027年1月からスタートすることが決定し、キービジュアルが披露された。 メインキャストも発表され、銀河の彼方に輝く星「ペロペロ★スパ～クル星」から地球に...",
-          "link": "https://anime.eiga.com/news/127792/",
-          "publishedOn": "2026-11-08T03:00:00.000Z",
-          "wordCount": 892,
-          "title": "「ペロペロ★スパ～クルズ」27年1月放送開始　榊原優希、菅野真衣、ファイルーズあいが出演　阿座上洋平がナレーション担当",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
         }
       ]
     },
@@ -16675,6 +16625,26 @@
       "feedUrl": "https://ln-news.com/feed",
       "siteUrl": "https://ln-news.com",
       "articles": [
+        {
+          "id": "https://ln-news.com/articles/127412",
+          "author": null,
+          "description": "ヒーロー文庫発のアニメ『異世界道楽に飽きたら』の放送情報が解禁された。アニメ...",
+          "link": "https://ln-news.com/articles/127412",
+          "publishedOn": "2026-12-07T23:00:00.000Z",
+          "wordCount": 268,
+          "title": "アニメ『異世界道楽に飽きたら』は2027年1月7日（木）より放送開始　メインPVやメインキャストも解禁",
+          "imageUrl": "https://assets.ln-news.com/images/medias/ac20cd43b2004e478ea548eaf8baf1f7.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127365",
+          "author": null,
+          "description": "PASH！ブックス刊『腹黒次期宰相フェリクス・シュミットはほんわか令嬢の策に...",
+          "link": "https://ln-news.com/articles/127365",
+          "publishedOn": "2026-12-07T21:00:00.000Z",
+          "wordCount": 220,
+          "title": "『腹黒次期宰相フェリクス・シュミットはほんわか令嬢の策に嵌まる』のコミカライズ連載が開始",
+          "imageUrl": "https://assets.ln-news.com/images/medias/839418b0e70f411395ae6067d1467d68.jpg"
+        },
         {
           "id": "https://ln-news.com/articles/127390",
           "author": null,
@@ -19044,76 +19014,6 @@
           "wordCount": 231,
           "title": "『愛を知らない捨てられJKを全力で甘やかしたら俺まで幸せにされた件』のコミカライズ連載が開始",
           "imageUrl": "https://assets.ln-news.com/images/medias/aff233d5f4804dcea5d208c01405e374.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127148",
-          "author": null,
-          "description": "Kラノベブックス発のアニメ『転生貴族、鑑定スキルで成り上がる 第3期』第31...",
-          "link": "https://ln-news.com/articles/127148",
-          "publishedOn": "2026-11-08T10:00:00.000Z",
-          "wordCount": 243,
-          "title": "アニメ『転生貴族、鑑定スキルで成り上がる 第3期』第31話「アルス救出へ」のあらすじ＆先行カット解禁",
-          "imageUrl": "https://assets.ln-news.com/images/medias/fc11ffb34c1342e09e9e1ad0202404dd.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127120",
-          "author": null,
-          "description": "GA文庫発のアニメ『透明な夜に駆ける君と、目に見えない恋をした。』より、オリ...",
-          "link": "https://ln-news.com/articles/127120",
-          "publishedOn": "2026-11-08T08:30:00.000Z",
-          "wordCount": 240,
-          "title": "『透明な夜に駆ける君と、目に見えない恋をした。』のオンラインくじが登場　冬月小春の描き下ろしイラストを使用したオリジナルグッズがラインナップ",
-          "imageUrl": "https://assets.ln-news.com/images/medias/2586af3821ec4ac9bd789126c73eddf8.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127158",
-          "author": null,
-          "description": "2026年10月の電子書籍ストア「ReaderStore」月間ライトノベル売...",
-          "link": "https://ln-news.com/articles/127158",
-          "publishedOn": "2026-11-08T07:00:00.000Z",
-          "wordCount": 289,
-          "title": "【2026年10月】電子書籍ストア「ReaderStore」月間ライトノベル売上ランキングBEST20",
-          "imageUrl": "https://assets.ln-news.com/images/medias/a111b6841b374065b717fe97bac26d13.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127135",
-          "author": null,
-          "description": "TOブックス発のアニメ『ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活...",
-          "link": "https://ln-news.com/articles/127135",
-          "publishedOn": "2026-11-08T05:30:00.000Z",
-          "wordCount": 247,
-          "title": "アニメ『ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～』OPテーマの音源や追加キャストも解禁されたティザーPVが公開",
-          "imageUrl": "https://assets.ln-news.com/images/medias/c5248932badb4ca39965229e4bae4c80.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127156",
-          "author": null,
-          "description": "先週（2026年11月1日～2026年11月7日）にオフィシャル告知のあった...",
-          "link": "https://ln-news.com/articles/127156",
-          "publishedOn": "2026-11-08T04:00:00.000Z",
-          "wordCount": 241,
-          "title": "【先週の重版：11月1日～11月7日】『リビルドワールド』第9・中巻、『主人公の幼馴染が、脇役の俺にグイグイくる』第1～3巻など",
-          "imageUrl": "https://assets.ln-news.com/images/medias/cab57b678559414f89433fe56ff72dce.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127142",
-          "author": null,
-          "description": "アニメ『追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺...",
-          "link": "https://ln-news.com/articles/127142",
-          "publishedOn": "2026-11-08T01:00:00.000Z",
-          "wordCount": 239,
-          "title": "『追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。』LINE着せかえが発売",
-          "imageUrl": "https://assets.ln-news.com/images/medias/959c964dc99d4763a080b4b7cb23d51b.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127117",
-          "author": null,
-          "description": "ファンタジア文庫刊『デート・ア・ライブ』より、精霊となった鳶一折紙の1／6ス...",
-          "link": "https://ln-news.com/articles/127117",
-          "publishedOn": "2026-11-07T23:00:00.000Z",
-          "wordCount": 238,
-          "title": "『デート・ア・ライブ』精霊となった鳶一折紙1／6スケールフィギュアが2027年8月発売",
-          "imageUrl": "https://assets.ln-news.com/images/medias/590cafc2e38246c2a98d498ddebbd5bb.jpg"
         }
       ]
     },
@@ -19454,6 +19354,16 @@
       "siteUrl": "https://www.youtube.com/channel/UCplhkHsYKxXjTde1lq8F-4w",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=e-iPaNY3KJY",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=e-iPaNY3KJY",
+          "publishedOn": "2026-12-07T11:01:14.000Z",
+          "wordCount": null,
+          "title": "仕事したいのに甘えんぼ猫が膝で爆睡かましてきて動けなくなりました…",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=48IKQCF7eYY",
           "author": null,
           "description": "",
@@ -19732,16 +19642,6 @@
           "wordCount": null,
           "title": "久しぶりに食いしん坊猫たちの体重を測ってみたら…",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=9O_E6OdUoaU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=9O_E6OdUoaU",
-          "publishedOn": "2026-11-08T11:01:27.000Z",
-          "wordCount": null,
-          "title": "夜食を置いたのに朝には腹ペコでおねだりしてくる食いしん坊猫が可愛すぎますw",
-          "imageUrl": null
         }
       ]
     },
@@ -19954,6 +19854,16 @@
       "feedUrl": "https://logipara.com/feed",
       "siteUrl": "https://logipara.com",
       "articles": [
+        {
+          "id": "https://logipara.com/?p=13778",
+          "author": "watanabe@logipara.com",
+          "description": "今週より、歯列矯正がワイヤーからインビライザー（マウスピース）に移行しました。 これでモヤシを食べてもニラを食べても歯にからまないぜ！！！と喜んでいましたが、よくよく聞くと、 　 ・お茶が飲めない（着色するから） ・コー […]",
+          "link": "https://logipara.com/health/orthodontics/2026-12-08/",
+          "publishedOn": "2026-12-07T14:22:41.000Z",
+          "wordCount": 2755,
+          "title": "識別番号",
+          "imageUrl": "https://logipara.com/wp/wp-content/uploads/2026/12/image-6.png"
+        },
         {
           "id": "https://logipara.com/?p=13775",
           "author": "watanabe@logipara.com",
