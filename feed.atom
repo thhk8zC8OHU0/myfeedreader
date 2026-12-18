@@ -2,10 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T22:48:15.259Z</updated>
+    <updated>2026-12-18T01:54:42.033Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Infineonが第5世代100V GaN　27年末までに300mm量産に移行]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/18/news064.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/18/news064.html"/>
+        <updated>2026-12-18T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Infineon Technologiesが、第5世代の100V GaNトランジスタを発売した。従来世代に比べて比オン抵抗を40％改善した他、ショットキーバリアダイオードを内蔵することで逆導通損失を低減した。2027年末までに300mmウエハーでの生産に移行する計画だ。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ゼレンスキー氏、トランプ氏の主張は「ばかげている」　「ウクライナは和平求めていない」発言に反発]]></title>
+        <id>https://www.bbc.com/japanese/articles/cqy4jj1rjgjmo#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cqy4jj1rjgjmo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-18T00:31:46.000Z</updated>
+        <summary type="html"><![CDATA[米フロリダ州での主要20カ国・地域（G20）首脳会議を終えたトランプ米大統領が、ウクライナのゼレンスキー大統領は和平合意を望んでいないと思うと述べたことについて、ゼレンスキー大統領は17日、「ばかげた」発言だと反発した。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MFブックス編集部による小説コンテスト「【MFブックス】イケオジ小説コンテスト【中編】」の最終選考結果が発表　「優秀賞」に5作品が選出]]></title>
+        <id>https://ln-news.com/articles/127500</id>
+        <link href="https://ln-news.com/articles/127500"/>
+        <updated>2026-12-18T00:30:00.000Z</updated>
+        <summary type="html"><![CDATA[MFブックス編集部による小説コンテスト「【MFブックス】イケオジ小説コンテス...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[パッケージ前にダイ選別　チップレット向けダイレベルプローバー]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/18/news054.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/18/news054.html"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[アドバンテストは、個片化されたダイのテストが可能なダイレベルプローバー「HA1210」を発表した。パッケージング前のスクリーニングにより、チップレット積層構造を採用したデバイスの歩留まり向上に貢献する。2027年春より販売を開始する予定だ。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【話題】ニトリ厚木店でも販売！札幌の人気行列店「けやき」監修のラーメンが登場！]]></title>
+        <id>https://atsugi-lab.com/?p=64152</id>
+        <link href="https://atsugi-lab.com/nitori-atsugi-keyaki-ramen-202612/"/>
+        <updated>2026-12-17T23:30:25.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ふみえ＠あつらぼです。急に寒くなってきましたね～！（ぶるぶる…） 子どもたちの冬休みももうすぐ。毎日のお昼ごはんに悩む時期がやってきますが、自宅で手軽に食べられる美味しいラーメンがあったら、とっても嬉しいですよね♪ 今回は、札幌…]]></summary>
+        <author>
+            <name>fumie</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『雑用付与術師が自分の最強に気付くまで』追加キャストに竹内良太さん、中林新夏さん]]></title>
+        <id>https://ln-news.com/articles/127512</id>
+        <link href="https://ln-news.com/articles/127512"/>
+        <updated>2026-12-17T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mノベルス発のアニメ『雑用付与術師が自分の最強に気付くまで』の追加キャストが...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[3連続「ドコモ通信障害」の真相、5G SAで何が起きていたのか]]></title>
         <id>https://gadget.phileweb.com/?p=139980</id>
@@ -20576,136 +20636,6 @@ Key features of the OG12S10 GS sensor:
         <link href="https://gadget.phileweb.com/post-137957/"/>
         <updated>2026-11-18T15:00:00.000Z</updated>
         <summary type="html"><![CDATA[オウガ・ジャパンは、ハイエンドスマートフォン「OPPO Find X10シリーズ」を発表。「OPPO Find X10」および「OPPO Find X10 Pro Max」の2モデルを投入する。なお、価格は後日の発表となる。 同社ハイエンドの「OPPO Find X」シリーズに新モデルが登場する。カ […]]]></summary>
-        <author>
-            <name>編集部：平山洸太</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[情報漏洩を逆手に取る]]></title>
-        <id>https://logipara.com/?p=13727</id>
-        <link href="https://logipara.com/diary-text/2026-11-19/"/>
-        <updated>2026-11-18T13:13:18.000Z</updated>
-        <summary type="html"><![CDATA[自分の名前とともに、局所の写真やサイズを登録し、情報漏洩させることで露出プレイを味わうテクニックどうですか。 これはさすがのAIも読み切れまいて……ククク……（ゆっくりと連行される）]]></summary>
-        <author>
-            <name>watanabe@logipara.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[timelesz橋本将生の包容力がメロすぎる…　実写映画「お姉ちゃんの翠くん」胸キュン本編映像＆新場面写真公開]]></title>
-        <id>https://anime.eiga.com/news/127839/</id>
-        <link href="https://anime.eiga.com/news/127839/"/>
-        <updated>2026-11-18T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[橋本将生（timelesz）が主演を務める映画「お姉ちゃんの翠くん」の本編映像と新場面写真が公開された。 原作は、Z世代を中心に「切なすぎる」「共感しかない」と熱狂的な支持を集め、累計発行部数1...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【なんでこうなる？】キャットタワーにかじりつく猫]]></title>
-        <id>https://www.youtube.com/watch?v=rOLUIv8RGEU</id>
-        <link href="https://www.youtube.com/watch?v=rOLUIv8RGEU"/>
-        <updated>2026-11-18T12:34:45.000Z</updated>
-        <author>
-            <name>【子ライオン】みにら日記‐MINIRA‐Diary‐</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[大阪都構想の「協定書案」提示　吉村知事が「警視庁・東京消防庁に匹敵する組織作り」を盛り込むよう求める(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/52539d280f316dbe85db7480dbd9a4ff160cdd4d?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/52539d280f316dbe85db7480dbd9a4ff160cdd4d?source=rss"/>
-        <updated>2026-11-18T12:02:22.000Z</updated>
-        <summary type="html"><![CDATA[いわゆる「大阪都構想」の制度案を議論する法定協議会が開かれ、これまでの議論をまとめた「協定書案」が示されました。外部の専門家招き児相の対応検証 吉村知事「検証部会」立ち上げ表明 大阪・枚方３歳女児死亡]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[第2回ANIAFF、金鯱賞は「魔法の星図」、「CHERRY AND VIRGIN」が2冠]]></title>
-        <id>https://anime.eiga.com/news/127893/</id>
-        <link href="https://anime.eiga.com/news/127893/"/>
-        <updated>2026-11-18T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[名古屋市で開催中の第2回「あいち・なごやインターナショナル・アニメーション・フィルム・フェスティバル」（通称ANIAFF）で、11月17日、国際コンペティション部門の授賞式が開催された。金鯱賞（...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[指定暴力団「六代目山口組」ナンバー３の極粋会会長ら逮捕　車の所有者移転で虚偽申請か(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/1eb4bf740d78444e911bb1debe75bb63fce3195f?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/1eb4bf740d78444e911bb1debe75bb63fce3195f?source=rss"/>
-        <updated>2026-11-18T11:44:39.000Z</updated>
-        <summary type="html"><![CDATA[指定暴力団「六代目山口組」のナンバー３で、極粋会会長の森尾昇容疑者（６８）ら男３人が車の所有者移転で虚偽の申請をした疑いで逮捕されました。親族３人が乗る車に乗り込もうとした９０歳女性 ドアノブつかんだ]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【ケンタッキー】マッケンチーズチキンバーガー（背徳バーガーズ）【新メニュー】]]></title>
-        <id>https://foodfighter.jp/?p=322128</id>
-        <link href="https://foodfighter.jp/kfc-burger-mac-and-cheese"/>
-        <updated>2026-11-18T11:43:17.000Z</updated>
-        <summary type="html"><![CDATA[毎日、チェーン店の新メニュー、コンビニ新商品（スイーツ・アイス・弁当など）を探しています。   今回は、ケンタッキーの新メニュー「マッケンチーズチキンバーガー」を世界一詳しく調査しました。 &nb […]
-投稿 【ケンタッキー】マッケンチーズチキンバーガー（背徳バーガーズ）【新メニュー】 は 進撃のグルメ に最初に表示されました。]]></summary>
-        <author>
-            <name>foodfighter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「METAL GEAR SOLID: MASTER COLLECTION Vol.2」がPS Storeで初セール。KONAMI，「Black Friday SALE」に対象タイトルを追加]]></title>
-        <id>https://www.4gamer.net/games/983/G098322/20261118045/</id>
-        <link href="https://www.4gamer.net/games/983/G098322/20261118045/"/>
-        <updated>2026-11-18T11:42:21.000Z</updated>
-        <summary type="html"><![CDATA[コナミデジタルエンタテインメントは本日（2026年11月18日），開催中の「BlackFridaySALE」にてPSStoreおよびニンテンドーeショップのセール対象タイトルを新たに追加した。PSStoreでは，「METALGEARSOLID:MASTERCOLLECTIONVol.2」などが初めてセール対象となる。]]></summary>
-        <author>
-            <name>4Gamer.net − Switch</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[レントゲン写真に"大きな鍵”　入院先病院で鍵誤飲し死亡した男性　遺族らが損害賠償求めた裁判の判決　鍵の管理義務違反認める一方で誤飲と死亡の因果関係認めず(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/6ded5803e87313a0068bfb5f3dd991f1ccbc254b?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/6ded5803e87313a0068bfb5f3dd991f1ccbc254b?source=rss"/>
-        <updated>2026-11-18T11:35:07.000Z</updated>
-        <summary type="html"><![CDATA[入院先の病院で鍵を誤飲し、その後亡くなった男性の遺族が、病院に対して損害賠償を求めていた裁判で、大阪地裁は１８日、病院側の鍵の管理義務違反を認める一方で、鍵の誤飲と死亡との因果関係は認めませんでした。]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[紅葉の名所・京都「永観堂」で試験点灯　あさって２０日からライトアップ　見ごろは１１月下旬(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/0ed419864c8f3f72ad43b9cf853bb3d84abcbe9c?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/0ed419864c8f3f72ad43b9cf853bb3d84abcbe9c?source=rss"/>
-        <updated>2026-11-18T11:03:10.000Z</updated>
-        <summary type="html"><![CDATA[紅葉の名所、京都の「永観堂」で、あさって２０日からライトアップが始まります。 「紅葉の名所」として知られる京都市左京区の「永観堂」は、平安時代の初期に創建されました。たまごの価格高騰で1パック366円]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[不起訴から一転…３人死傷の多重事故で被告の女に懲役５年の判決　てんかん発作で意識障害に　和歌山地裁「想定できたはず」　(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/dcaaba362428a48f2b3746ec11543b7eae2142e3?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/dcaaba362428a48f2b3746ec11543b7eae2142e3?source=rss"/>
-        <updated>2026-11-18T11:02:41.000Z</updated>
-        <summary type="html"><![CDATA[和歌山市で３人が死傷した多重事故で、危険運転致死傷の罪に問われた女に、和歌山地裁は１８日、懲役５年の判決を言い渡しました。３歳娘を暴行し死亡させた疑いで父親逮捕 児相に預けられるも「外泊」で戻った際に]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「SAKAMOTO DAYS」第2期、27年1月18日放送開始　OP主題歌は「Creepy Nuts」が担当、追加キャストに堀内賢雄、谷山紀章]]></title>
-        <id>https://anime.eiga.com/news/127896/</id>
-        <link href="https://anime.eiga.com/news/127896/"/>
-        <updated>2026-11-18T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[テレビアニメ「SAKAMOTO DAYS（第2期）」が、2027年1月18日深夜12時からテレビ東京系列でスタートすることが決定し、堀内賢雄と谷山紀章の出演が明らかになった。オープニング主題歌は...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ニコン、特別な「ZR」カスタム機をInter BEEで展示。「Z CINEMA 50mm T1.9 VV」モックアップも]]></title>
-        <id>https://gadget.phileweb.com/?p=137948</id>
-        <link href="https://gadget.phileweb.com/post-137948/"/>
-        <updated>2026-11-18T10:50:00.000Z</updated>
-        <summary type="html"><![CDATA[幕張メッセでメディアの最前線が集まる総合イベント「Inter BEE 2026」が開幕。ニコンはREDとの共同にて、「Z CINEMA」シリーズの製品を中心とした映像ソリューションを展示している。 ブース内にはリングが用意され、「ZR」やRED「V-RAPTOR XE」を使った撮影体験が可能。ZRで […]]]></summary>
         <author>
             <name>編集部：平山洸太</name>
         </author>
