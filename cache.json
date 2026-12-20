@@ -2763,6 +2763,16 @@
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
         {
+          "id": "https://news.yahoo.co.jp/articles/15cfcf43c50c344f893790e7e82f8d4edadaa473?source=rss",
+          "author": null,
+          "description": "２０日夜、大阪市旭区の市営住宅で火災が発生し、９人がけがをしました。 警察は、電気ストーブの消し忘れが出火原因とみて調べています。神戸・三宮のベトナム料理店で男性が刺され重傷負った事件 ベトナム国籍の",
+          "link": "https://news.yahoo.co.jp/articles/15cfcf43c50c344f893790e7e82f8d4edadaa473?source=rss",
+          "publishedOn": "2026-12-20T15:38:12.000Z",
+          "wordCount": 1681,
+          "title": "大阪・旭区の市営住宅火災で９人けが　電気ストーブの消し忘れが出火原因か　「火が出ている」火元の住人女性が通報(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00084271-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
           "id": "https://news.yahoo.co.jp/articles/de6077a7e8f32bc21e76ad841ba9395bec31b419?source=rss",
           "author": null,
           "description": "２０日未明、神戸・三宮のベトナム料理店で、ベトナム国籍とみられる男性が（２７）が包丁で刺されて重傷を負った事件で、警察はベトナム国籍で技能実習生の男（２４）を、殺人未遂容疑で逮捕しました。「口論になっ",
@@ -7991,26 +8001,6 @@
           "wordCount": 1646,
           "title": "“落ちない粘り”で合格祈願　特産品「山の芋」販売　兵庫・丹波篠山市(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083725-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/78792fcbc6227a851cc1dd4a8593bb488c0d6841?source=rss",
-          "author": null,
-          "description": "兵庫県三木市の自宅で、女性の首を絞めて殺害しようとしたとして、４０歳の男が逮捕されました。女性は、男の別居中の妻とみられ、意識不明の重体です。娘を殴る、叩きつける…父親のスマホから“暴行動画”見つかる",
-          "link": "https://news.yahoo.co.jp/articles/78792fcbc6227a851cc1dd4a8593bb488c0d6841?source=rss",
-          "publishedOn": "2026-11-21T04:18:37.000Z",
-          "wordCount": 1672,
-          "title": "自宅で女性の首絞め殺害しようとした疑い　４０歳男を逮捕　別居中の妻か　意識不明の重体　兵庫・三木市(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083723-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/01905d7b556281b825a3fe351c3967799193556d?source=rss",
-          "author": null,
-          "description": "大阪府箕面市で、サステナビリティやフードロス削減などをテーマにしたイベントが開催されています。5000円の購入で6500円分の食事ができる 大阪市が初めての「プレミアム付食事券」を発行へ 箕面市の「ウ",
-          "link": "https://news.yahoo.co.jp/articles/01905d7b556281b825a3fe351c3967799193556d?source=rss",
-          "publishedOn": "2026-11-21T04:18:27.000Z",
-          "wordCount": 1651,
-          "title": "フードロス削減を楽しく身近に体感　大阪・箕面市で「ＧＯＯＤ ＬＯＯＰ ＭＡＲＫＥＴ」開催(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083722-asahibcv-000-2-thumb.jpg?exp=10800"
         }
       ]
     },
@@ -9868,26 +9858,6 @@
           "wordCount": 1880,
           "title": "リビアの港でロシア船が爆発、ドローン攻撃とみられると当局",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/a198/live/5b2f71d0-e6ae-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/cwlyl6ymz841o#0",
-          "author": null,
-          "description": "米アンソロピックに所属する数学者が20日、同社のAI「クロード」を使い、数学の難問「リーマン予想」を証明したと主張した。数学者レヴェント・アルポーゲ氏が、自分のウエブサイトで発表した。「クロード」を使い、6週間で証明に成功したという。アンソロピックは19日、ハイテク株を扱う米ナスダックに新規上場したばかり。",
-          "link": "https://www.bbc.com/japanese/articles/cwlyl6ymz841o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-21T03:52:23.000Z",
-          "wordCount": 1721,
-          "title": "AIが数学の未解決問題「リーマン予想」を証明か　米アンソロピックの数学者が主張",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/78a0/live/a0688a80-e531-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/c61wr0wnnpxpo#0",
-          "author": null,
-          "description": "イギリスと欧州連合（EU）は20日、イギリスの食品輸出、排出量取引、青少年体験プログラムなどに関する合意に達した。バーナム英首相は、EUとのより緊密な関係構築に向けた選択肢について今後、協議していくと述べた。",
-          "link": "https://www.bbc.com/japanese/articles/c61wr0wnnpxpo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-21T03:45:57.000Z",
-          "wordCount": 1769,
-          "title": "英・EU、食品輸出や青少年プログラムなどで合意　関係深化を検討するとバーナム英首相",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/4b92/live/7ef50e70-e511-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     },
@@ -17592,21 +17562,6 @@
             "length": ""
           },
           "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127862/",
-          "author": null,
-          "description": "福本伸行氏の漫画「カイジ」シリーズの30周年記念企画として、「カイジ SPECIAL BOX 1996〜」が2027年2月2日に発売される。26年11月11日よりAmazonほかで注文を受け付け...",
-          "link": "https://anime.eiga.com/news/127862/",
-          "publishedOn": "2026-11-21T03:00:00.000Z",
-          "wordCount": 763,
-          "title": "「カイジ」30周年記念スペシャルボックス発売決定　ギャンブル大全や豪華3大付録、福本伸行と麻雀ができるチャンスも",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
         }
       ]
     },
@@ -20114,26 +20069,6 @@
           "wordCount": 215,
           "title": "ハガネ文庫2026年11月刊行のラインナップをご紹介。『奴隷スタートの古代ローマ転生で成り上がりRTA』の1冊",
           "imageUrl": "https://assets.ln-news.com/images/medias/17984f3947684e4b9eebbd3f4817f997.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127259",
-          "author": null,
-          "description": "DREノベルス発のアニメ『99回断罪されたループ令嬢ですが今世は「超絶愛され...",
-          "link": "https://ln-news.com/articles/127259",
-          "publishedOn": "2026-11-21T05:30:00.000Z",
-          "wordCount": 244,
-          "title": "アニメ『99回断罪されたループ令嬢ですが今世は「超絶愛されモード」ですって!?』は2027年放送開始",
-          "imageUrl": "https://assets.ln-news.com/images/medias/9460a7a7a7e240dab96601fa991cae49.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127270",
-          "author": null,
-          "description": "Kラノベブックス発のアニメ『転生貴族、鑑定スキルで成り上がる 第3期』第33...",
-          "link": "https://ln-news.com/articles/127270",
-          "publishedOn": "2026-11-21T04:00:00.000Z",
-          "wordCount": 238,
-          "title": "アニメ『転生貴族、鑑定スキルで成り上がる 第3期』第33話「積年の想い」のあらすじ＆先行カット解禁",
-          "imageUrl": "https://assets.ln-news.com/images/medias/ed67d22e0d03436d885d3afc189ae9af.jpg"
         }
       ]
     },
@@ -20847,6 +20782,16 @@
       "feedUrl": "https://logipara.com/feed",
       "siteUrl": "https://logipara.com",
       "articles": [
+        {
+          "id": "https://logipara.com/?p=13809",
+          "author": "watanabe@logipara.com",
+          "description": "大阪の謎解きをハシゴしてるのですが、終了後にドリンクを勧められる公演が多く、そのたびにアルコールを呑んでいたところ、もう、ね。（床に突っ伏したまま笑顔）",
+          "link": "https://logipara.com/diary-text/2026-12-21/",
+          "publishedOn": "2026-12-20T16:27:40.000Z",
+          "wordCount": 2743,
+          "title": "大阪京都",
+          "imageUrl": "https://logipara.com/wp/wp-content/uploads/2018/10/ろじキノコ-01.png"
+        },
         {
           "id": "https://logipara.com/?p=13807",
           "author": "watanabe@logipara.com",
