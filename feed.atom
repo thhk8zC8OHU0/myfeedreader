@@ -2,10 +2,435 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T01:17:32.695Z</updated>
+    <updated>2026-12-21T07:35:10.596Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[アップル、2027年に日本で他社製スマートウォッチでのiPhone通知返信などを開放へ。公取委年次報告で明らかに]]></title>
+        <id>https://gadget.phileweb.com/?p=140108</id>
+        <link href="https://gadget.phileweb.com/post-140108/"/>
+        <updated>2026-12-21T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[公正取引委員会は、2025年12月18日に全面施行された「スマホソフトウェア競争促進法」の初となる年次報告「スマホ法競争監視報告2026」（2026年12月18日公表）を公表した。そのなかで、アップルは2027年に日本国内でサードパーティ製スマートウォッチ向けに3つのiPhone機能を開放する予定と […]]]></summary>
+        <author>
+            <name>多根清史</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「家庭教師ヒットマンREBORN!」新プロジェクト始動、新アニメが製作決定]]></title>
+        <id>https://anime.eiga.com/news/128150/</id>
+        <link href="https://anime.eiga.com/news/128150/"/>
+        <updated>2026-12-21T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[「家庭教師ヒットマンREBORN!」の新プロジェクトが始動し、新アニメの製作決定が発表された。さらに新プロジェクトの始動を記念して、原作者・天野明氏の描き下ろしイラストと手書きコメントが発表。公...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【更新】JR和歌山線で運転見合わせ　4時半ごろ運転再開見込み(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/be0a9813737a8e9e1b9b4efc986f9af0ae50ece8?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/be0a9813737a8e9e1b9b4efc986f9af0ae50ece8?source=rss"/>
+        <updated>2026-12-21T07:06:36.000Z</updated>
+        <summary type="html"><![CDATA[ＪＲ西日本によりますと、２１日午後４時時点で和歌山線の王寺－高田駅間で列車の運転を見合わせているということです。ATMで他人名義のカード使い1000万円超を払い出しか 中国籍の男2人摘発 上位の指示役]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「呪術廻戦」4期「死滅回游 後編」27年10月放送開始　来栖華役に小清水亜美、天使役に沢城みゆき　PV第1弾も公開]]></title>
+        <id>https://anime.eiga.com/news/128153/</id>
+        <link href="https://anime.eiga.com/news/128153/"/>
+        <updated>2026-12-21T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[テレビアニメ「呪術廻戦」の第4期「死滅回游 後編」が2027年10月から放送されることが決まり、小清水亜美、沢城みゆきの出演も明らかとなった。第4期PV第1弾（https://youtu.be/...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[オーバーラップ文庫「全員俺のこと好きじゃん。」フェアが全国の書店にて開催]]></title>
+        <id>https://ln-news.com/articles/127510</id>
+        <link href="https://ln-news.com/articles/127510"/>
+        <updated>2026-12-21T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[オーバーラップ文庫の4シリーズを対象とした「全員俺のこと好きじゃん。」フェア...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ATMで他人名義のカード使い1000万円超を払い出しか　中国籍の男2人摘発　上位の指示役もいるとみて捜査(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/138405b3e2bd62da2876ea9743b1cb8038f061ce?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/138405b3e2bd62da2876ea9743b1cb8038f061ce?source=rss"/>
+        <updated>2026-12-21T06:54:31.000Z</updated>
+        <summary type="html"><![CDATA[大阪市北区で他人名義のキャッシュカードを使いＡＴＭから現金約１０９０万円を盗んだとして、大阪府警は中国籍の男２人を逮捕・送致したと２１日に発表しました。幹部自衛官逮捕 ホテル廊下で寝て注意され暴行か「]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[任天堂，AIを活用したゲームデータの圧縮技術を特許出願。ゲームソフトの容量削減とロード時間の短縮を両立させる狙い]]></title>
+        <id>https://www.4gamer.net/games/991/G999101/20261221020/</id>
+        <link href="https://www.4gamer.net/games/991/G999101/20261221020/"/>
+        <updated>2026-12-21T06:32:35.000Z</updated>
+        <summary type="html"><![CDATA[任天堂が米国で特許出願した，AIを活用したデータ圧縮技術の詳細が2026年12月17日に公開された。ゲームを構成するファイルごとに専用のAIモデルを用意し，ゲームソフトの容量削減とロード時間の短縮を両立させるのが狙いだ。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「劇場版ハイキュー!! VS 小さな巨人」27年6月4日に公開決定、ティザーPV披露　「バケモノたちの行くところ」新情報も]]></title>
+        <id>https://anime.eiga.com/news/128149/</id>
+        <link href="https://anime.eiga.com/news/128149/"/>
+        <updated>2026-12-21T06:30:00.000Z</updated>
+        <summary type="html"><![CDATA[「劇場版ハイキュー!! VS 小さな巨人」が2027年6月4日に公開されることが決まり、本編映像の一部を使用したティザーPV（https://youtu.be/S3iBRgoDH9g）が披露され...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ソニックレーシング クロスワールド」がセガの「Winter Sale」に登場]]></title>
+        <id>https://www.4gamer.net/games/918/G091863/20261221019/</id>
+        <link href="https://www.4gamer.net/games/918/G091863/20261221019/"/>
+        <updated>2026-12-21T06:11:43.000Z</updated>
+        <summary type="html"><![CDATA[ソニックレーシング クロスワールド ソニックレーシング クロスワールド Nintendo Switch 2 Edition ソニックレーシング クロスワールド ソニックレーシング クロスワールド ソニ…]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[外交官は法律を順守せよ……イギリスがサウジアラビアに警告、2人が国外逃亡との報道受け]]></title>
+        <id>https://www.bbc.com/japanese/articles/cxzddpg505r2o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cxzddpg505r2o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T05:57:15.000Z</updated>
+        <summary type="html"><![CDATA[イギリス外務省は20日、同国に駐在するすべての外交官はイギリスの法律を尊重しなければならないことを「サウジアラビア政府に明確に伝えた」と明らかにした。英紙サン・オン・サンデーが19日、ロンドン在住の女性2人からレイプ被害の通報があったあとにサウジアラビアの外交官2人がイギリスから逃亡した、と報じたのを受けたもの。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【訃報】声優の野田圭一さん死去 83歳「孤独のグルメ」「クロ現」「世界まる見え」ナレーション]]></title>
+        <id>http://www.2nn.jp/dqnplus/1797831369/</id>
+        <link href="http://www.2nn.jp/dqnplus/1797831369/"/>
+        <updated>2026-12-21T05:36:09.000Z</updated>
+        <summary type="html"><![CDATA[[2026年12月21日13時59分]
+声優の野田圭一(のだ・けいいち)さんが4日、大動脈解離のため亡くなった。83歳。所属事務所の青二プロダクションが21日、公式ホームページを通じて報告した。...
+https://egg.5ch.io/test/read.cgi/dqnplus/1797831369/]]></summary>
+        <author>
+            <name>朝一から閉店までφ ★</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[布団と電気ストーブが接触し出火か　住宅の寝室燃える火事　高齢女性けが(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/3d1065a5b40674684cf4204c913a9be5fccbd0c0?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/3d1065a5b40674684cf4204c913a9be5fccbd0c0?source=rss"/>
+        <updated>2026-12-21T05:33:41.000Z</updated>
+        <summary type="html"><![CDATA[２１日早朝、兵庫県西脇市の住宅で火事があり、住人の８２歳の女性が病院に搬送されました。寝室で、女性の布団が電気ストーブに接触して出火したとみられます。幹部自衛官逮捕 ホテル廊下で寝て注意され従業員を暴]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ディスプレイ搭載のサムスンXRグラス「Haean」、2027年10月目標で開発中と報道]]></title>
+        <id>https://gadget.phileweb.com/?p=140095</id>
+        <link href="https://gadget.phileweb.com/post-140095/"/>
+        <updated>2026-12-21T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[サムスンは、ディスプレイを搭載した初代Android XRスマートグラス（コードネーム「Haean」）について、2027年10月の発売を目指して開発していると報じられている。 韓国の財界・IT系報道メディアThe Bellが12月18日に報じた「Haean」というコードネームを持つこのスマートグラス […]]]></summary>
+        <author>
+            <name>多根清史</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『治癒魔法の間違った使い方 Season2』は2027年7月放送開始　リングル王国救命団の団長・ローズ役は井上喜久子さんが引継ぎ担当へ]]></title>
+        <id>https://ln-news.com/articles/127535</id>
+        <link href="https://ln-news.com/articles/127535"/>
+        <updated>2026-12-21T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[MFブックス発のアニメ『治癒魔法の間違った使い方 Season2』が、202...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イスラエル、新政権への抗議デモ相次ぐ　暴力に「屈しない」とアイゼンコット首相]]></title>
+        <id>https://www.bbc.com/japanese/articles/c61kk30mwlnko#0</id>
+        <link href="https://www.bbc.com/japanese/articles/c61kk30mwlnko?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T05:14:29.000Z</updated>
+        <summary type="html"><![CDATA[イスラエルで、アイゼンコット新首相の政権が発足後、ネタニヤフ前首相が支援する反政府デモが頻発し、暴力も発生している。19日のデモでは警備の警官数十人が負傷。アイゼンコット氏は閣僚に対し、「私たちは暴力に屈しない」と述べた。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ぷよぷよテトリス」シリーズ，全世界累計400万本販売を達成]]></title>
+        <id>https://www.4gamer.net/games/409/G040939/20261221012/</id>
+        <link href="https://www.4gamer.net/games/409/G040939/20261221012/"/>
+        <updated>2026-12-21T04:55:53.000Z</updated>
+        <summary type="html"><![CDATA[ぷよぷよテトリス ぷよぷよテトリス ぷよぷよテトリス ぷよぷよテトリス2 ぷよぷよテトリス2S ぷよぷよテトリス2 ぷよぷよテトリス2 ぷよぷよテトリス2 ぷよぷよテトリス2 ぷよぷよテトリス2 ぷよ…]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[秋本 治氏考案の新キャラクター「アイ」が両さんの相棒に。「こちら葛飾区亀有公園前派出所〜両さんの商店街物語〜」の最新情報を公開]]></title>
+        <id>https://www.4gamer.net/games/970/G097080/20261221013/</id>
+        <link href="https://www.4gamer.net/games/970/G097080/20261221013/"/>
+        <updated>2026-12-21T04:52:54.000Z</updated>
+        <summary type="html"><![CDATA[集英社ゲームズは2026年12月20日，「こちら葛飾区亀有公園前派出所〜両さんの商店街物語〜」の最新情報を公開した。原作者の秋本治氏が考案したオリジナルキャラクター「アイ」が両さんの相棒として登場するほか，建設可能な施設や登場キャラクターも明らかになった。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ヒズボラ支持者の大規模デモ、レバノン政府に抗議　ベイルート中心部からBBC報告]]></title>
+        <id>https://www.bbc.com/japanese/watch/cke88d005ze9o#0</id>
+        <link href="https://www.bbc.com/japanese/watch/cke88d005ze9o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T04:47:12.000Z</updated>
+        <summary type="html"><![CDATA[レバノンの政府とイスラム教シーア派組織ヒズボラの対立が激化する中、首都ベイルート中心部で20日、ヒズボラ支持者数万人が政府に対する抗議デモに参加した。BBCのヒューゴ・バシェーガ中東特派員が、ベイルートから報告する。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[幹部自衛官逮捕　ホテル廊下で寝て注意され暴行か「飲み過ぎて記憶にない」　駐屯地司令の陸将補「遺憾」(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/9df3e0c25a9dc7ea8dd18368bb562ff2cbc28990?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/9df3e0c25a9dc7ea8dd18368bb562ff2cbc28990?source=rss"/>
+        <updated>2026-12-21T04:31:08.000Z</updated>
+        <summary type="html"><![CDATA[２１日未明、京都市内のホテルで従業員の男性に頭や顔などを殴る暴行を加えたとして、京都府警は陸上自衛隊伊丹駐屯地所属の幹部自衛官の男を逮捕しました。伊丹駐屯地陸曹長は懲戒処分に 高機動車が横転する事故起]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ハーフブリックサイズで出力1.1kWのDC-DCコン]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/21/news017.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/21/news017.html"/>
+        <updated>2026-12-21T04:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Advanced EnergyのハーフブリックサイズDC-DCコンバーター「ADH1100」は、連続出力電力が1.1kWで、ピーク効率が96.9％を超える。入力電圧範囲は350～420V、出力電圧は50Vで、通信機器や医療機器、レーダーイメージング、試験・計測機器などの用途に向ける。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「SPY×FAMILY」劇場版第2弾は27年冬に公開、原作者が完全監修のオリジナルストーリー　TVアニメ第4期は27年10月放送]]></title>
+        <id>https://anime.eiga.com/news/128148/</id>
+        <link href="https://anime.eiga.com/news/128148/"/>
+        <updated>2026-12-21T04:30:00.000Z</updated>
+        <summary type="html"><![CDATA[アニメ「SPY×FAMILY」の劇場版第2弾とテレビアニメ「Season 4」の新情報が一挙発表された。 劇場版第2弾は、2027年冬に公開されることが決定。原作者・遠藤達哉氏が完全監修したオリ...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[オーストラリア内務省にサイバー攻撃、公共機関や企業への影響相次ぐ]]></title>
+        <id>https://www.bbc.com/japanese/articles/cqvgg3kr9x9mo#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cqvgg3kr9x9mo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T04:27:22.000Z</updated>
+        <summary type="html"><![CDATA[オーストラリア内務省は、サイバー攻撃によって「一部の非中核的なオンラインサービスに影響が出ている」として、対応にあたっている。オーストラリアではここ数週間、公共機関や企業を標的としたサイバー攻撃が相次いで起きている。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[オトメイトの24タイトルが対象のセール「HOLIDAY SALE（ホリデーセール）」，本日開始。最大50％オフ]]></title>
+        <id>https://www.4gamer.net/games/432/G043261/20261221009/</id>
+        <link href="https://www.4gamer.net/games/432/G043261/20261221009/"/>
+        <updated>2026-12-21T04:13:38.000Z</updated>
+        <summary type="html"><![CDATA[アイディアファクトリーは本日，オトメイトの24タイトルが最大50％オフで購入できる「HOLIDAYSALE（ホリデーセール）」を開始した。本セールでは，Switch用ソフト「燃えよ！乙女道士〜華遊恋語〜」「冬園サクリフィス」が初めてセール対象となる。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「カグラバチ」27年4月3日から放送決定　ABEMAでは無料で地上波同時・世界最速放送]]></title>
+        <id>https://anime.eiga.com/news/128147/</id>
+        <link href="https://anime.eiga.com/news/128147/"/>
+        <updated>2026-12-21T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[「週刊少年ジャンプ」（集英社刊）連載中の外薗健氏によるバトルアクション漫画「カグラバチ」が、2027年4月3日（毎週土曜：夜10時30分～）から、「ABEMA」にて無料で地上波同時・世界最速放送...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』第12話「冒険家デビュー」のあらすじ＆先行カット解禁]]></title>
+        <id>https://ln-news.com/articles/127531</id>
+        <link href="https://ln-news.com/articles/127531"/>
+        <updated>2026-12-21T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HJ文庫発のアニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIでオシロ用の測定アプリを生成する無料ツール]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/18/news073.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/18/news073.html"/>
+        <updated>2026-12-21T03:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Pico Technologyは、USBオシロスコープ「PicoScope」とAIコーディング支援ツールを接続する無料ソフトウェア「PicoBridge」の早期アクセス版を公開した。実施したい測定内容を自然言語でAIツールに伝えるだけで、独自の測定アプリケーションを作成できる。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『Googleの電話アプリ』コード中に全発着信の「通話メモ」と「録音」自動化の記述が見つかる]]></title>
+        <id>https://gadget.phileweb.com/?p=140088</id>
+        <link href="https://gadget.phileweb.com/post-140088/"/>
+        <updated>2026-12-21T03:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Android端末向け電話アプリ「Google の電話アプリ – 発信者番号と迷惑電話対策（Phone by Google）」のベータ版に、通話内容を録音・文字起こしする「通話メモ（Call Notes）」と標準の「通話の録音（Call Recording）」を、すべての発着信で自動的に […]]]></summary>
+        <author>
+            <name>多根清史</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ONE PIECE FILM GOD VALLEY」は27年8月6日公開【特報映像あり】]]></title>
+        <id>https://anime.eiga.com/news/128143/</id>
+        <link href="https://anime.eiga.com/news/128143/"/>
+        <updated>2026-12-21T03:30:00.000Z</updated>
+        <summary type="html"><![CDATA[尾田栄一郎氏が手がける世界的な人気漫画「ONE PIECE」の劇場版アニメ最新作「ONE PIECE FILM GOD VALLEY」が、2027年8月6日に全国で公開されることが明らかになり、...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ウクライナがクリミア橋をさらに攻撃、鉄道輸送が停止と]]></title>
+        <id>https://www.bbc.com/japanese/articles/ckreed55djn0o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/ckreed55djn0o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T03:14:56.000Z</updated>
+        <summary type="html"><![CDATA[ウクライナ軍参謀本部は20日、ロシアが2014年に一方的に併合したクリミア半島とロシアを結ぶ重要な橋を攻撃し、同半島への鉄道輸送が「完全に停止した」と発表した。ている。これはクリミアを孤立させ、軍事的な重要性を失わせるという広範な戦略の一環。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ぼーっとした状態で運転」２人死傷事故で男送検　大阪・岸和田市(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/7a87570b0352b7d4320398fae5d1630fe113c54f?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/7a87570b0352b7d4320398fae5d1630fe113c54f?source=rss"/>
+        <updated>2026-12-21T03:13:52.000Z</updated>
+        <summary type="html"><![CDATA[大阪府岸和田市の公園で２人が死傷した事故で、逮捕された男が「ぼーっとした状態で車を運転していた」と話していることが分かりました。車止め用ポールなぎ倒し 岸和田の公園に車突っ込み女性死亡 女児はマンホー]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[正月用の食材など並ぶ　京都・東寺で「終い弘法」(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/54643201ed35bf3eac3aa340140643f4acb23003?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/54643201ed35bf3eac3aa340140643f4acb23003?source=rss"/>
+        <updated>2026-12-21T03:13:36.000Z</updated>
+        <summary type="html"><![CDATA[京都の東寺で、年末恒例の縁日「終い弘法」が開かれています。 京都市南区の東寺では弘法大師・空海の月命日にあたる毎月２１日に縁日が開かれています。令和の福袋は“運試し”じゃない！？ファストフード店「損を]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イルカと光の特別演出　神戸須磨シーワールドで「ひかりのスマシー２０２６」(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/7679bcd9baaaecd02f4e88cd2c1efa068d858af9?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/7679bcd9baaaecd02f4e88cd2c1efa068d858af9?source=rss"/>
+        <updated>2026-12-21T03:12:59.000Z</updated>
+        <summary type="html"><![CDATA[イルカの迫力あるパフォーマンスを幻想的な照明とともに楽しむことができるイベントが、神戸で開かれています。令和の福袋は“運試し”じゃない！？ファストフード店「損をしないクーポン付き」福袋のワケ 神戸須磨]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「呪術廻戦 RUMBLE: SURVIVATON」，新たなプレイアブルキャラクター「パンダ」「東堂 葵」を発表]]></title>
+        <id>https://www.4gamer.net/games/015/G101555/20261221003/</id>
+        <link href="https://www.4gamer.net/games/015/G101555/20261221003/"/>
+        <updated>2026-12-21T03:10:25.000Z</updated>
+        <summary type="html"><![CDATA[集英社ゲームズは2026年12月19日，サバイバーズロワイアルゲーム「呪術廻戦RUMBLE:SURVIVATON」の新たなプレイアブルキャラクター「パンダ」「東堂葵」を発表した。本作は，ゴシックホラーカジュアルゲーム「VampireSurvivors」を開発したponcleが手掛ける作品だ。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自衛隊　高機動車が横転する事故で１人けが　伊丹駐屯地陸曹長を懲戒処分(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/87d3673bf88e0a60b7b26bfe87d8cc660ef0a42a?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/87d3673bf88e0a60b7b26bfe87d8cc660ef0a42a?source=rss"/>
+        <updated>2026-12-21T03:02:00.000Z</updated>
+        <summary type="html"><![CDATA[訓練で運転していた自衛隊車両を横転させ同乗する隊員に全治２カ月のけがをさせたとして、陸上自衛隊伊丹駐屯地は２１日、５０代の陸曹長を懲戒処分にしました。車止め用ポールなぎ倒し･･･公園にワゴン車突っ込み]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「続ポートピア連続殺人事件:忘却の埋葬」，主題歌は三浦大知さんと清塚信也さんによる「Abandon Oblivion」に決定。清塚さんは声優にも初挑戦]]></title>
+        <id>https://www.4gamer.net/games/041/G104110/20261218051/</id>
+        <link href="https://www.4gamer.net/games/041/G104110/20261218051/"/>
+        <updated>2026-12-21T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ジー・モードは本日，「続ポートピア連続殺人事件:忘却の埋葬」の主題歌が，三浦大知さんと清塚信也さんによる書き下ろし楽曲「AbandonOblivion」に決定したと発表した。本作の音楽を手掛ける清塚さんは，「スナックぱる」のマスター役で声優にも初挑戦する。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「僕のヒーローアカデミア」完全新作アニメ映画が製作決定　製作総指揮は原作者・堀越耕平　描かれるのは「OFAが、残り火が、デクの中から完全に消えた瞬間」]]></title>
+        <id>https://anime.eiga.com/news/128144/</id>
+        <link href="https://anime.eiga.com/news/128144/"/>
+        <updated>2026-12-21T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[「週刊少年ジャンプ」（集英社刊）で10年にわたって連載された、堀越耕平氏による大人気コミック「僕のヒーローアカデミア」（通称“ヒロアカ”）。このほど、完全新作アニメ映画「劇場版 僕のヒーローアカ...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[レバノン首都で大規模な反政府デモ　ヒズボラ支持者ら武装解除などに抗議]]></title>
+        <id>https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T02:48:37.000Z</updated>
+        <summary type="html"><![CDATA[レバノンで、イスラム教シーア派武装組織ヒズボラと政府の対立が激しさを増している。20日には首都ベイルートの中心部で、多数のヒズボラ支持者らが反政府デモを繰り広げた。参加者らが解散する際に発砲があり、少なくとも1人が死亡した。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「封神演義 逆命承天」，藤崎 竜氏が描き下ろした新ボス「龍王」を公開。太公望の弟子となる主人公・桃辰役は戸谷菊之介さんに]]></title>
+        <id>https://www.4gamer.net/games/041/G104118/20261221004/</id>
+        <link href="https://www.4gamer.net/games/041/G104118/20261221004/"/>
+        <updated>2026-12-21T02:42:53.000Z</updated>
+        <summary type="html"><![CDATA[集英社ゲームズは2026年12月19日，ローグライトアクション「封神演義逆命承天」の最新情報を公開した。原作者の藤崎竜氏が描き下ろした新ボス「龍王」が，封神計画後の人間界を脅かす存在として登場する。主人公の桃辰役を戸谷菊之介さんが務めることも明らかになった。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[鉛フリーが主流でも、電子機器の修理に鉛ハンダを使う理由]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/21/news032.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/21/news032.html"/>
+        <updated>2026-12-21T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[鉛フリーハンダを使うことが電気／電子業界の標準となって20年以上経過した。しかし、鉛フリーハンダは鉛含有ハンダ（以下、鉛ハンダ）に比べて融点が30～40℃も高く、修理時に基板が受ける熱のダメージが大きい。今回は基板の修理に鉛ハンダを使う話だ。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第21回小学館ライトノベル大賞の1次選考結果が発表]]></title>
+        <id>https://ln-news.com/articles/127526</id>
+        <link href="https://ln-news.com/articles/127526"/>
+        <updated>2026-12-21T02:00:00.000Z</updated>
+        <summary type="html"><![CDATA[第21回小学館ライトノベル大賞の1次選考結果の発表が行われた。応募総数1,7...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[原田知世のベスト盤に不備 ユニバーサルミュージック謝罪 40周年記念CDに「SAMPLE」の誤字]]></title>
+        <id>http://www.2nn.jp/dqnplus/1797817775/</id>
+        <link href="http://www.2nn.jp/dqnplus/1797817775/"/>
+        <updated>2026-12-21T01:49:35.000Z</updated>
+        <summary type="html"><![CDATA[スポニチアネックス取材班
+[ 2026年12月21日 08:41 ]
+ユニバーサルミュージックは公式サイトを通じ、歌手・原田知世のベストアルバム「原田知世のうたと音楽～デビュー40周年記念ベスト・アルバム」(通常盤)の...
+https://egg.5ch.io/test/read.cgi/dqnplus/1797817775/]]></summary>
+        <author>
+            <name>朝一から閉店までφ ★</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【平日限定】サンクトガーレン タップルームで、クラフトビールと”白ビール煮込みおでん”が楽しめるハッピーアワーを開始！［本厚木ミロード］]]></title>
+        <id>https://atsugi-lab.com/?p=64131</id>
+        <link href="https://atsugi-lab.com/sanktgallen-taproom-happyhour-2026/"/>
+        <updated>2026-12-21T01:44:27.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ふみえ＠あつらぼです。 急に冬の寒さが本格的になってきました！こんな時、真っ先に思いつくあったかメニューといえば、 「おでん！！」という方も多いのではないでしょうか★ そんな折、本厚木ミロード②・1Fにある「サンクトガーレン タ…]]></summary>
+        <author>
+            <name>fumie</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[『Unnamed Memory』原作完結を記念したオンラインくじが登場　chibi氏による原作イラストを使用したオリジナルグッズがラインナップ]]></title>
         <id>https://ln-news.com/articles/127407</id>
@@ -20297,16 +20722,6 @@ https://egg.5ch.io/test/read.cgi/dqnplus/1795298148/]]></summary>
         <summary type="html"><![CDATA[MFブックス刊『古城で暮らす私たち ～魔女と学者と少年の一見穏やかな日々～』...]]></summary>
         <author>
             <name>ラノベニュースオンライン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[現金約2500万円や金塊約20キロなど盗まれる　兵庫・西宮の住宅　(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/10ce0dfadddc040b77edbd46082c1ba54284ee6a?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/10ce0dfadddc040b77edbd46082c1ba54284ee6a?source=rss"/>
-        <updated>2026-11-21T13:22:10.000Z</updated>
-        <summary type="html"><![CDATA[２１日未明、兵庫県西宮市の住宅で、現金約２５００万円と金塊約２０キロなどが盗まれる事件がありました。 ２１日午前２時半ごろ、西宮市甲子園四番町にある会社役員の男性（４４）の自宅で、侵入者を検知する警報]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
         </author>
     </entry>
 </feed>
