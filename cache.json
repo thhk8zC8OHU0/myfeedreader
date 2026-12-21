@@ -7951,26 +7951,6 @@
           "wordCount": 1659,
           "title": "現金約2500万円や金塊約20キロなど盗まれる　兵庫・西宮の住宅　(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083729-asahibcv-000-2-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/6bf8befb7410a03275aea83a38dfdcaa79abab1d?source=rss",
-          "author": null,
-          "description": "大阪府枚方市で３歳の女の子が虐待死したとして両親が逮捕された事件で、女の子が通っていた保育園の関係者が取材に応じました。園の関係者は「未来が失われてしまった」、「何かできることがあったのではないかと自",
-          "link": "https://news.yahoo.co.jp/articles/6bf8befb7410a03275aea83a38dfdcaa79abab1d?source=rss",
-          "publishedOn": "2026-11-21T13:00:00.000Z",
-          "wordCount": 1681,
-          "title": "「未来が失われた」「何かできることがあったのではと自問」　大阪・枚方市の３歳女児死亡　保育園の関係者が無念の思いにじませる(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083728-asahibcv-000-2-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/2d03b2710859a1faf011d8ee821499ade29371b3?source=rss",
-          "author": null,
-          "description": "１７日夜、兵庫県明石市の公園で金品を奪う目的で３０代の男性を棒状のもので殴ったとして男子高校生が逮捕されました。同じ公園で前日の夜にも別の男性が殴られる事件があり警察が関連がないか調べています。自宅で",
-          "link": "https://news.yahoo.co.jp/articles/2d03b2710859a1faf011d8ee821499ade29371b3?source=rss",
-          "publishedOn": "2026-11-21T10:37:45.000Z",
-          "wordCount": 1690,
-          "title": "金品を奪う目的で公園で男性殴った疑い　１６歳の男子高校生を逮捕　兵庫・明石市(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00083727-asahibcv-000-1-view.jpg?exp=10800"
         }
       ]
     },
@@ -9836,6 +9816,16 @@
       "feedUrl": "https://rss.itmedia.co.jp/rss/2.0/edn.xml",
       "siteUrl": "https://edn.itmedia.co.jp/",
       "articles": [
+        {
+          "id": "https://edn.itmedia.co.jp/edn/articles/2612/21/news031.html",
+          "author": null,
+          "description": "ビシェイ・インターテクノロジーは、超小型の02016ケースサイズを採用したAEC-Q200認定の薄膜終端抵抗器「CHTA02016」を発表した。最大70GHzの用途に対応し、RFおよびマイクロ波アプリケーションの省スペース化と優れた信号品質に寄与する。すでにサンプルおよび製品を提供している。",
+          "link": "https://edn.itmedia.co.jp/edn/articles/2612/21/news031.html",
+          "publishedOn": "2026-12-21T00:00:00.000Z",
+          "wordCount": 2634,
+          "title": "02016サイズで100mW対応、超小型の薄膜終端抵抗器",
+          "imageUrl": "https://image.itmedia.co.jp/edn/articles/2612/21/cover_news031.jpg"
+        },
         {
           "id": "https://edn.itmedia.co.jp/edn/articles/2612/18/news069.html",
           "author": null,
@@ -13325,6 +13315,16 @@
       "siteUrl": "https://image-sensors-world.blogspot.com/",
       "articles": [
         {
+          "id": "https://image-sensors-world.blogspot.com/2026/12/videos-from-is-rochester.html",
+          "author": null,
+          "description": "The Rochester, New York chapter of the Society for Imaging Science and Technology (IS&T - imaging.org) has issued over the years a large number of instructional videos on its YouTube channel. The latest is from the well-known color expert Charles Poynton who discusses the problems of trying to produce the full range of original scene colors on a display (which is basically impossible).\nThe link for that video is https://www.youtube.com/watch?v=ncelVYI2g8I\nSome other recent additions:\nISO Digital Photography Standards - Ken Parulski\nhttps://www.youtube.com/watch?v=-ftw1aklHvU\n\n\nCustom Spectral Imaging for Historical Materials - Giorgio Trumpy\nhttps://www.youtube.com/watch?v=oRSxEj7HSzM \n\n\nFlexible Simulation Pipeline for Vision System Early Validation - \nPatrice Roulet Fontani & Julie Buquet\nhttps://www.youtube.com/watch?v=rlCWS9zXMhM\n\n\nImage Sensors and the Human Visual System - John McCarten\nhttps://www.youtube.com/watch?v=lJfrcF9RgMA\n\n\nThere are 33 of these videos posted altogether. Take a look; maybe there is something you can use.",
+          "link": "https://image-sensors-world.blogspot.com/2026/12/videos-from-is-rochester.html",
+          "publishedOn": "2026-12-20T22:55:28.681Z",
+          "wordCount": 3915,
+          "title": "Videos from IS&T Rochester",
+          "imageUrl": null
+        },
+        {
           "id": "https://image-sensors-world.blogspot.com/2026/12/a-sensor-startup-in-switzerland.html",
           "author": null,
           "description": "This is a sensor technology story I had to cobble together from various sources with somewhat uncertain links so if anyone has further details or corrections please submit them in the comments.\nIn July 2020 the European Research Council issued a grant to Professor Giuseppe Iacobucci at the University of Geneva for a project called MONOLITH (Monolithic Multi-Junction Picosecond Avalanche Detector for future physics experiments and applications) under which a device structure called PicoAD (Picosecond Avalanche Detector) that included an internal avalanche function was developed. Professor Iacobelli's website - Link - provides the background, work, and results.\nIn 2022, a proof-of-concept device was built and tested on a beamline but it appears that for work following that the sensors were built without the internal gain layer. Later papers describe testing a device without the layer. The program ended in 2025.\nSeeing potential outside the beamline, one of the MONOLITH team members, an analog designer, Thanushan Kugathasan, felt that the PicoAD technology deserved additional development and, with the help of the Swiss foundation FONGIT and other innovation hubs, started S-SENTIA, a fabless sensor company in Geneva.\nIt appears that rather than offer products, S-SENTIA will form partnerships with companies who see advantages in using the PicoAD technology in their products. Information on the technology, its characteristics, its potential applicability, and the current team are provided on its website - Link. \nI suspect this is only the bare bones of the story so any fleshing out is welcomed.",
@@ -13421,6 +13421,16 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=323912",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、セブンイレブンの新商品「たんぱく質が摂れる 冷製国産鶏レバー煮」を世界一詳しく調査しました。   【セブンイレブン】 […]\n投稿 【セブンイレブン】たんぱく質が摂れる 冷製国産鶏レバー煮【新作コンビニ惣菜】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/711sej-simmered-chicken-liver",
+          "publishedOn": "2026-12-20T23:38:08.000Z",
+          "wordCount": 1968,
+          "title": "【セブンイレブン】たんぱく質が摂れる 冷製国産鶏レバー煮【新作コンビニ惣菜】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/24479e87d5d419ea4fb3b7088f672143.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=323887",
           "author": "foodfighter",
@@ -14050,16 +14060,6 @@
           "wordCount": 1904,
           "title": "【スターバックス】濃い抹茶タルト【新作デザート・新メニュー】",
           "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/11/0bc1f641e9a65f8255ebb4e3f5f7b1d2.jpg"
-        },
-        {
-          "id": "https://foodfighter.jp/?p=322283",
-          "author": "foodfighter",
-          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、ファミリーマートの新商品「ギガ盛りソフト（チョコ）」を世界一詳しく調査しました。   【ファミマ】ギガ盛りソフト（チ […]\n投稿 【ファミマ】ギガ盛りソフト（チョコソフトクリーム）【店舗限定・新作アイス】 は 進撃のグルメ に最初に表示されました。",
-          "link": "https://foodfighter.jp/famima-soft-cream-giga-choco",
-          "publishedOn": "2026-11-21T12:05:25.000Z",
-          "wordCount": 1908,
-          "title": "【ファミマ】ギガ盛りソフト（チョコソフトクリーム）【店舗限定・新作アイス】",
-          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/11/2668efa598469336b11083740fc07b12.jpg"
         }
       ]
     },
@@ -17472,36 +17472,6 @@
             "length": ""
           },
           "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127904/",
-          "author": null,
-          "description": "伝説の復讐エンターテインメント「キル・ビル」と「キル・ビル Vol.2」をひとつの物語として再編集した「キル・ビル ザ・ホール・ブラッディー・アフェア」。Production I.Gが、オーレン...",
-          "link": "https://anime.eiga.com/news/127904/",
-          "publishedOn": "2026-11-21T12:00:00.000Z",
-          "wordCount": 798,
-          "title": "「キル・ビル」完全版、オーレン・イシイの壮絶な過去を描くProduction I.G制作アニメパート含む場面写真公開",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127898/",
-          "author": null,
-          "description": "放送時期が延期になっていたテレビアニメ「異世界マンチキン ‐HP1のままで最強最速ダンジョン攻略‐」が、2027年1月7日から放送されることが決定した。あわせて、キービジュアル第2弾、PV第2弾...",
-          "link": "https://anime.eiga.com/news/127898/",
-          "publishedOn": "2026-11-21T11:00:00.000Z",
-          "wordCount": 792,
-          "title": "「異世界マンチキン」27年1月7日から放送開始　新キービジュアル＆PV公開　主題歌も発表",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
         }
       ]
     },
@@ -17510,6 +17480,26 @@
       "feedUrl": "https://ln-news.com/feed",
       "siteUrl": "https://ln-news.com",
       "articles": [
+        {
+          "id": "https://ln-news.com/articles/127407",
+          "author": null,
+          "description": "電撃の新文芸刊『Unnamed Memory』より、オリジナルグッズが手に入...",
+          "link": "https://ln-news.com/articles/127407",
+          "publishedOn": "2026-12-21T00:30:00.000Z",
+          "wordCount": 269,
+          "title": "『Unnamed Memory』原作完結を記念したオンラインくじが登場　chibi氏による原作イラストを使用したオリジナルグッズがラインナップ",
+          "imageUrl": "https://assets.ln-news.com/images/medias/4f6527f0969d4caa91550ccce530eb2d.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127539",
+          "author": null,
+          "description": "2026年12月21日（月）～2026年12月27日（日）に発売するライ...",
+          "link": "https://ln-news.com/articles/127539",
+          "publishedOn": "2026-12-20T23:00:00.000Z",
+          "wordCount": 548,
+          "title": "今週の新刊情報：ダッシュエックス文庫、MF文庫J、スニーカー文庫、Kラノベブックスなど",
+          "imageUrl": "https://assets.ln-news.com/images/medias/a9b6c2a3c0234a759a699ad6837fc518.jpg"
+        },
         {
           "id": "https://ln-news.com/articles/127496",
           "author": null,
@@ -20275,16 +20265,6 @@
           "publishedOn": "2026-11-26T14:15:38.000Z",
           "wordCount": null,
           "title": "マジックバー【ジェラードン】【KOC披露ver】",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=pxoQWxghy6s",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=pxoQWxghy6s",
-          "publishedOn": "2026-11-21T11:31:44.000Z",
-          "wordCount": null,
-          "title": "初めてのカフェバイトで浮かれて、客に話しかけすぎちゃう主婦【ジェラードン】",
           "imageUrl": null
         }
       ]

@@ -2,10 +2,81 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-20T22:13:44.168Z</updated>
+    <updated>2026-12-21T01:17:32.695Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[『Unnamed Memory』原作完結を記念したオンラインくじが登場　chibi氏による原作イラストを使用したオリジナルグッズがラインナップ]]></title>
+        <id>https://ln-news.com/articles/127407</id>
+        <link href="https://ln-news.com/articles/127407"/>
+        <updated>2026-12-21T00:30:00.000Z</updated>
+        <summary type="html"><![CDATA[電撃の新文芸刊『Unnamed Memory』より、オリジナルグッズが手に入...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[02016サイズで100mW対応、超小型の薄膜終端抵抗器]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/21/news031.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/21/news031.html"/>
+        <updated>2026-12-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ビシェイ・インターテクノロジーは、超小型の02016ケースサイズを採用したAEC-Q200認定の薄膜終端抵抗器「CHTA02016」を発表した。最大70GHzの用途に対応し、RFおよびマイクロ波アプリケーションの省スペース化と優れた信号品質に寄与する。すでにサンプルおよび製品を提供している。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【セブンイレブン】たんぱく質が摂れる 冷製国産鶏レバー煮【新作コンビニ惣菜】]]></title>
+        <id>https://foodfighter.jp/?p=323912</id>
+        <link href="https://foodfighter.jp/711sej-simmered-chicken-liver"/>
+        <updated>2026-12-20T23:38:08.000Z</updated>
+        <summary type="html"><![CDATA[毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、セブンイレブンの新商品「たんぱく質が摂れる 冷製国産鶏レバー煮」を世界一詳しく調査しました。   【セブンイレブン】 […]
+投稿 【セブンイレブン】たんぱく質が摂れる 冷製国産鶏レバー煮【新作コンビニ惣菜】 は 進撃のグルメ に最初に表示されました。]]></summary>
+        <author>
+            <name>foodfighter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週の新刊情報：ダッシュエックス文庫、MF文庫J、スニーカー文庫、Kラノベブックスなど]]></title>
+        <id>https://ln-news.com/articles/127539</id>
+        <link href="https://ln-news.com/articles/127539"/>
+        <updated>2026-12-20T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月21日（月）～2026年12月27日（日）に発売するライ...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Videos from IS&T Rochester]]></title>
+        <id>https://image-sensors-world.blogspot.com/2026/12/videos-from-is-rochester.html</id>
+        <link href="https://image-sensors-world.blogspot.com/2026/12/videos-from-is-rochester.html"/>
+        <updated>2026-12-20T22:55:28.681Z</updated>
+        <summary type="html"><![CDATA[The Rochester, New York chapter of the Society for Imaging Science and Technology (IS&T - imaging.org) has issued over the years a large number of instructional videos on its YouTube channel. The latest is from the well-known color expert Charles Poynton who discusses the problems of trying to produce the full range of original scene colors on a display (which is basically impossible).
+The link for that video is https://www.youtube.com/watch?v=ncelVYI2g8I
+Some other recent additions:
+ISO Digital Photography Standards - Ken Parulski
+https://www.youtube.com/watch?v=-ftw1aklHvU
+
+
+Custom Spectral Imaging for Historical Materials - Giorgio Trumpy
+https://www.youtube.com/watch?v=oRSxEj7HSzM 
+
+
+Flexible Simulation Pipeline for Vision System Early Validation - 
+Patrice Roulet Fontani & Julie Buquet
+https://www.youtube.com/watch?v=rlCWS9zXMhM
+
+
+Image Sensors and the Human Visual System - John McCarten
+https://www.youtube.com/watch?v=lJfrcF9RgMA
+
+
+There are 33 of these videos posted altogether. Take a look; maybe there is something you can use.]]></summary>
+        <author>
+            <name>Image Sensors World</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月14日〜12月20日]]></title>
         <id>https://www.4gamer.net/games/040/G004099/20261220002/</id>
@@ -20234,66 +20305,6 @@ https://egg.5ch.io/test/read.cgi/dqnplus/1795298148/]]></summary>
         <link href="https://news.yahoo.co.jp/articles/10ce0dfadddc040b77edbd46082c1ba54284ee6a?source=rss"/>
         <updated>2026-11-21T13:22:10.000Z</updated>
         <summary type="html"><![CDATA[２１日未明、兵庫県西宮市の住宅で、現金約２５００万円と金塊約２０キロなどが盗まれる事件がありました。 ２１日午前２時半ごろ、西宮市甲子園四番町にある会社役員の男性（４４）の自宅で、侵入者を検知する警報]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「未来が失われた」「何かできることがあったのではと自問」　大阪・枚方市の３歳女児死亡　保育園の関係者が無念の思いにじませる(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/6bf8befb7410a03275aea83a38dfdcaa79abab1d?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/6bf8befb7410a03275aea83a38dfdcaa79abab1d?source=rss"/>
-        <updated>2026-11-21T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[大阪府枚方市で３歳の女の子が虐待死したとして両親が逮捕された事件で、女の子が通っていた保育園の関係者が取材に応じました。園の関係者は「未来が失われてしまった」、「何かできることがあったのではないかと自]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【ファミマ】ギガ盛りソフト（チョコソフトクリーム）【店舗限定・新作アイス】]]></title>
-        <id>https://foodfighter.jp/?p=322283</id>
-        <link href="https://foodfighter.jp/famima-soft-cream-giga-choco"/>
-        <updated>2026-11-21T12:05:25.000Z</updated>
-        <summary type="html"><![CDATA[毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、ファミリーマートの新商品「ギガ盛りソフト（チョコ）」を世界一詳しく調査しました。   【ファミマ】ギガ盛りソフト（チ […]
-投稿 【ファミマ】ギガ盛りソフト（チョコソフトクリーム）【店舗限定・新作アイス】 は 進撃のグルメ に最初に表示されました。]]></summary>
-        <author>
-            <name>foodfighter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「キル・ビル」完全版、オーレン・イシイの壮絶な過去を描くProduction I.G制作アニメパート含む場面写真公開]]></title>
-        <id>https://anime.eiga.com/news/127904/</id>
-        <link href="https://anime.eiga.com/news/127904/"/>
-        <updated>2026-11-21T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[伝説の復讐エンターテインメント「キル・ビル」と「キル・ビル Vol.2」をひとつの物語として再編集した「キル・ビル ザ・ホール・ブラッディー・アフェア」。Production I.Gが、オーレン...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[初めてのカフェバイトで浮かれて、客に話しかけすぎちゃう主婦【ジェラードン】]]></title>
-        <id>https://www.youtube.com/watch?v=pxoQWxghy6s</id>
-        <link href="https://www.youtube.com/watch?v=pxoQWxghy6s"/>
-        <updated>2026-11-21T11:31:44.000Z</updated>
-        <author>
-            <name>ジェラードンチャンネル</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「異世界マンチキン」27年1月7日から放送開始　新キービジュアル＆PV公開　主題歌も発表]]></title>
-        <id>https://anime.eiga.com/news/127898/</id>
-        <link href="https://anime.eiga.com/news/127898/"/>
-        <updated>2026-11-21T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[放送時期が延期になっていたテレビアニメ「異世界マンチキン ‐HP1のままで最強最速ダンジョン攻略‐」が、2027年1月7日から放送されることが決定した。あわせて、キービジュアル第2弾、PV第2弾...]]></summary>
-        <author>
-            <name>アニメ・声優ニュース - アニメハック</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[金品を奪う目的で公園で男性殴った疑い　１６歳の男子高校生を逮捕　兵庫・明石市(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/2d03b2710859a1faf011d8ee821499ade29371b3?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/2d03b2710859a1faf011d8ee821499ade29371b3?source=rss"/>
-        <updated>2026-11-21T10:37:45.000Z</updated>
-        <summary type="html"><![CDATA[１７日夜、兵庫県明石市の公園で金品を奪う目的で３０代の男性を棒状のもので殴ったとして男子高校生が逮捕されました。同じ公園で前日の夜にも別の男性が殴られる事件があり警察が関連がないか調べています。自宅で]]></summary>
         <author>
             <name>ABCニュース - Yahoo!ニュース</name>
         </author>
