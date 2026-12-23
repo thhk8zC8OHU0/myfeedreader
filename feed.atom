@@ -2,10 +2,484 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://thhk8zc8ohu0.github.io/myfeedreader/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-23T03:28:52.471Z</updated>
+    <updated>2026-12-23T10:42:42.202Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://thhk8zc8ohu0.github.io/myfeedreader/index.html"/>
     <link rel="self" href="https://thhk8zc8ohu0.github.io/myfeedreader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[孫の手でもウェルカムな猫]]></title>
+        <id>https://www.youtube.com/watch?v=9FQRGZilJ9Y</id>
+        <link href="https://www.youtube.com/watch?v=9FQRGZilJ9Y"/>
+        <updated>2026-12-23T10:30:02.000Z</updated>
+        <author>
+            <name>でえだらもっち!!</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3歳女児の暴行死事件　枚方市で検証会議始まる　市と児相は死亡直前2週間に少なくとも15回やりとり　なぜ一時保護に至らず？(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/e22357294cb1ce5b023df03791e6556e235b0ea2?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/e22357294cb1ce5b023df03791e6556e235b0ea2?source=rss"/>
+        <updated>2026-12-23T10:30:00.000Z</updated>
+        <summary type="html"><![CDATA[大阪府枚方市で当時3歳だった金尾英怜奈ちゃんが死亡した事件をめぐり、市の対応を検証する会議が23日、始まりました。死亡直前の約２週間 市と児相が電話などで１５回やりとり 枚方・３歳虐待死 市の検証会議]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クリスマスケーキを彩るイチゴ　収穫最盛期　和歌山・那智勝浦町(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/4de7431d66d245d75613675240a1822dcd6b2ce6?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/4de7431d66d245d75613675240a1822dcd6b2ce6?source=rss"/>
+        <updated>2026-12-23T10:27:16.000Z</updated>
+        <summary type="html"><![CDATA[クリスマスケーキを彩るイチゴの収穫が最盛期を迎えています。 和歌山県那智勝浦町で収穫されているのは、黒潮がもたらす温暖な気候で育った「くろしお苺」です。園児らサンタさんへ手紙 伊丹空港でクリスマスイベ]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大阪市立の小中学校で終業式　あすから約２週間の冬休みへ(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/685773209d8ceed5858c6261b5ad9a50bf0ab97d?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/685773209d8ceed5858c6261b5ad9a50bf0ab97d?source=rss"/>
+        <updated>2026-12-23T10:25:07.000Z</updated>
+        <summary type="html"><![CDATA[あす２４日から待ちに待った冬休みが始まります。 ２３日、大阪市立の多くの小中学校で２学期の終業式があり、中央区の南大江小学校では、児童らが教室で校長先生の話を聞きました。園児らサンタさんへ手紙 伊丹空]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[元交際相手の２３歳女性に液体浴びせ火をつけ殺害しようとした疑い　住居不詳・無職の３１歳男を逮捕　大阪・西成区(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/5a21537b212156e419a1e6570855f739bef8988f?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/5a21537b212156e419a1e6570855f739bef8988f?source=rss"/>
+        <updated>2026-12-23T10:20:01.000Z</updated>
+        <summary type="html"><![CDATA[女性が火をつけられて顔などに重いやけどを負いました。 住居不詳・無職の澤口宇志容疑者（３１）は２２日夜、大阪市西成区の路上で２３歳の女性に対し、ペットボトルに入った液体を浴びせ、何らかの方法で体や服に]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大阪－京都の普通運賃は５８０円→６３０円　大阪－三ノ宮は４２０円→４６０円に　ＪＲ西が２０２８年３月に全エリアで運賃値上げへ(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/317f52ddc495440eeadfab24086f76f85cfe26bd?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/317f52ddc495440eeadfab24086f76f85cfe26bd?source=rss"/>
+        <updated>2026-12-23T10:18:42.000Z</updated>
+        <summary type="html"><![CDATA[全てのエリアの運賃を値上げする方針です。 ＪＲ西日本は、２０２８年３月に全てのエリアで運賃を値上げする方針で、２３日付けで、国土交通大臣に対し認可申請をしたと発表しました。阪急電鉄 大阪梅田駅周辺の再]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[演奏会の売り上げなど約２２６万円を横領　中学校の女性教師を懲戒免職処分に　兵庫県教委(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/fc1756e4a71d0f4676ee90b28101e5ae4e7415cc?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/fc1756e4a71d0f4676ee90b28101e5ae4e7415cc?source=rss"/>
+        <updated>2026-12-23T10:10:56.000Z</updated>
+        <summary type="html"><![CDATA[兵庫県教育委員会は２３日、川西市立中学校の女性教師（３２）を懲戒免職処分にしたと発表しました。所属する吹奏楽連盟の演奏会の売り上げなど、計約２２６万円を横領したなどとしています。市からだまし取った公金]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【すごい！】本厚木への問い合わせが前年の約8.3倍に！「家賃が上がっても人気がある駅ランキング」ファミリー部門で神奈川県1位！]]></title>
+        <id>https://atsugi-lab.com/?p=64404</id>
+        <link href="https://atsugi-lab.com/news-honatsugi-rent-ranking202612/"/>
+        <updated>2026-12-23T10:10:53.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、タハラ＠あつらぼです。 またまた本厚木が、住まいに関するランキングで1位を獲得しました！ ※出典：株式会社LIFULLプレスリリース 2026年12月23日、不動産・住宅情報サービス「LIFULL HOME’S（ライ…]]></summary>
+        <author>
+            <name>田原</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3つのコースと腕前判定機能を備えた「コンソールアーカイブス 雷電DX」，12月24日配信。1997年発売の家庭用版を復刻]]></title>
+        <id>https://www.4gamer.net/games/069/G106967/20261223029/</id>
+        <link href="https://www.4gamer.net/games/069/G106967/20261223029/"/>
+        <updated>2026-12-23T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ハムスターは本日，「コンソールアーカイブス雷電DX」を2026年12月24日に配信すると発表した。セイブ開発が手掛けた縦スクロールシューティング「雷電DX」の家庭用版（1997年発売）を復刻した作品だ。内容の異なる3つのコースを収録し，それぞれに腕前判定機能を備えている。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【今期TVアニメランキング】「薬屋のひとりごと」首位　12月27日から27年冬アニメ「スピリットサークル」がスタート]]></title>
+        <id>https://anime.eiga.com/news/column/konki_ranking/128166/</id>
+        <link href="https://anime.eiga.com/news/column/konki_ranking/128166/"/>
+        <updated>2026-12-23T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[12月第4週の2026年秋アニメ録画ランキングは、「薬屋のひとりごと（第3期）第1クール」が、12週連続で首位となった。 2位の「ホタルの嫁入り」から4位の「氷の城壁（第2期）」までの順位も先週...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『ソードアート・オンライン』アニメガ×ソフマップ先行販売フェアが開催中]]></title>
+        <id>https://ln-news.com/articles/127529</id>
+        <link href="https://ln-news.com/articles/127529"/>
+        <updated>2026-12-23T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[電撃文庫発のアニメ『ソードアート・オンライン』より、アニメガ×ソフマップ先行...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[竹本泉のSFコメディ漫画「来る日もねこめ～わく」27年春にTVアニメ化　1991年スタートの長寿シリーズ]]></title>
+        <id>https://anime.eiga.com/news/128179/</id>
+        <link href="https://anime.eiga.com/news/128179/"/>
+        <updated>2026-12-23T09:30:00.000Z</updated>
+        <summary type="html"><![CDATA[竹本泉氏によるSFコメディ漫画「来る日もねこめ～わく」がショートフォーマットでテレビアニメ化され、2027年春放送予定であることが分かった。続報は27年以降に順次発表。 25年に放送されたオリジ...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「みんなで空気読み。ワールド 韓国Ver.」，発売日が2027年1月28日に決定。韓国の日常を題材にした問題で「空気読めてる度」を診断]]></title>
+        <id>https://www.4gamer.net/games/031/G103121/20261223028/</id>
+        <link href="https://www.4gamer.net/games/031/G103121/20261223028/"/>
+        <updated>2026-12-23T09:20:18.000Z</updated>
+        <summary type="html"><![CDATA[グラビティゲームアライズは本日，PC/Switch2/Switch/iOS/Android向けの「みんなで空気読み。ワールド韓国Ver.」の発売日が2027年1月28日に決定したと発表した。本作は，日常の場面を描いた問題で「空気読めてる度」を診断するゲームシリーズの最新作で，韓国が舞台になっている。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[消防士を操り，敵が次々に生まれる火ダネを消せ。「アーケードアーカイブス2 ガズラー」，12月24日に配信]]></title>
+        <id>https://www.4gamer.net/games/069/G106956/20261223023/</id>
+        <link href="https://www.4gamer.net/games/069/G106956/20261223023/"/>
+        <updated>2026-12-23T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ハムスターは本日，「アーケードアーカイブス2ガズラー」を2026年12月24日に配信すると発表した。「ガズラー」は，1983年にテーカンから発売されたアクションゲームだ。消防士のガズラーを操作し，ステージ内で水を補給しながら，敵キャラクターの発生源となる火ダネを，次々に消していく。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ「ツイステ」シーズン2配信開始　ノンクレジットオープニング映像公開]]></title>
+        <id>https://anime.eiga.com/news/128178/</id>
+        <link href="https://anime.eiga.com/news/128178/"/>
+        <updated>2026-12-23T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ディズニープラスで12月23日から独占配信がスタートしたアニメ「ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～」のノンクレジットオープニング映像（...]]></summary>
+        <author>
+            <name>アニメ・声優ニュース - アニメハック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『前世弁護士の令嬢は今日も華麗に真実を見抜く』のコミカライズ連載が開始]]></title>
+        <id>https://ln-news.com/articles/127527</id>
+        <link href="https://ln-news.com/articles/127527"/>
+        <updated>2026-12-23T08:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Mノベルスf刊『前世弁護士の令嬢は今日も華麗に真実を見抜く』のコミカライズ連...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ニジェールがアラブ系住民を追放、隣国ナイジェリアは流入受け国境検問所を一部閉鎖]]></title>
+        <id>https://www.bbc.com/japanese/articles/c3vggwz8pj88o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/c3vggwz8pj88o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T08:27:24.000Z</updated>
+        <summary type="html"><![CDATA[ナイジェリアは22日、隣国ニジェールとの国境の検問所の一部を閉鎖した。ニジェールで軍当局がアラブ系住民約2万1000人を国外追放とし、その人たちがナイジェリアに流入しているのを受けたもの。追放された人たちの多くは、アラブ系コミュニティー「マハミド」の出身。ナイジェリア政府は、北東部のボルノ州とヨベ州に到着した人々を、マハミドの多くがルーツを持つ隣国チャドへ移送することを検討している。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【速報】ＪＲ西日本が運賃改定の認可を申請　２０２８年３月に全エリアで平均１０．４％値上げへ(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/69b43322d45f35f2c768ae9701deec3add7d70fd?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/69b43322d45f35f2c768ae9701deec3add7d70fd?source=rss"/>
+        <updated>2026-12-23T08:24:15.000Z</updated>
+        <summary type="html"><![CDATA[ＪＲ西日本は、２０２８年３月の運賃改定に向け、２３日付で国土交通大臣に、旅客運賃の上限変更などに関する認可申請をしたと発表しました。JRが「QRきっぷ」に変更へ 2031年春予定 切符のリサイクル容易]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阪急電鉄　大阪梅田駅周辺の再開発に約８２００億円　完成予定は２０３９年(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/3434cd4b824cf36d4e2e5d51fbd2d57ff9ced729?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/3434cd4b824cf36d4e2e5d51fbd2d57ff9ced729?source=rss"/>
+        <updated>2026-12-23T08:16:47.000Z</updated>
+        <summary type="html"><![CDATA[阪急電鉄が、阪急大阪梅田駅周辺の再開発計画について、規模やスケジュールの詳細を発表しました。総投資額は約８２００億円で、完成予定は２０３９年だとしています。大阪マルビル建て替え開始で「うめきた」に続き]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クリント・イーストウッドさん死去、96歳　米映画界の巨匠]]></title>
+        <id>https://www.bbc.com/japanese/articles/cmn44ypny1wwo#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cmn44ypny1wwo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T08:02:42.000Z</updated>
+        <summary type="html"><![CDATA[アメリカの俳優で映画監督のクリント・イーストウッドさんが22日死去した。96歳だった。数多くのハリウッドのスターの中でも象徴的な存在だった。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1993年にKONAMIが発売したファンタジーアクション「ガイアポリス 黄金鷹の剣」がアケアカに登場。12月24日配信]]></title>
+        <id>https://www.4gamer.net/games/069/G106951/20261223022/</id>
+        <link href="https://www.4gamer.net/games/069/G106951/20261223022/"/>
+        <updated>2026-12-23T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ハムスターは本日，「アーケードアーカイブス2ガイアポリス黄金鷹の剣」と「アーケードアーカイブスガイアポリス黄金鷹の剣」を2026年12月24日に配信すると発表した。1993年にKONAMIが発売したファンタジーアクションで，3人のキャラクターから1人を選び，装備や経験値で強化しながら世界各地を冒険する。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[血液がんが骨髄の環境を壊す仕組み解明　「血液の土台」守る新たな治療戦略の手がかりに　阪大など(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/df030d904ee3996617335aa1e2d347e7e317d6e9?source=rss"/>
+        <updated>2026-12-23T07:45:10.000Z</updated>
+        <summary type="html"><![CDATA[白血病などの血液がんが正常な血液をつくる骨髄の環境を壊す仕組みを解明したと、大阪大学などの研究グループが２２日に発表しました。妊娠中に防水・殺虫スプレーを使うと子どもの腎泌尿器の異常に関わる 兵庫医大]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[サムスン電子、AI需要で社内事業別の賞与に格差。メモリーは満額100%、モバイルは25%に。AI需要による価格高騰が社内で明暗]]></title>
+        <id>https://gadget.phileweb.com/?p=140419</id>
+        <link href="https://gadget.phileweb.com/post-140419/"/>
+        <updated>2026-12-23T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[AIブームによるメモリー需要の急拡大を受け、メモリー不足と高騰が続いている。こうしたなか、サムスン電子が2026年下半期の目標達成インセンティブ（TAI）として、デバイスソリューション（DS）部門の社員に基本給の最大100%（メモリ事業部は100%）に相当する賞与を支給すると報じられている。 韓国メ […]]]></summary>
+        <author>
+            <name>多根清史</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[木造２階建て住宅半焼　焼け跡から男性遺体　６０代の住人と連絡取れず　大阪・門真市(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/bb5aa8ee6bbbb39c5e456dc4c2eaedf187ce0ff5?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/bb5aa8ee6bbbb39c5e456dc4c2eaedf187ce0ff5?source=rss"/>
+        <updated>2026-12-23T07:12:04.000Z</updated>
+        <summary type="html"><![CDATA[２３日朝、大阪府門真市の住宅で火事があり、男性が死亡しました。住人の６０代の男性と連絡が取れていません。女性にペットボトルの液体浴びせ 火をつけて殺害しようとした疑い ３１歳男逮捕 女性は負傷 大阪・]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ブラウザゲーム『異世界のんびり農家 ドリーミーライフ』正式サービスが開始]]></title>
+        <id>https://ln-news.com/articles/127520</id>
+        <link href="https://ln-news.com/articles/127520"/>
+        <updated>2026-12-23T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[エンターブレイン単行本『異世界のんびり農家』のブラウザゲーム『異世界のんびり...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「バイオハザード レクイエム」，追加ストーリー「エコーズ オブ スペンサー」を含む3商品の予約受付開始。新作アニメ短編集やグッズの情報も]]></title>
+        <id>https://www.4gamer.net/games/917/G091773/20261223018/</id>
+        <link href="https://www.4gamer.net/games/917/G091773/20261223018/"/>
+        <updated>2026-12-23T06:41:00.000Z</updated>
+        <summary type="html"><![CDATA[カプコンは本日，「バイオハザードレクイエム」の追加ストーリー「エコーズオブスペンサー」を含む3商品の予約受付を順次開始した。いずれも2027年3月19日に発売予定で，あわせて「BABYMETAL」や「デビルメイクライ5」とのコラボ衣装の詳細も公開された。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[女性にペットボトルの液体浴びせ 火をつけて殺害しようとした疑い　３１歳男逮捕　女性は負傷　大阪・西成区(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/9c952735dd5a8282f82a7de6e358ed78174042c2?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/9c952735dd5a8282f82a7de6e358ed78174042c2?source=rss"/>
+        <updated>2026-12-23T06:11:15.000Z</updated>
+        <summary type="html"><![CDATA[大阪市西成区の路上で２２日、女性（２３）にペットボトル入りの液体を浴びせ、何らかの方法で女性の体や着衣に火をつけて女性を殺害しようとしたとして、大阪府警は２３日、殺人未遂の疑いで無職の男（３１）を逮捕]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[妊娠中に防水・殺虫スプレーを使うと子どもの腎泌尿器の異常に関わる　兵庫医大など(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/37fb16e12136d565bc629742c9cf916050bb7e3f?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/37fb16e12136d565bc629742c9cf916050bb7e3f?source=rss"/>
+        <updated>2026-12-23T06:00:00.000Z</updated>
+        <summary type="html"><![CDATA[妊娠中に母親が防水スプレーやスプレー式殺虫剤などを使ったことと、２歳までに診断された子どもの腎臓や尿路の異常との間に関連がみられたとする解析結果が明らかになりました。兵庫医科大学（兵庫・西宮市）の研究]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「Hollow Knight: Silksong」，大型拡張第2弾「Steelslayer」を2027年に無料配信。ホーネットの命を狙う3人の暗殺者が登場]]></title>
+        <id>https://www.4gamer.net/games/450/G045027/20261223021/</id>
+        <link href="https://www.4gamer.net/games/450/G045027/20261223021/"/>
+        <updated>2026-12-23T05:52:29.000Z</updated>
+        <summary type="html"><![CDATA[TeamCherryは本日（2026年12月23日），探索型2Dアクション「HollowKnight:Silksong」の大型拡張第2弾「Steelslayer」を2027年に無料配信すると発表した。ホーネットの命を狙う3人の暗殺者が，ムシの王国「ファールーム」に出現する。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX、Starship完全回収に初めて成功。マスク氏悲願、「ロケット工学における聖杯」達成]]></title>
+        <id>https://gadget.phileweb.com/?p=140438</id>
+        <link href="https://gadget.phileweb.com/post-140438/"/>
+        <updated>2026-12-23T05:45:00.000Z</updated>
+        <summary type="html"><![CDATA[12月22日（現地時間）、SpaceXのCEOイーロン・マスク氏は、2012年以来「ロケット工学における聖杯」だと言い続けてきた「完全に迅速に再利用可能な軌道ロケット」を初めて実現した。 24基のStarlink衛星を軌道投入するFlight 16ミッションに使用された同社の大型ロケットStarsh […]]]></summary>
+        <author>
+            <name>Munenori Taniguchi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アップルが撤退したマイクロLED時計、サムスンが「Galaxy Watch」で量産へ？ 試験生産と検証が進行との報]]></title>
+        <id>https://gadget.phileweb.com/?p=140397</id>
+        <link href="https://gadget.phileweb.com/post-140397/"/>
+        <updated>2026-12-23T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[これまでサムスンやアップルのスマートウォッチは、画面にOLED（有機EL）パネルを採用してきた。そうしたなか、サムスンのMX（モバイルエクスペリエンス）部門が、Galaxy WatchシリーズのOLEDを置き換えられるか検証するため、サムスンディスプレイ製マイクロLEDパネルのサンプルをテストしてい […]]]></summary>
+        <author>
+            <name>多根清史</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール』EDテーマ「炎舞」の音源も解禁された放送直前PVが公開]]></title>
+        <id>https://ln-news.com/articles/127544</id>
+        <link href="https://ln-news.com/articles/127544"/>
+        <updated>2026-12-23T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[一迅社ノベルス発のアニメ『ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ロシアとウクライナが攻撃を激化、クリスマス停戦を目前に]]></title>
+        <id>https://www.bbc.com/japanese/articles/c62kkd87n445o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/c62kkd87n445o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T05:23:37.000Z</updated>
+        <summary type="html"><![CDATA[ロシアとウクライナの双方が、24日のクリスマス停戦の開始を前に、攻撃を激化させている。ウクライナ当局は22日、首都キーウと南部ザポリッジャがロシアの空爆を受け、少なくとも7人が死亡し、数十人が負傷したと発表。ロシア当局は、同国が占領するクリミア半島の橋にドローン攻撃があったとした。停戦は、12月24日、12月31日、1月6日からの計3回、48時間ずつ実施することになっている。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中国がMERSの感染例を報告、感染源は依然として不明]]></title>
+        <id>https://www.bbc.com/japanese/articles/cq14485m2p12o#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cq14485m2p12o?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T05:15:35.000Z</updated>
+        <summary type="html"><![CDATA[中国で中東呼吸器症候群（MERS）の感染例が確認され、感染源の特定が急務となっている。中国国内でのMERSの感染確認は10年以上ぶり。中国当局は18日、世界保健機関（WHO）に、検査で3件のMERS感染が確認されたと報告した。うち1件では患者が死亡している。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トランプ氏、イランへの追加攻撃は当面ないと　イスラエル・アイゼンコット新首相との初会談後に説明]]></title>
+        <id>https://www.bbc.com/japanese/articles/cm8xxe78ekzpo#0</id>
+        <link href="https://www.bbc.com/japanese/articles/cm8xxe78ekzpo?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T04:39:31.000Z</updated>
+        <summary type="html"><![CDATA[トランプ米大統領とイスラエルのアイゼンコット新首相が22日、初めて会談した。トランプ氏は会談後、イランに対するさらなる軍事行動は当面は計画していないと述べた。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「すいません」と声をかけただけで不審者扱いのこんな世の中じゃ]]></title>
+        <id>http://www.2nn.jp/dqnplus/1798000442/</id>
+        <link href="http://www.2nn.jp/dqnplus/1798000442/"/>
+        <updated>2026-12-23T04:34:02.000Z</updated>
+        <summary type="html"><![CDATA[(兵庫)神戸市垂水区塩屋町大谷付近で声かけ　12月19日
+2026/12/22
+兵庫県警によると、12月19日午前2時頃、神戸市垂水区塩屋町大谷付近の路上で、成人女性への声かけが発生しました。(実行者の特徴:男性、黒色パʌ...
+https://egg.5ch.io/test/read.cgi/dqnplus/1798000442/]]></summary>
+        <author>
+            <name>◆u4IbeIQ07Y 武者小路バヌアツ ★</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トルコ・バヌアツ両国籍の詐欺容疑者を米国引き渡し 37歳男、都内で身柄拘束]]></title>
+        <id>http://www.2nn.jp/dqnplus/1798000165/</id>
+        <link href="http://www.2nn.jp/dqnplus/1798000165/"/>
+        <updated>2026-12-23T04:29:25.000Z</updated>
+        <summary type="html"><![CDATA[詐欺容疑者を米国引き渡し　37歳男、都内で身柄拘束法務省は23日、米連邦捜査局(FBI)が捜査する詐欺事件に関与したとして、米政府から引き渡し請求があったトルコ、バヌアツ両国籍のスー・ユアンミャオ容疑者(37)に...
+https://egg.5ch.io/test/read.cgi/dqnplus/1798000165/]]></summary>
+        <author>
+            <name>◆u4IbeIQ07Y 武者小路バヌアツ ★</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「Minecraft」のキャンペーン，全国のくら寿司で2027年1月8日から開催。特別な景品やオリジナルグッズが入手できるほか，限定メニューも登場]]></title>
+        <id>https://www.4gamer.net/games/126/G012627/20261223001/</id>
+        <link href="https://www.4gamer.net/games/126/G012627/20261223001/"/>
+        <updated>2026-12-23T04:21:22.000Z</updated>
+        <summary type="html"><![CDATA[くら寿司は本日，サンドボックスゲーム「Minecraft」のキャンペーンを2027年1月8日から全国の店舗で開催すると発表した。本キャンペーンでは，特別な景品やオリジナルグッズが手に入るほか，限定メニューが登場する。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[市からだまし取った公金は風俗店への支払いなどに充てたか　詐欺罪で起訴の前阿波市長を保釈　徳島(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/95abf31e3e20e577cfaacc52f194575eab616e1e?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/95abf31e3e20e577cfaacc52f194575eab616e1e?source=rss"/>
+        <updated>2026-12-23T04:20:43.000Z</updated>
+        <summary type="html"><![CDATA[徳島県阿波市の前市長が、市の公金をだまし取ったとして詐欺の罪で起訴された事件で、前市長がだまし取った金を風俗店への支払いなどに使ったとみられることがわかりました。前阿波市長を再逮捕 ６６回にわたり架空]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【ローソン】ふぐの昆布和え かぼすぽん酢付き【新作コンビニ惣菜】]]></title>
+        <id>https://foodfighter.jp/?p=324077</id>
+        <link href="https://foodfighter.jp/lawson-fugu"/>
+        <updated>2026-12-23T04:04:30.000Z</updated>
+        <summary type="html"><![CDATA[毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、ローソンの新商品「ふぐの昆布和え かぼすぽん酢付き」を世界一詳しく調査しました。   【ローソン】ふぐの昆布和え か […]
+投稿 【ローソン】ふぐの昆布和え かぼすぽん酢付き【新作コンビニ惣菜】 は 進撃のグルメ に最初に表示されました。]]></summary>
+        <author>
+            <name>foodfighter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アニメ『転生したら剣でしたII』第12話「最後の晩餐はカレーでした」のあらすじ＆先行カット解禁]]></title>
+        <id>https://ln-news.com/articles/127541</id>
+        <link href="https://ln-news.com/articles/127541"/>
+        <updated>2026-12-23T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[GCノベルズ発のアニメ『転生したら剣でしたII』第12話「最後の晩餐はカレー...]]></summary>
+        <author>
+            <name>ラノベニュースオンライン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[名作シューティング「斑鳩」に関して，トレジャーが公式Xで謎めいたメッセージを投稿。2027年に何が起こるのか？]]></title>
+        <id>https://www.4gamer.net/games/236/G023663/20261223007/</id>
+        <link href="https://www.4gamer.net/games/236/G023663/20261223007/"/>
+        <updated>2026-12-23T03:43:47.000Z</updated>
+        <summary type="html"><![CDATA[名作シューティング「斑鳩」に関して，何かが起こるのかもしれない。トレジャーは2026年12月21日，アーケード版の稼働25周年にちなんだ「2027年には逃げ場がない（NOREFUGE）」という謎めいたメッセージを公式Xアカウントに投稿した。イギリスの出版社LostInCultも同様のメッセージを発信している。]]></summary>
+        <author>
+            <name>4Gamer.net − Switch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「世界一鳴き声の大きな飼い猫」　ギネス世界記録に認定]]></title>
+        <id>https://www.bbc.com/japanese/watch/cw9881mj954do#0</id>
+        <link href="https://www.bbc.com/japanese/watch/cw9881mj954do?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-23T03:42:02.000Z</updated>
+        <summary type="html"><![CDATA[ギネスワールドレコーズは18日、イギリス・ノッティンガムで暮らす猫の「ドーナツ」を、「世界一鳴き声の大きな飼い猫」に認定した。その声量は掃除機の音に匹敵するという。]]></summary>
+        <author>
+            <name>BBC Japanese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[園児らサンタさんへ手紙　伊丹空港でクリスマスイベント　フィンランドのサンタクロース村に届けるメッセージカード(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/9351a6cc8639fbcb0f53bdf813ac37a549279316?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/9351a6cc8639fbcb0f53bdf813ac37a549279316?source=rss"/>
+        <updated>2026-12-23T03:37:58.000Z</updated>
+        <summary type="html"><![CDATA[クリスマスを前に、伊丹空港でサンタクロースに手紙を書くイベントが開かれました。 伊丹空港では２３日、近くの保育園の園児らを招いてクリスマスイベントが行われました。寒さが苦手なカピバラたちに「ゆず湯」の]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[タンクローリーでひき逃げか　運転手の４５歳男逮捕　７３歳女性死亡　容疑を否認　堺市(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/8c84b8d1f73a5cc0f9e74202c79954c7f244b87d?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/8c84b8d1f73a5cc0f9e74202c79954c7f244b87d?source=rss"/>
+        <updated>2026-12-23T03:35:35.000Z</updated>
+        <summary type="html"><![CDATA[堺市で２２日、高齢女性をタンクローリーでひき逃げして死亡させたとして、トラック運転手の男が逮捕されました。「女性はねた後ひきずりながら右折」 タンクローリーがひき逃げか ７０代とみられる女性死亡 堺市]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[死亡直前の約２週間　市と児相が電話などで１５回やりとり　枚方・３歳虐待死　市の検証会議始まる(ABCニュース)]]></title>
+        <id>https://news.yahoo.co.jp/articles/8b515aa94d8e8989f1788b352ffbcd1ba87db164?source=rss</id>
+        <link href="https://news.yahoo.co.jp/articles/8b515aa94d8e8989f1788b352ffbcd1ba87db164?source=rss"/>
+        <updated>2026-12-23T03:33:53.000Z</updated>
+        <summary type="html"><![CDATA[大阪府枚方市で３歳の女の子を虐待し、殺害したとして父親が起訴された事件で、枚方市と大阪府が少なくとも１５回、連絡を取り合っていたことがわかりました。【物議】「発達特性の子らを指してポンコツと表現したこ]]></summary>
+        <author>
+            <name>ABCニュース - Yahoo!ニュース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[耐量子計算機暗号対応　スマートデバイス用セキュリティチップ]]></title>
+        <id>https://edn.itmedia.co.jp/edn/articles/2612/23/news008.html</id>
+        <link href="https://edn.itmedia.co.jp/edn/articles/2612/23/news008.html"/>
+        <updated>2026-12-23T03:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Goodixの「GSE30」は、従来の暗号技術とハードウェアアクセラレーションによる耐量子計算機暗号（PQC）を組み合わせたセキュリティチップだ。暗号処理をホストプロセッサからオフロードすることで、ソフトウェア処理の負荷や消費電力を低減する。]]></summary>
+        <author>
+            <name>EDN Japan 最新記事一覧</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Google「AI検索でウェブサイト閲覧が減少」を認める記述のブログ記事を削除。「編集上の過失」と釈明]]></title>
         <id>https://gadget.phileweb.com/?p=140410</id>
@@ -21146,49 +21620,6 @@ https://egg.5ch.io/test/read.cgi/dqnplus/1795488295/]]></summary>
         <summary type="html"><![CDATA[GAノベル発のアニメ『冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができ...]]></summary>
         <author>
             <name>ラノベニュースオンライン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「今度はもっといいCEOになる」NVIDIAファン氏 本社で社員出迎え]]></title>
-        <id>http://www.2nn.jp/dqnplus/1795473736/</id>
-        <link href="http://www.2nn.jp/dqnplus/1795473736/"/>
-        <updated>2026-11-23T22:42:16.000Z</updated>
-        <summary type="html"><![CDATA[NVIDIA CEO復帰
-(2026年11月24日 6:37更新)
-米エヌビディアの最高経営責任者(CEO)に復帰したジェンスン・ファン氏が本社で歓迎される様子の動画が23日、SNSに投稿された。取引先元幹部らとの不倫が明らかになり突然...
-https://egg.5ch.io/test/read.cgi/dqnplus/1795473736/]]></summary>
-        <author>
-            <name>朝一から閉店までφ ★</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[『うちの村だけは幸せであれ ～前世の知識と魔法の力で守り抜け念願の領地～』のコミカライズ配信が開始]]></title>
-        <id>https://ln-news.com/articles/127254</id>
-        <link href="https://ln-news.com/articles/127254"/>
-        <updated>2026-11-23T21:00:00.000Z</updated>
-        <summary type="html"><![CDATA[GAノベル刊『うちの村だけは幸せであれ ～前世の知識と魔法の力で守り抜け念願...]]></summary>
-        <author>
-            <name>ラノベニュースオンライン</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[女子高校生のスカート内にスマホ差し入れたら体操ズボン　逃走後「夜も眠れず」出頭した51歳の男を逮捕(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/86db058c265aeb87180d4569181f6ead068597a2?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/86db058c265aeb87180d4569181f6ead068597a2?source=rss"/>
-        <updated>2026-11-23T18:10:38.000Z</updated>
-        <summary type="html"><![CDATA[今月４日、兵庫県のＪＲ明石駅の上りエスカレーターで、女子高校生のスカート内にスマートフォンを差し入れて下着を撮影しようとした疑いで、５１歳の会社員の男が逮捕されました。 警察によりますと、女子高校生が]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【速報】「黒煙が出ている」　兵庫県・明石市で住宅火災　１人死亡　住人の７０代男性と連絡取れず(ABCニュース)]]></title>
-        <id>https://news.yahoo.co.jp/articles/b64f4d65bfec8313cb7428578a7e4fdb49b97018?source=rss</id>
-        <link href="https://news.yahoo.co.jp/articles/b64f4d65bfec8313cb7428578a7e4fdb49b97018?source=rss"/>
-        <updated>2026-11-23T16:53:25.000Z</updated>
-        <summary type="html"><![CDATA[２３日夜、兵庫県明石市の住宅で火事があり、焼け跡から１人の遺体が見つかりました。 ２３日午後１０時４０分ごろ、明石市大久保町西島の住宅で「１階の窓から黒煙が出ている」と消防に通報がありました。 消防車]]></summary>
-        <author>
-            <name>ABCニュース - Yahoo!ニュース</name>
         </author>
     </entry>
 </feed>
