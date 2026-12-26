@@ -2764,16 +2764,6 @@
           "wordCount": 8004,
           "title": "オカルトサスペンスADV「覗怪（しかい）」，独自システム「覗怪モード」紹介映像を公開。深夜に怪異の目となり，登場人物の私生活を覗く",
           "imageUrl": "https://www.4gamer.net/games/036/G103670/20261127001/SS/005.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/144/G014484/20261127003/",
-          "author": null,
-          "description": "EpicGamesは本日（2026年11月27日），「フォートナイト」のアイテムショップに並ぶ今週の新商品と登場日を公開した。11月28日（日本時間）には，「ドキドキ文芸部！」のモニカ，サヨリ，ナツキ，ユリが，原作でおなじみの制服姿のコスチュームとして登場する。",
-          "link": "https://www.4gamer.net/games/144/G014484/20261127003/",
-          "publishedOn": "2026-11-27T01:31:03.000Z",
-          "wordCount": 8403,
-          "title": "「フォートナイト」，アイテムショップの新ラインナップを公開。「ドキドキ文芸部！」のコスチュームは11月28日登場",
-          "imageUrl": "https://www.4gamer.net/games/144/G014484/20261127003/SS/001.jpg"
         }
       ]
     },
@@ -2782,6 +2772,46 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/dead003aea0bec8b540df5c1e81bff7e04ed271e?source=rss",
+          "author": null,
+          "description": "本四高速とネクスコ西日本によりますと、２６日午後６時半現在、以下の高速道路が通行止めになっています。（いずれも上下線）大阪や京都、神戸など近畿各地で初雪を観測・神戸淡路鳴門道 東浦ＩＣ～津名一宮ＩＣ・",
+          "link": "https://news.yahoo.co.jp/articles/dead003aea0bec8b540df5c1e81bff7e04ed271e?source=rss",
+          "publishedOn": "2026-12-26T10:00:08.000Z",
+          "wordCount": 1650,
+          "title": "【大雪】神戸淡路鳴門道・阪和道・関空自動車道で通行止め（２６日午後６時半時点）(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00084384-asahibcv-000-2-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/15338a6ff1db9d6f902e10feb684ce42cd10397d?source=rss",
+          "author": null,
+          "description": "近畿地方ではあす２７日夕方にかけて大雪となる見込みで、積雪や路面の凍結による交通障害に警戒が必要です。近鉄吉野線・下市口～吉野間で運転見合わせ 降雪によるポイント故障、竹の垂れ下がりによる停電のため",
+          "link": "https://news.yahoo.co.jp/articles/15338a6ff1db9d6f902e10feb684ce42cd10397d?source=rss",
+          "publishedOn": "2026-12-26T09:56:47.000Z",
+          "wordCount": 1669,
+          "title": "【大雪】近畿であす２７日にかけ交通障害に警戒を　ＪＲ山陰線は午後８時から運転取りやめ　あす朝に舞鶴線・播但線など運転取りやめへ(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00084383-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/5c1eefcb5ec070057ae345b8c33b5c26b4f0aa21?source=rss",
+          "author": null,
+          "description": "京都市の京都文化博物館で、能登半島地震からの復興を支援する「輪島出張朝市」が開かれています。京都の小学生が竹灯籠に祈りの言葉 阪神淡路大震災「１．１７のつどい」 神戸に届ける“思い” 「輪島出張朝市」",
+          "link": "https://news.yahoo.co.jp/articles/5c1eefcb5ec070057ae345b8c33b5c26b4f0aa21?source=rss",
+          "publishedOn": "2026-12-26T09:46:59.000Z",
+          "wordCount": 1661,
+          "title": "能登半島地震からの復興支援　京都文化博物館で「輪島出張朝市」　あす２７日まで開催(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00084381-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/02bfc99b9b0a74ba86619ad02747e4bf6c088681?source=rss",
+          "author": null,
+          "description": "子どもたちに稽古事の楽しさを知ってもらおうと、宝塚音楽学校でバレエや日本舞踊の体験レッスンが開かれました。”未”来に向かって”メェ”いっぱい 大阪・通天閣で「干支の引き継ぎ式」 元プロ野球選手・糸井嘉",
+          "link": "https://news.yahoo.co.jp/articles/02bfc99b9b0a74ba86619ad02747e4bf6c088681?source=rss",
+          "publishedOn": "2026-12-26T09:44:45.000Z",
+          "wordCount": 1629,
+          "title": "冬休みの子どもたちにバレエや日本舞踊の体験レッスン　宝塚音楽学校附属「宝塚コドモアテネ」(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00084382-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/c8de0588c1f5b49a6787ec4679270cd32d349437?source=rss",
           "author": null,
@@ -8231,26 +8261,6 @@
           "wordCount": 1655,
           "title": "女性を風俗店にあっせんした疑いで逮捕された男性を不起訴処分　大阪地検(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00083811-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/a120cc995fbcf6ba25e178ffcbe4c6359d62f42c?source=rss",
-          "author": null,
-          "description": "世界的女子プロレスラー「ＡＳＵＫＡ」さんが大阪市の大淀警察署の一日警察署長に就任しました。\"熱波師警部補”サウナで詐欺への注意喚起 「いい風呂の日」熱風送り呼びかけ 自ら講習受けイベント臨む 大阪 試",
-          "link": "https://news.yahoo.co.jp/articles/a120cc995fbcf6ba25e178ffcbe4c6359d62f42c?source=rss",
-          "publishedOn": "2026-11-27T01:45:03.000Z",
-          "wordCount": 1702,
-          "title": "世界的プロレスラー「ASUKA」さんが一日警察署長　「ＷＷＥ」で数々のタイトル獲得(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00083812-asahibcv-000-2-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/4b2ec1e80bdbf05260ae5a3abd5ae4f043ad9e59?source=rss",
-          "author": null,
-          "description": "２７日未明、大阪府堺市の路上で女性が倒れているのが見つかり、その後、死亡しました。 現場には女性が引きずられたとみられる跡があり、警察は死亡ひき逃げ事件として捜査しています。 ２７日午前３時すぎ、堺市",
-          "link": "https://news.yahoo.co.jp/articles/4b2ec1e80bdbf05260ae5a3abd5ae4f043ad9e59?source=rss",
-          "publishedOn": "2026-11-26T21:35:26.000Z",
-          "wordCount": 1668,
-          "title": "【速報】「ごみのようなものをひいたかもしれない」大阪・堺市で死亡ひき逃げ事件　５０代男性が警察に申告(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00083810-asahibcv-000-4-view.jpg?exp=10800"
         }
       ]
     },
@@ -10218,16 +10228,6 @@
           "wordCount": 1770,
           "title": "ミャンマー大統領、ジェノサイド認定したICJ判決の一部には従わないと表明",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/7152/live/395fc860-e975-11f1-acd8-af22a7ebb474.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/cmj4rww1npreo#0",
-          "author": null,
-          "description": "ウクライナのウォロディミル・ゼレンスキー大統領はBBCの単独インタビューで、アメリカに対する深い不満を口にした。ウクライナの防衛に不可欠な弾道ミサイル迎撃システムがアメリカからなかなか届かず、そのせいでウクライナ国民の命が奪われていると述べ、和平交渉においてアメリカがロシアにかける圧力が不十分だと述べた。",
-          "link": "https://www.bbc.com/japanese/articles/cmj4rww1npreo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-27T01:56:33.000Z",
-          "wordCount": 2006,
-          "title": "ゼレンスキー氏、アメリカは中東に集中しすぎてロシアへの圧力不十分と　BBC単独インタビューで",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/20f7/live/d0e75f10-e9e6-11f1-ab41-f1f84c0c758a.jpg"
         }
       ]
     },
@@ -10935,26 +10935,6 @@
           "wordCount": 2645,
           "title": "1石式昇降圧コンバーター（2）Zetaコンバーターの解析",
           "imageUrl": "https://image.itmedia.co.jp/edn/articles/2309/29/230929__DCDC2S_w290.jpg"
-        },
-        {
-          "id": "https://edn.itmedia.co.jp/edn/articles/2611/27/news047.html",
-          "author": null,
-          "description": "インフィニオン テクノロジーズは、次世代AIサーバ向け電源アーキテクチャを対象にした27kW三相電源ユニット（PSU）ソリューションを発表した。入力電圧480V AC、負荷率50％の条件で98％を超える最大電力効率を達成している。",
-          "link": "https://edn.itmedia.co.jp/edn/articles/2611/27/news047.html",
-          "publishedOn": "2026-11-27T00:00:00.000Z",
-          "wordCount": 2677,
-          "title": "電力効率98％超、次世代AIサーバ向け27kW三相PSU インフィニオン",
-          "imageUrl": "https://image.itmedia.co.jp/edn/articles/2611/27/cover_news047.jpg"
-        },
-        {
-          "id": "https://edn.itmedia.co.jp/edn/articles/2611/27/news051.html",
-          "author": null,
-          "description": "キオクシアは、AIシステムのGPUからのダイレクトアクセスを可能にするSuper High IOPS SSD「KIOXIA GP2シリーズ」を開発した。評価用サンプルを2027年末までに限定顧客向けに提供開始する予定である。",
-          "link": "https://edn.itmedia.co.jp/edn/articles/2611/27/news051.html",
-          "publishedOn": "2026-11-26T22:00:00.000Z",
-          "wordCount": 2676,
-          "title": "AIシステムのメモリ拡張に　キオクシアが「Super High IOPS SSD」新シリーズ",
-          "imageUrl": "https://image.itmedia.co.jp/edn/articles/2611/27/cover_news051.jpg"
         }
       ]
     },
@@ -12292,36 +12272,6 @@
           "wordCount": 709,
           "title": "Xがペアレンタルコントロール機能を追加。未成年アカウントは初期設定で非公開に",
           "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/11/d6108c70b01b9b4e1307303e972c3454.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138233",
-          "author": "石井 徹",
-          "description": "Gadget Gate読者限定！クーポンでセール価格からさらに5％オフで購入できます（12月31日まで）・クーポンコード：HAR597Q8・対象製品：Notta Memo Pro・利用店舗：Amazon・利用方法：注文確認ページで入力 会議や商談、授業の内容をメモで残すのは大変だし、肝心の話にも集中 […]",
-          "link": "https://gadget.phileweb.com/post-138233/",
-          "publishedOn": "2026-11-27T01:00:00.000Z",
-          "wordCount": 834,
-          "title": "録音からスライド作成まで丸投げ！ 進化したAIボイスレコーダー決定版「Notta Memo Pro」徹底検証",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/11/3658c0fd5df697f3f71ad2fd15179307.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138217",
-          "author": "Gadget Gate",
-          "description": "ポータブル電源を購入するなら、今年最後のAmazonビッグセール「ブラックフライデー」がおすすめだ。セール期間中、信頼のブランド「Jackery（ジャクリ）」の人気ポータブル電源が “最大52％オフ” で購入できる。 ブラックフライデーのセール期間は11月27日から12月7日まで。Jackery公式 […]",
-          "link": "https://gadget.phileweb.com/post-138217/",
-          "publishedOn": "2026-11-26T21:30:00.000Z",
-          "wordCount": 745,
-          "title": "Amazonブラックフライデーを逃すな！Jackeryのポタ電が「最大52％安い」、注目4機種を解説【読者限定+5％オフ】",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/11/c99b4bc25cfd0b9ea4c89ed12f3a9d3a.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138650",
-          "author": "佐野正弘",
-          "description": "メモリ価格の高騰が続く2026年、ミドルクラスのスマートフォンが10万円を超えない水準を死守するよう、メーカーが苦心している様子について先週触れた。だが実はその一方で、メーカー側の動きを見ると、高額なハイエンドモデルを積極投入する動きが相次いでいる。 とりわけ2026年11月はその傾向が顕著だ。順を […]",
-          "link": "https://gadget.phileweb.com/post-138650/",
-          "publishedOn": "2026-11-26T21:30:00.000Z",
-          "wordCount": 763,
-          "title": "コスパ重視のスマホメーカーが“高級路線”にシフト、背景にあるのは「価格高騰」",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/11/2572e1130114d68ef2d8bb5e57499ff4.jpg"
         }
       ]
     },
@@ -14046,26 +13996,6 @@
           "wordCount": 887,
           "title": "【海老名】今週末はおいもフェス＆ヤドン登場！｜河原口にある老舗和菓子屋さん｜あのドーナツ店の姉妹店｜海老名最新情報まとめ",
           "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2026/11/ebnamatome202611-4.jpg"
-        },
-        {
-          "id": "https://atsugi-lab.com/?p=63682",
-          "author": "fumie",
-          "description": "こんにちは、ふみえ＠あつらぼです。 厚木小学校通りにあった洋菓子店「Gatoh（雅藤／ガトウ）」が閉店してから約半年。 今後、この場所はどうなるのだろう？と思っていたところ、 ついに新たな動きがありましたのでお知らせします！ 現地は工事の足…",
-          "link": "https://atsugi-lab.com/topic-gatoh-construction202611/",
-          "publishedOn": "2026-11-27T02:00:05.000Z",
-          "wordCount": 804,
-          "title": "【ついに動きが！】元洋菓子店「Gatoh（雅藤／ガトウ）」跡地に工事の足場が組まれていた！［厚木市寿町］",
-          "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2026/11/gatoh-202611.jpg"
-        },
-        {
-          "id": "https://atsugi-lab.com/?p=63313",
-          "author": "shino",
-          "description": "こんにちは、しの＠あつらぼです。 年末年始って何かと物入りのシーズンですよね。 そんな時期に、とってもうれしいお得情報が入ってきましたー！ 「厚木なかちょう大通り商店街」で、「かながわトクトクキャンペーン（かなトク）」のプレミアム商品券が発…",
-          "link": "https://atsugi-lab.com/atsugi-nakacho-premium-voucher2026/",
-          "publishedOn": "2026-11-27T00:30:40.000Z",
-          "wordCount": 854,
-          "title": "【総額1,625万円】5,000円で6,500円分のお買い物♪「かなトク・厚木なかちょう大通り商店街プレミアム商品券」12月5日発売☆",
-          "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2026/11/kanatoku-p-nakachou202612.jpg"
         }
       ]
     },
@@ -14181,6 +14111,16 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=324245",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、Starbucks（スターバックス）の新商品「濃いくち抹茶クリーミーフラペチーノ」を世界一詳しく調査しました。    […]\n投稿 【スターバックス】濃いくち抹茶クリーミーフラペチーノ【新メニュー】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/starbucks-matcha-creamy",
+          "publishedOn": "2026-12-26T09:14:36.000Z",
+          "wordCount": 1955,
+          "title": "【スターバックス】濃いくち抹茶クリーミーフラペチーノ【新メニュー】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/6fb2fff26ea6d625164fbcf28445cc2f.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=324225",
           "author": "foodfighter",
@@ -14808,6 +14748,81 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/128217/",
+          "author": null,
+          "description": "オリジナル長編アニメ「超かぐや姫！」のスピンオフ漫画「超かぐやメシ！」のアニメ化が決定した。「超かぐや姫！」の制作陣が再集結して制作される。あわせて、記念PV（https://youtu.be/...",
+          "link": "https://anime.eiga.com/news/128217/",
+          "publishedOn": "2026-12-26T13:00:00.000Z",
+          "wordCount": 685,
+          "title": "「超かぐや姫！」スピンオフ漫画「超かぐやメシ！」アニメ化決定　2DAYSライブや展示会の開催も発表",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128184/",
+          "author": null,
+          "description": "坂東龍汰、髙石あかりが主演を務める羊文学の楽曲「夜を越えて」から生まれた映画「サタデー・ナイト・シアター」の公開日が、2027年4月2日に決定。あわせて柄本時生、浜野謙太、土居志央梨、北村有起哉...",
+          "link": "https://anime.eiga.com/news/128184/",
+          "publishedOn": "2026-12-26T12:00:00.000Z",
+          "wordCount": 701,
+          "title": "坂東龍汰×髙石あかり「サタデー・ナイト・シアター」に柄本時生、浜野謙太ら出演　アニメ監督の山田尚子がレンタルビデオ店長役",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128201/",
+          "author": null,
+          "description": "ウェブトゥーン「死神さんは余命半年」がライトアニメ化され、2027年4月から関西テレビ放送でオンエアされることが明らかになった。 栗みや氏による原作は、18～22年にウェブ漫画サービス「comi...",
+          "link": "https://anime.eiga.com/news/128201/",
+          "publishedOn": "2026-12-26T11:00:00.000Z",
+          "wordCount": 670,
+          "title": "「死神さんは余命半年」27年4月にライトアニメ化　死神が自身の死と向き合うヒューマンドラマ",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128211/",
+          "author": null,
+          "description": "劇場アニメ「劇場版 メダリスト」の主題歌を、シンガーソングライターのキタニタツヤが担当することが分かった。本予告（https://youtu.be/vZ4RVDnM6OI）、本ビジュアル、入場特...",
+          "link": "https://anime.eiga.com/news/128211/",
+          "publishedOn": "2026-12-26T10:00:00.000Z",
+          "wordCount": 684,
+          "title": "劇場版「メダリスト」本予告披露、主題歌はキタニタツヤ　入場特典第1弾は原作者描き下ろし漫画収録の小冊子",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128160/",
+          "author": null,
+          "description": "テレビアニメ「ごきげんよう、一局いかが？」の放送開始時期が2027年に決まり、メインキャストとして花岩香奈、船戸ゆり絵の出演が明らかとなった。ティザーPV（https://youtu.be/Px...",
+          "link": "https://anime.eiga.com/news/128160/",
+          "publishedOn": "2026-12-26T09:00:00.000Z",
+          "wordCount": 674,
+          "title": "「ごきげんよう、一局いかが？」27年放送、メインキャストに花岩香奈＆船戸ゆり絵　ティザーPVも公開",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128210/",
           "author": null,
@@ -18386,6 +18401,26 @@
       "siteUrl": "https://ln-news.com",
       "articles": [
         {
+          "id": "https://ln-news.com/articles/127581",
+          "author": null,
+          "description": "GAレーベルの人気作品が集結するWEBイベント「GA FES 2027」が、...",
+          "link": "https://ln-news.com/articles/127581",
+          "publishedOn": "2026-12-26T10:00:00.000Z",
+          "wordCount": 256,
+          "title": "GAレーベルのWEB配信イベント「GA FES 2027」が2027年1月7日（木）配信決定",
+          "imageUrl": "https://assets.ln-news.com/images/medias/c21d78b5c3914d88814124393607657b.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127537",
+          "author": null,
+          "description": "ツギクルブックス刊『元悪役令嬢は、辺境でのんびり温泉に浸る』のコミカライズ連...",
+          "link": "https://ln-news.com/articles/127537",
+          "publishedOn": "2026-12-26T08:30:00.000Z",
+          "wordCount": 215,
+          "title": "『元悪役令嬢は、辺境でのんびり温泉に浸る』のコミカライズ連載が開始",
+          "imageUrl": "https://assets.ln-news.com/images/medias/62923cf8c9d14c47a2d887c9f651a758.jpg"
+        },
+        {
           "id": "https://ln-news.com/articles/127441",
           "author": null,
           "description": "MF文庫J発のNintendo Switch™用ソフト『探偵はもう、死んでい...",
@@ -20904,46 +20939,6 @@
           "wordCount": 274,
           "title": "MF文庫J 2026年11月刊行のラインナップをご紹介。『いのちの食べ方9』『ちゃんと好きって言える子無双5』など6冊",
           "imageUrl": "https://assets.ln-news.com/images/medias/5949502046f0423bbcf8c65a030b02ee.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127247",
-          "author": null,
-          "description": "電撃文庫発のOVA『ストライク・ザ・ブラッドFINAL』より、オリジナルグッ...",
-          "link": "https://ln-news.com/articles/127247",
-          "publishedOn": "2026-11-27T02:00:00.000Z",
-          "wordCount": 260,
-          "title": "『ストライク・ザ・ブラッド』のオンラインくじが再登場　2023年に発売されたオンラインくじが再販に",
-          "imageUrl": "https://assets.ln-news.com/images/medias/347a35d0a4cf408b99523415bcca4dcf.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127310",
-          "author": null,
-          "description": "「このライトノベルがすごい！2027」（宝島社刊）にて、ダンガン文庫刊『鉄錆...",
-          "link": "https://ln-news.com/articles/127310",
-          "publishedOn": "2026-11-27T00:30:00.000Z",
-          "wordCount": 236,
-          "title": "このライトノベルがすごい！2027：『鉄錆びの女王機兵』『白の平民魔法使い』『神嗤う島にて』ダンガン文庫作品が単行本・ノベルズ部門で存在感",
-          "imageUrl": "https://assets.ln-news.com/images/medias/b5e494563fdd49989a586fcb88f74666.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127298",
-          "author": null,
-          "description": "アース・スターノベル発のアニメ『悠久の愚者アズリーの、賢者のすゝめ』の先行上...",
-          "link": "https://ln-news.com/articles/127298",
-          "publishedOn": "2026-11-26T23:00:00.000Z",
-          "wordCount": 288,
-          "title": "アニメ『悠久の愚者アズリーの、賢者のすゝめ』先行上映会が12月26日（土）開催決定",
-          "imageUrl": "https://assets.ln-news.com/images/medias/17e7441423354e7e83e79e72329499a7.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127286",
-          "author": null,
-          "description": "サーガフォレスト刊『公爵夫人の秘密の日記 ～白い結婚を申し入れたら、渡りに船...",
-          "link": "https://ln-news.com/articles/127286",
-          "publishedOn": "2026-11-26T21:00:00.000Z",
-          "wordCount": 228,
-          "title": "『公爵夫人の秘密の日記 ～白い結婚を申し入れたら、渡りに船と言われました～』のコミカライズ連載が開始",
-          "imageUrl": "https://assets.ln-news.com/images/medias/a7f00a71bd634315b22c51e71ab1f5ed.jpg"
         }
       ]
     },
@@ -21251,16 +21246,6 @@
           "wordCount": null,
           "title": "厳しい口調だけど最終的に診察してくれる医者【ジェラードン】",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=Alz9tWocGcU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=Alz9tWocGcU",
-          "publishedOn": "2026-11-26T14:15:38.000Z",
-          "wordCount": null,
-          "title": "マジックバー【ジェラードン】【KOC披露ver】",
-          "imageUrl": null
         }
       ]
     },
@@ -21423,6 +21408,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCll8L8g7rsA-JlkgkYpyKaA",
       "siteUrl": "https://www.youtube.com/channel/UCll8L8g7rsA-JlkgkYpyKaA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=c0e5qWWlrfs",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=c0e5qWWlrfs",
+          "publishedOn": "2026-12-26T10:30:19.000Z",
+          "wordCount": null,
+          "title": "猫と暮らしたいけど暮らせない…あなたに捧ぐ猫動画",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=9FQRGZilJ9Y",
           "author": null,
@@ -21618,16 +21613,6 @@
           "publishedOn": "2026-11-27T13:42:01.000Z",
           "wordCount": null,
           "title": "消えたおもちゃを何処からか見つけ出してちょぼちょぼと遊ぶネコが可愛い…",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.youtube.com/watch?v=vTqd1Zj7VGU",
-          "author": null,
-          "description": "",
-          "link": "https://www.youtube.com/watch?v=vTqd1Zj7VGU",
-          "publishedOn": "2026-11-26T13:43:43.000Z",
-          "wordCount": null,
-          "title": "帰宅するとなんだかわからない一言を発して出迎えてくれる猫",
           "imageUrl": null
         }
       ]
