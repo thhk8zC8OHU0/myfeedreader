@@ -2724,16 +2724,6 @@
           "wordCount": 8278,
           "title": "「陰の実力者になりたくて！Phantom Echoes」，2027年5月14日に発売決定。最新トレイラーや各エディションの情報も公開",
           "imageUrl": "https://www.4gamer.net/games/039/G103917/20261127045/SS/001.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/957/G095773/20261127058/",
-          "author": null,
-          "description": "ジー・モードは2026年11月27日，YouTubeの生放送番組「Acacia放送局第14回」にて，新作タイトル「配信少女ノ裏垢迷宮」を2027年1月29日にSteamで発売すると発表した。Steamのウィッシュリスト登録数は10万件を突破しており，今回の発表に合わせて，ダンジョン探索やバトルシーンの最新スクリーンショットも公開された。",
-          "link": "https://www.4gamer.net/games/957/G095773/20261127058/",
-          "publishedOn": "2026-11-27T14:09:05.000Z",
-          "wordCount": 7915,
-          "title": "「魔法少女ノ魔女裁判」のAcaciaが手がける新作「配信少女ノ裏垢迷宮」，2027年1月29日にSteamで配信決定。SNSの闇が具現化した迷宮を探索",
-          "imageUrl": "https://www.4gamer.net/games/957/G095773/20261127058/SS/002.jpg"
         }
       ]
     },
@@ -2742,6 +2732,26 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/9f4ca439681de122fc13ae052e229f62245eece0?source=rss",
+          "author": null,
+          "description": "２７日午前、神戸市垂水区の住宅街で、路線バスがマンションに突っ込み、バスの乗客ら１５人が重軽傷を負いました。 ２７日午前１０時前、神戸市垂水区乙木１丁目で、「マンションにバスが突っ込んだ」と、近くにい",
+          "link": "https://news.yahoo.co.jp/articles/9f4ca439681de122fc13ae052e229f62245eece0?source=rss",
+          "publishedOn": "2026-12-27T04:26:16.000Z",
+          "wordCount": 1619,
+          "title": "路線バスがマンションに突っ込む　乗客ら１５人が重軽傷　神戸・垂水区(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00084387-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/2fe7733728869c65bfea0193f13cdb9402772378?source=rss",
+          "author": null,
+          "description": "今季一番の強い寒気の影響で、近畿北部の山沿いを中心に大雪となりました。ピークは過ぎたものの、路面の凍結などに注意が必要です。【大雪】神戸淡路鳴門道・阪和道・関空自動車道で通行止め（２６日午後６時半時点",
+          "link": "https://news.yahoo.co.jp/articles/2fe7733728869c65bfea0193f13cdb9402772378?source=rss",
+          "publishedOn": "2026-12-27T04:26:02.000Z",
+          "wordCount": 1646,
+          "title": "今季一番の強い寒気　近畿北部の山沿いを中心に大雪　ピーク過ぎるも路面凍結など注意(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00084386-asahibcv-000-2-thumb.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/719b4d25d4ee79808af5f587a91007b2a565fd1c?source=rss",
           "author": null,
@@ -8041,16 +8051,6 @@
           "wordCount": 1824,
           "title": "結婚式を目前に突然奪われた未来　無罪を主張する中国籍の男「私と戦っていたのは『アチャン』です」　検察は無期懲役を求刑　心斎橋宝飾店強盗殺人事件(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00083830-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/496a5fc008f032c84dacf5f4c3d96e31e9ba90af?source=rss",
-          "author": null,
-          "description": "大阪維新の会は２７日、「大阪都構想」に副首都としての将来像や住民サービスの充実策を加えた「大阪副首都構想」を新たに打ち出しました。世界初の快挙 「キタイワトビペンギン」人工授精による繁殖成功 和歌山・",
-          "link": "https://news.yahoo.co.jp/articles/496a5fc008f032c84dacf5f4c3d96e31e9ba90af?source=rss",
-          "publishedOn": "2026-11-27T14:42:18.000Z",
-          "wordCount": 1641,
-          "title": "「大阪都構想」からバージョンアップ？制度案だけでなく未来像も問う「大阪副首都都構想」に(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00083833-asahibcv-000-1-view.jpg?exp=10800"
         }
       ]
     },
@@ -13308,6 +13308,16 @@
       "siteUrl": "https://atsugi-lab.com",
       "articles": [
         {
+          "id": "https://atsugi-lab.com/?p=64221",
+          "author": "fumie",
+          "description": "家ではなかなか食べる機会がないので、定期的にナンで食べるカレーのお店へ行きたくなるふみえ＠あつらぼです。 今回は、厚木一番街を通るたび気になりつつも入ったことがなかったお店に、勇気を出して潜入してきましたー！ インドカレーのお店「ニールガガ…",
+          "link": "https://atsugi-lab.com/lunchreport-neelgagan2026/",
+          "publishedOn": "2026-12-27T02:30:14.000Z",
+          "wordCount": 886,
+          "title": "【話題】厚木一番街で本格インドカレー☆リーズナブルで嬉しい「ニールガガン」のランチに行ってみた♪［厚木市中町］",
+          "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2026/12/neelgagan202612.jpg"
+        },
+        {
           "id": "https://atsugi-lab.com/?p=64104",
           "author": "田原",
           "description": "こんにちは、タハラ＠あつらぼです。 2027年、「好き」を仕事にする第一歩を踏み出してみませんか？ 今回は厚木市中町にある「Primo Nail（プリモネイル）」さんから、ネイルスクールのお知らせをいただきましたー♪ 厚木で17年の実績！初…",
@@ -13771,6 +13781,16 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=324296",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、Starbucks（スターバックス）の新商品「白桃ほうじ茶タルト」を世界一詳しく調査しました。   【スターバックス […]\n投稿 【スターバックス】白桃ほうじ茶タルト【新作デザート・新メニュー】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/starbucks-peach-hojicha-tart",
+          "publishedOn": "2026-12-27T04:14:48.000Z",
+          "wordCount": 1957,
+          "title": "【スターバックス】白桃ほうじ茶タルト【新作デザート・新メニュー】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/f4ad25015a6349f0ceb5aec41bfda8d1.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=324273",
           "author": "foodfighter",
@@ -14408,6 +14428,21 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/128046/",
+          "author": null,
+          "description": "ロバート・秋山竜次が謎のセールスマン・喪黒福造を演じ、Prime Videoにて独占配信された実写ドラマ版「笑ゥせぇるすまん」が、テレビ東京で12月28日、29日、30日の3夜連続で地上波放送さ...",
+          "link": "https://anime.eiga.com/news/128046/",
+          "publishedOn": "2026-12-27T03:00:00.000Z",
+          "wordCount": 666,
+          "title": "ロバート秋山竜次が喪黒福造を怪演　 実写ドラマ版「笑ゥせぇるすまん」12月28～30日にテレビ東京で放送",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128217/",
           "author": null,
@@ -17941,6 +17976,46 @@
       "siteUrl": "https://ln-news.com",
       "articles": [
         {
+          "id": "https://ln-news.com/articles/127582",
+          "author": null,
+          "description": "MF文庫J発のアニメ『探偵はもう、死んでいる。』のアニメ5周年企画として「季...",
+          "link": "https://ln-news.com/articles/127582",
+          "publishedOn": "2026-12-27T07:00:00.000Z",
+          "wordCount": 229,
+          "title": "アニメ『探偵はもう、死んでいる。』放送5周年記念企画の季節ビジュアル「冬×斎川唯」＆スペシャルボイスドラマが公開",
+          "imageUrl": "https://assets.ln-news.com/images/medias/9206168ebad041e9b1bf8cdc63240af4.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127580",
+          "author": null,
+          "description": "2026年11月刊として発売されたライトノベルを対象にした投票アンケートもい...",
+          "link": "https://ln-news.com/articles/127580",
+          "publishedOn": "2026-12-27T05:30:00.000Z",
+          "wordCount": 983,
+          "title": "【12月29日21：00締切】ラノベニュースオンラインアワード2026年11月刊投票アンケート締め切り迫る",
+          "imageUrl": "https://assets.ln-news.com/images/medias/4e583cd192fd4fda879419e2a0ee391c.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127592",
+          "author": null,
+          "description": "先週（2026年12月20日～2026年12月26日）にオフィシャル告知のあ...",
+          "link": "https://ln-news.com/articles/127592",
+          "publishedOn": "2026-12-27T04:00:00.000Z",
+          "wordCount": 265,
+          "title": "【先週の重版：12月20日～12月26日】『ふつつかな悪女ではございますが』第3～7巻、『雨森潤奈は湿度が高い』第1～3巻など",
+          "imageUrl": "https://assets.ln-news.com/images/medias/8e39e35d940e4c87a18a92c795562920.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127567",
+          "author": null,
+          "description": "サブスクリプション読書サービス「カクヨムネクスト」では、冬休み期間限定キャン...",
+          "link": "https://ln-news.com/articles/127567",
+          "publishedOn": "2026-12-27T02:00:00.000Z",
+          "wordCount": 246,
+          "title": "「カクヨムネクスト」冬休み期間限定キャンペーンが開催中　人気作品22タイトル無料拡大や16タイプ読者マッチングなど",
+          "imageUrl": "https://assets.ln-news.com/images/medias/06df3f3aa8ff46a48641b9472f90108d.jpg"
+        },
+        {
           "id": "https://ln-news.com/articles/127549",
           "author": null,
           "description": "2026年12月28日に発売されるHJ文庫1月刊行のラインナップ5冊のジャケ...",
@@ -21015,6 +21090,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfZs4ufKQCJfTLjFEtiZgAA",
       "siteUrl": "https://www.youtube.com/channel/UCfZs4ufKQCJfTLjFEtiZgAA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=WXALnb_mIus",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=WXALnb_mIus",
+          "publishedOn": "2026-12-27T07:52:13.000Z",
+          "wordCount": null,
+          "title": "あと4にち　みにらはきょうもこねこね",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=v7FqMjkYFZE",
           "author": null,
