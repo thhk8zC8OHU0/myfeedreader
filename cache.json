@@ -6,6 +6,26 @@
       "siteUrl": "https://www.4gamer.net/",
       "articles": [
         {
+          "id": "https://www.4gamer.net/games/019/G101928/20270101002/",
+          "author": null,
+          "description": "TYPE-MOONは2026年12月31日，2D対戦格闘ゲーム「MELTYBLOOD:TWI-LUMINA」に参戦する「弓塚さつき」のバトルトレイラーと，本作のオープニングアニメーションを公開した。それに合わせて，4都市（東京，福岡，大阪，名古屋）で店頭体験会の開催も発表された。",
+          "link": "https://www.4gamer.net/games/019/G101928/20270101002/",
+          "publishedOn": "2026-12-31T17:17:59.000Z",
+          "wordCount": 9007,
+          "title": "「MELTY BLOOD: TWI-LUMINA」，オープニングアニメと「弓塚さつき」のバトルトレイラーを公開。新作でも夢を追い，電車をまるごと投げつける",
+          "imageUrl": "https://www.4gamer.net/games/019/G101928/20270101002/TN/001.gif"
+        },
+        {
+          "id": "https://www.4gamer.net/games/520/G052062/20261228030/",
+          "author": null,
+          "description": "アニプレックスは本日，「Fate/EXTRARecord」のオープニング映像を公開した。主題歌はsaecoさんによる「月翳」で，照井順政氏が作詞・作曲・編曲を担当した。また，岸波白野が藤丸立香に本作の情報を教える，全3話構成のコラボアニメの第1話も公開された。",
+          "link": "https://www.4gamer.net/games/520/G052062/20261228030/",
+          "publishedOn": "2026-12-31T13:35:00.000Z",
+          "wordCount": 8918,
+          "title": "「Fate/EXTRA Record」のオープニング映像を公開。主題歌はsaecoさんの「月翳」。コラボアニメ第1話も",
+          "imageUrl": "https://www.4gamer.net/games/520/G052062/20261228030/SS/002.jpg"
+        },
+        {
           "id": "https://www.4gamer.net/games/040/G004099/20261227004/",
           "author": null,
           "description": "2026年の4Gamerを締めくくるのは，この1年間によく読まれた記事をランキング形式で振り返る恒例企画「Annual4Gamer」でございます。1年間にわたって東奔西走して載せまくった記事数は実に1万5613本！1位に輝いたのは，新デバイスの購入にあたって現れる呪文の数々を解説したあの記事でした！",
@@ -2594,36 +2614,6 @@
           "wordCount": 8563,
           "title": "眼力で女の子を昇天させるSTG「ぎゃる☆がん すいっちこれくしょん」，2027年4月8日に発売。シリーズのSwitch版3作品を1本に収録",
           "imageUrl": "https://www.4gamer.net/games/063/G106312/20261202020/SS/001.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/062/G106299/20261202014/",
-          "author": null,
-          "description": "ジー・モードは本日，Switch向けソフト「G-MODEアーカイブス+サイコミステリー・シリーズVol.11『死屍神島の焔魂』」を12月3日に発売すると発表した。本作は，2007年にフィーチャーフォン向けに配信された推理アドベンチャーゲームの復刻版だ。孤島で，「わらべ唄」になぞらえた連続殺人が起こる。",
-          "link": "https://www.4gamer.net/games/062/G106299/20261202014/",
-          "publishedOn": "2026-12-02T04:48:51.000Z",
-          "wordCount": 8291,
-          "title": "推理ADV「サイコミステリー・シリーズ Vol.11『死屍神島の焔魂』」，12月3日にSwitchで発売。孤島で，わらべ唄になぞらえた連続殺人が起こる",
-          "imageUrl": "https://www.4gamer.net/games/062/G106299/20261202014/SS/010.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/014/G101443/20261202009/",
-          "author": null,
-          "description": "MojangStudiosとXboxGameStudiosは2026年12月1日，「MinecraftDungeonsII」初のDLC「TheHumblersAwaken(ハンブラーの覚醒)」の配信を開始した。昆虫型モブ「ハンブラー」たちが突然目を覚ました謎の真相を解き明かしていく。",
-          "link": "https://www.4gamer.net/games/014/G101443/20261202009/",
-          "publishedOn": "2026-12-02T03:58:05.000Z",
-          "wordCount": 8484,
-          "title": "「Minecraft Dungeons II」初のDLC「The Humblers Awaken (ハンブラーの覚醒)」，配信開始。昆虫型モブ「ハンブラー」が登場",
-          "imageUrl": "https://www.4gamer.net/games/014/G101443/20261202009/SS/001.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/062/G106280/20261202002/",
-          "author": null,
-          "description": "MalapataStudioは本日，PC/Mac用ソフト「BookNook」の配信をSteamで開始した。本作は，本棚に飾るジオラマ・ブックヌックを組み立てるミニチュアジオラマDIYシミュレーションゲームだ。",
-          "link": "https://www.4gamer.net/games/062/G106280/20261202002/",
-          "publishedOn": "2026-12-02T03:13:36.000Z",
-          "wordCount": 8339,
-          "title": "パーツを1つずつ外し，組み合わせて緻密で温かいジオラマを作る。ミニチュアジオラマDIYシミュレーション「Book Nook」，Steamで配信開始",
-          "imageUrl": "https://www.4gamer.net/games/062/G106280/20261202002/SS/002.jpg"
         }
       ]
     },
@@ -2632,6 +2622,16 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/d67e509d72e4eebffcc16100007b57dbb89cb296?source=rss",
+          "author": null,
+          "description": "京都市の自宅で妻の首を絞め殺害しようとした疑いで、７２歳の男が逮捕されました。 妻は搬送先の病院で死亡が確認されました。 殺人未遂の疑いで逮捕されたのは、職業不詳、船間眞澄容疑者（７２）です。 警察に",
+          "link": "https://news.yahoo.co.jp/articles/d67e509d72e4eebffcc16100007b57dbb89cb296?source=rss",
+          "publishedOn": "2026-12-31T15:34:58.000Z",
+          "wordCount": 1679,
+          "title": "自宅でが妻の首を絞め殺害しようとした疑い　７２歳の男逮捕　妻は病院で死亡　京都市西京区(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00084426-asahibcv-000-1-view.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/d2621ae386fcd3baf62808d488ea09e50ae39596?source=rss",
           "author": null,
@@ -7501,66 +7501,6 @@
           "wordCount": 1666,
           "title": "「心斎橋パルコ」前で水道管から漏水　人通り多い商店街で交通整理も(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083917-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/e4d243127bc3065ba7323d879e233907f2e35e22?source=rss",
-          "author": null,
-          "description": "大阪市立小学校の２５歳の教師が、１０月２日付で性的姿態等撮影未遂の罪で大阪簡裁から罰金５０万円の略式命令を受けたことが判明したと、大阪市教育委員会が２日明らかにしました。小学校で児童ら256人がおう吐",
-          "link": "https://news.yahoo.co.jp/articles/e4d243127bc3065ba7323d879e233907f2e35e22?source=rss",
-          "publishedOn": "2026-12-02T05:32:20.000Z",
-          "wordCount": 1641,
-          "title": "小学校教師\"スカート内を盗撮\"で罰金５０万円　大阪市教委「誠に遺憾」(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083916-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/dcc7df2b4bb36ce84c7a8e69b1ce748eb7f4efae?source=rss",
-          "author": null,
-          "description": "東京にある新幹線の指令所が使えなくなった場合に備え、ＪＲ東海などは2日、大阪で運行管理を実施しています。駅で「バールのようなものを持っている人」連絡→孫の手で自動販売機を物色･･･列車に遅れ 東海道・",
-          "link": "https://news.yahoo.co.jp/articles/dcc7df2b4bb36ce84c7a8e69b1ce748eb7f4efae?source=rss",
-          "publishedOn": "2026-12-02T03:30:01.000Z",
-          "wordCount": 1655,
-          "title": "東海道・山陽新幹線が大阪で運行管理　大規模災害に備え年に一度 指令系統を切り替え(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083911-asahibcv-000-2-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/193c92982847a883ed6b74fe7808ddc6b05133e6?source=rss",
-          "author": null,
-          "description": "能登半島地震からの復興を願い石川県輪島市出身のマンガ家、永井豪さんの作品展が京都で開かれています。ノロウイルス集団感染か 小学校で児童ら256人がおう吐など胃腸炎の症状 会場では、「マジンガーＺ」や「",
-          "link": "https://news.yahoo.co.jp/articles/193c92982847a883ed6b74fe7808ddc6b05133e6?source=rss",
-          "publishedOn": "2026-12-02T03:26:32.000Z",
-          "wordCount": 1622,
-          "title": "「マジンガーＺ」など京都で作品展　マンガ家・永井豪さん　ふるさと輪島市の復興願い(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083910-asahibcv-000-1-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/0e81b52deac84c20930fe5f840b8a711ff4cbf48?source=rss",
-          "author": null,
-          "description": "2日未明から早朝にかけて、大阪で火事が相次ぎ３人が死亡しました。 午前１時前、堺市堺区のアパートで、「火が出て煙が出ている」と、通報がありました。小学校で256人がノロウイルス集団感染か 冬が発生ピー",
-          "link": "https://news.yahoo.co.jp/articles/0e81b52deac84c20930fe5f840b8a711ff4cbf48?source=rss",
-          "publishedOn": "2026-12-02T03:22:25.000Z",
-          "wordCount": 1653,
-          "title": "大阪で火災相次ぐ　３人死亡　堺市のアパート・茨木の住宅で(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083912-asahibcv-000-2-thumb.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/790168c88ff16840e8a77a07329340da2699fbbd?source=rss",
-          "author": null,
-          "description": "ＪＲ西日本によりますと、学研都市線の三木山～京田辺駅間で列車の運転を一時見合わせていましたが、正午ごろに運転を再開したということです。小学校で児童ら256人がおう吐など胃腸炎の症状 ノロウイルス集団感",
-          "link": "https://news.yahoo.co.jp/articles/790168c88ff16840e8a77a07329340da2699fbbd?source=rss",
-          "publishedOn": "2026-12-02T02:54:32.000Z",
-          "wordCount": 1647,
-          "title": "【速報】JR学研都市線が運転再開　踏切で車が立ち往生し一時運転見合わせ(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083913-asahibcv-000-2-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/495517abd0ca65f1e5fce0d986ea61412daf8159?source=rss",
-          "author": null,
-          "description": "大阪府豊中市は11月30日、市内の小学校で児童と教職員合わせて256人が、おう吐などの胃腸炎の症状を訴えていると発表しました。保健所はノロウイルスによる集団感染の可能性が高いとみています。「こども性暴",
-          "link": "https://news.yahoo.co.jp/articles/495517abd0ca65f1e5fce0d986ea61412daf8159?source=rss",
-          "publishedOn": "2026-12-02T02:00:00.000Z",
-          "wordCount": 1740,
-          "title": "小学校で児童ら256人がおう吐など胃腸炎の症状 ノロウイルス集団感染か　冬が発生ピークで要注意　感染経路や対策の確認を(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00083905-asahibcv-000-1-thumb.jpg?exp=10800"
         }
       ]
     },
@@ -7569,6 +7509,16 @@
       "feedUrl": "https://feeds.bbci.co.uk/japanese/rss.xml",
       "siteUrl": "https://www.bbc.com/japanese",
       "articles": [
+        {
+          "id": "https://www.bbc.com/japanese/articles/c6q880d85449o#0",
+          "author": null,
+          "description": "世界各地で2026年が終わり、新年が始まっている。全世界が年越しするまでは丸26時間かかる。世界で最初に2027年を迎えたのは太平洋の諸島国家キリバスで、その1時間後（日本時間12月31日午後8時）にはニュージーランドが新年を迎えた。",
+          "link": "https://www.bbc.com/japanese/articles/c6q880d85449o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-31T13:28:49.000Z",
+          "wordCount": 1549,
+          "title": "ニュージーランドやオーストラリアで2027年始まる、花火で祝う人々",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/2069/live/29c3fd00-051c-11f2-8926-5b8e201ee494.jpg"
+        },
         {
           "id": "https://www.bbc.com/japanese/articles/cw4gg2455p4do#0",
           "author": null,
@@ -9408,56 +9358,6 @@
           "wordCount": 1933,
           "title": "ヨルダン川西岸の2教会に放火、イスラエル過激派か　米大使は「忌まわしい行為」と非難",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o#0",
-          "author": null,
-          "description": "イギリスの名優サー・マイケル・ケインが1日、93歳で死去した。代理人が発表した。70年近いキャリアの中でイギリス映画界を象徴する存在となり、「ミニミニ大作戦」、「アルフィー」、「バットマン ビギンズ」など100本を超える作品に出演した。米アカデミー賞の助演男優賞は2回、受賞した。",
-          "link": "https://www.bbc.com/japanese/articles/crp3e9lwklq5o?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-02T05:11:01.000Z",
-          "wordCount": 1821,
-          "title": "イギリスの名優サー・マイケル・ケインが死去、93歳　100本以上の映画に出演",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/ae6a/live/9fa32a70-edff-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/credqx51024lo#0",
-          "author": null,
-          "description": "国連人権高等弁務官事務所（OHCHR）は1日、レバノンで3月から続くイスラム教シーア派組織ヒズボラとイスラエルの戦闘で、イスラエルが戦争犯罪を犯したと信じるに足る合理的な根拠があるとの見解を示した。その行為が人道に対する罪にあたる可能性もあるとしている。レバノンのヒズボラについても、イスラエル北部の民間人に対する「無差別かつ標的を定めた攻撃」が戦争犯罪にあたると報告した。",
-          "link": "https://www.bbc.com/japanese/articles/credqx51024lo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-02T04:32:40.000Z",
-          "wordCount": 1661,
-          "title": "国連、イスラエルとヒズボラが「戦争犯罪」の可能性と　レバノンでの戦闘で",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/crq8ldzekxvno#1",
-          "author": null,
-          "description": "米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は1日、自身が不倫関係にあった中国のスパイだとされている人物に、自社に関する情報を提供したとは考えていないと述べた。フアン氏は、この日の連邦議会委員会による非公開の聴取を前に、声明を出した。",
-          "link": "https://www.bbc.com/japanese/articles/crq8ldzekxvno?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-02T04:26:22.000Z",
-          "wordCount": 1715,
-          "title": "エヌビディアのフアンCEOが米議会で証言、中国のスパイとされる人物に機密情報を提供したとは思っていないと",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/e985/live/499a3790-edf5-11f1-a497-7300d6c09caa.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/ckedqx2j34qjo#0",
-          "author": null,
-          "description": "アメリカの著名投資家ウォーレン・バフェット氏が1日、死去した。96歳だった。富豪、実業家、慈善家で、世界一の金もうけの達人と呼ばれた。",
-          "link": "https://www.bbc.com/japanese/articles/ckedqx2j34qjo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-02T02:44:56.000Z",
-          "wordCount": 1706,
-          "title": "「世界で最も偉大な投資家」バフェット氏が死去　財産寄付を誓った米富豪",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/fba7/live/652ece20-edf6-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo#0",
-          "author": null,
-          "description": "北朝鮮の金正恩（キム・ジョンウン）総書記は1日、中国を公式訪問し、北京で習近平国家主席と会談した。金総書記は、中国を自国にとって「最も信頼できる」、「頼りになる」隣国だと称賛した。習国家主席は、「北朝鮮における社会主義事業の指導において、金正恩総書記に対する我々の揺るぎない支持は変わらない」と強調した。",
-          "link": "https://www.bbc.com/japanese/articles/cmewvjdp5n1wo?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-02T01:14:29.000Z",
-          "wordCount": 1683,
-          "title": "金総書記の中国訪問、習国家主席は「揺るぎない支持」を表明",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/56a0/live/d97161e0-edeb-11f1-8390-61e7b2f404a4.jpg"
         }
       ]
     },
@@ -10025,16 +9925,6 @@
           "wordCount": 2690,
           "title": "AIは半導体を設計できる、だが製造は一筋縄ではいかない",
           "imageUrl": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_edn.gif"
-        },
-        {
-          "id": "https://edn.itmedia.co.jp/edn/articles/2612/02/news052.html",
-          "author": null,
-          "description": "アルプスアルパインは、車載機器や民生機器の各種コントローラー向けロータリーエンコーダー「EC10Cシリーズ」を開発した。回転トルクを従来品から約1.7倍に高めて明瞭な操作感を実現するとともに、自動実装に対応して製造工程の効率化に貢献する。",
-          "link": "https://edn.itmedia.co.jp/edn/articles/2612/02/news052.html",
-          "publishedOn": "2026-12-02T03:30:00.000Z",
-          "wordCount": 2653,
-          "title": "回転トルク1.7倍、操作しやすいロータリーエンコーダー",
-          "imageUrl": "https://image.itmedia.co.jp/edn/articles/2612/02/cover_news052.jpg"
         }
       ]
     },
@@ -11242,36 +11132,6 @@
           "wordCount": 736,
           "title": "『GTA6』は誰も殺さずにクリアできる？ 約45時間かけて実証したプレイヤーが登場",
           "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/12/4ae2aec3218a35f1dab093ca02ff9a03.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138958",
-          "author": "多根清史",
-          "description": "PC用ダウンロードゲーム販売プラットフォームSteamは2024年に、ゲーム開発者にAIコンテンツの開示義務を導入している。判断基準は「開発の効率化に使ったか」ではなく、「プレイヤーが直接消費・体験するコンテンツの生成に使ったか」にある。 このAI開示付きのゲームが2年で約455%も急増する一方で、 […]",
-          "link": "https://gadget.phileweb.com/post-138958/",
-          "publishedOn": "2026-12-02T05:30:00.000Z",
-          "wordCount": 718,
-          "title": "SteamのAI使用開示ゲーム、2年前の約5.6倍に急増。一方11月リリース作品の83％が同接10人以下",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/12/7bab979359047915feea5630975f6b52.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138953",
-          "author": "Munenori Taniguchi",
-          "description": "ウクライナ・リヴィウのバッテリー製造企業PAWELLは、ウクライナ国立科学アカデミーの科学研究機関Vernadsky Institute of General and Inorganic Chemistryとの共同開発により、マイナス20℃前後という低温環境下でも性能があまり低下しない新型ドローン用 […]",
-          "link": "https://gadget.phileweb.com/post-138953/",
-          "publishedOn": "2026-12-02T03:47:12.000Z",
-          "wordCount": 706,
-          "title": "マイナス20℃でも約90%の容量維持をうたうドローン用バッテリー、ウクライナ企業が開発か",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/12/d38dff1dc963cacfc6afa132102a13d8.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=138937",
-          "author": "多根清史",
-          "description": "アップルは2027年初頭、スマートフォンの標準モデル「iPhone 18」と廉価モデル「iPhone 18e」を投入する見通しだ。同社が標準モデルの製造工程を大幅に簡略化し、仕様を廉価モデルに近づける可能性が浮上している。かつて「iPhone 16e」の正式名称を発売前に的中させた実績を持つ、中国W […]",
-          "link": "https://gadget.phileweb.com/post-138937/",
-          "publishedOn": "2026-12-02T03:00:00.000Z",
-          "wordCount": 723,
-          "title": "「iPhone 18」標準モデルは廉価版「18e」と中身がほぼ同じ？製造工程の一部が共通化の噂",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/12/b27e5b5bec1d5b4c9823623ba222c311.jpg"
         }
       ]
     },
@@ -11280,6 +11140,26 @@
       "feedUrl": "https://www.2nn.jp/rss/dqnplus.rdf",
       "siteUrl": "http://www.2nn.jp/dqnplus/",
       "articles": [
+        {
+          "id": "http://www.2nn.jp/dqnplus/1798733821/",
+          "author": "牛乳トースト ★",
+          "description": "中国の習近平国家主席は31日、新年を迎えるにあたっての演説で、「『人』という漢字は互いに支え合っている形をしている」と述べ、他国と協力して「人類運命共同体の構築」を推進していく考えを強調した。国営中央テ...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1798733821/",
+          "link": "http://www.2nn.jp/dqnplus/1798733821/",
+          "publishedOn": "2026-12-31T16:17:01.000Z",
+          "wordCount": 1691,
+          "title": "【&#127464;&#127475;】「『人』は支え合う形」 習氏、演説で「人類運命共同体」強調",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1798733821.jpg"
+        },
+        {
+          "id": "http://www.2nn.jp/dqnplus/1798733204/",
+          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
+          "description": "山本彩　@SayakaNeon\n※本文は画像のみ関連サイト\n山本彩の発言きっかけに「セブイレ」派が一斉決起!?　第三勢力「ブンブン」派も...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1798733204/",
+          "link": "http://www.2nn.jp/dqnplus/1798733204/",
+          "publishedOn": "2026-12-31T16:06:44.000Z",
+          "wordCount": 1597,
+          "title": "セブイレ派で知られる山本彩、結婚を発表",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1798733204.jpg"
+        },
         {
           "id": "http://www.2nn.jp/dqnplus/1798696172/",
           "author": "牛乳トースト ★",
@@ -12729,26 +12609,6 @@
           "wordCount": 1525,
           "title": "【全文】「テレフォン人生相談」に54年も出演の加藤諦三さんが88歳で死去、ニッポン放送発表【訃報】",
           "imageUrl": "http://www.2nn.jp/img/dqnplus/1796191901.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796189417/",
-          "author": "朝一から閉店までφ ★",
-          "description": "2026年12月2日 14時12分\n黒田早織\nフィリピンを拠点とした特殊詐欺グループが「ルフィ」などと名乗って強盗を指示したとされる事件で、指示役として強盗致死罪などに問われたグループ幹部の渡辺優樹被告(42)の裁判員...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796189417/",
-          "link": "http://www.2nn.jp/dqnplus/1796189417/",
-          "publishedOn": "2026-12-02T05:30:17.000Z",
-          "wordCount": 1602,
-          "title": "「ルフィ」連続強盗、組織の「ボス」に死刑求刑 被告は一部無罪主張",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796189417.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796181850/",
-          "author": "朝一から閉店までφ ★",
-          "description": "柳沢慎吾の「ひとり甲子園」といえば、開会式の入場行進やサイレンの音マネに始まり、打球音、アルプススタンドの吹奏楽、ウグイス嬢のアナウンスまでひとりで再現するというもので、まさに柳沢慎吾の「十八番」だ。...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796181850/",
-          "link": "http://www.2nn.jp/dqnplus/1796181850/",
-          "publishedOn": "2026-12-02T03:24:10.000Z",
-          "wordCount": 1558,
-          "title": "柳沢慎吾に続く中山秀征のバカバカしい伝統芸「ネカチモのエーイーのエルモミーゴ、贅沢すぎてクリビツテンギョ」",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796181850.jpg"
         }
       ]
     },
@@ -13104,6 +12964,16 @@
       "feedUrl": "https://image-sensors-world.blogspot.com/feeds/posts/default",
       "siteUrl": "https://image-sensors-world.blogspot.com/",
       "articles": [
+        {
+          "id": "https://image-sensors-world.blogspot.com/2026/12/more-new-reports-samsung-and-bharat.html",
+          "author": null,
+          "description": "Here are reports on image sensors from different viewpoints.\nSamsung explains in detail its pixel design strategies:\nhttps://semiconductor.samsung.com/news-events/tech-blog/redesigning-the-limits-of-small-pixels-deeppix-part-1/\nhttps://semiconductor.samsung.com/news-events/tech-blog/redesigning-the-limits-of-small-pixels-deeppix-part-2/\nVrinda Kapoor, CEO, and Boyd Fowler, CTO, of Bharat Semiconductor discuss why the company was founded and what it plans to do:\nhttps://www.youtube.com/watch?v=mN_2v-2G1AI\nIf you know of other links to articles or videos that might be of interest to our readers, please add them to the comments.",
+          "link": "https://image-sensors-world.blogspot.com/2026/12/more-new-reports-samsung-and-bharat.html",
+          "publishedOn": "2026-12-31T13:42:07.549Z",
+          "wordCount": null,
+          "title": "More New Reports - Samsung and Bharat",
+          "imageUrl": null
+        },
         {
           "id": "https://image-sensors-world.blogspot.com/2026/12/videos-from-is-rochester.html",
           "author": null,
@@ -13858,6 +13728,21 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/128222/",
+          "author": null,
+          "description": "テレビアニメ「勇者パーティを追い出された器用貧乏」の第2期「勇者パーティを追い出された器用貧乏Ⅱ」の放送開始時期が2027年7月に決まり、ティザービジュアルが披露された。 同作は、都神樹氏による...",
+          "link": "https://anime.eiga.com/news/128222/",
+          "publishedOn": "2026-12-31T15:00:00.000Z",
+          "wordCount": 724,
+          "title": "「勇者パーティを追い出された器用貧乏」第2期、7月放送開始　ティザービジュアル披露",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128009/",
           "author": null,
@@ -17487,21 +17372,6 @@
             "length": ""
           },
           "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
-        },
-        {
-          "id": "https://anime.eiga.com/news/127937/",
-          "author": null,
-          "description": "アニメ「緋弾のアリア」の放送15周年を記念した新作ショートアニメのタイトルが「緋弾のアリアCorto」に決まり、2027年4月から各配信プラットフォームで配信予定であることがわかった。あわせて、...",
-          "link": "https://anime.eiga.com/news/127937/",
-          "publishedOn": "2026-12-02T03:00:00.000Z",
-          "wordCount": 773,
-          "title": "「緋弾のアリア」新作ショートアニメは27年4月配信予定　キービジュアルに新キャラ登場、キャストも発表",
-          "enclosure": {
-            "url": "https://media.eiga.com/images/movie/gallery.gif",
-            "type": "image/gif",
-            "length": ""
-          },
-          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
         }
       ]
     },
@@ -20039,26 +19909,6 @@
           "wordCount": 293,
           "title": "【11月23日～11月29日】週間ライトノベル売上ランキング",
           "imageUrl": "https://assets.ln-news.com/images/medias/8404a79aa2e04c1f96db7ab8b5a2577b.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127352",
-          "author": null,
-          "description": "ヒーロー文庫刊『異世界道楽に飽きたら』の2027年1月のTVアニメ化が決定し...",
-          "link": "https://ln-news.com/articles/127352",
-          "publishedOn": "2026-12-02T05:30:00.000Z",
-          "wordCount": 239,
-          "title": "アニメ『異世界道楽に飽きたら』2027年1月TVアニメ化決定",
-          "imageUrl": "https://assets.ln-news.com/images/medias/ac20cd43b2004e478ea548eaf8baf1f7.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127351",
-          "author": null,
-          "description": "SQEXノベル発のアニメ『世界最強の魔女、始めました』第9話「海底王国に入っ...",
-          "link": "https://ln-news.com/articles/127351",
-          "publishedOn": "2026-12-02T04:00:00.000Z",
-          "wordCount": 224,
-          "title": "アニメ『世界最強の魔女、始めました』第9話「海底王国に入ってみた！」のあらすじ＆先行カット解禁",
-          "imageUrl": "https://assets.ln-news.com/images/medias/9af5b40d0ebc4532a6f3827be8424c50.jpg"
         }
       ]
     },
