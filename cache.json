@@ -6,6 +6,16 @@
       "siteUrl": "https://www.4gamer.net/",
       "articles": [
         {
+          "id": "https://www.4gamer.net/games/040/G004099/20261227004/",
+          "author": null,
+          "description": "2026年の4Gamerを締めくくるのは，この1年間によく読まれた記事をランキング形式で振り返る恒例企画「Annual4Gamer」でございます。1年間にわたって東奔西走して載せまくった記事数は実に1万5613本！1位に輝いたのは，新デバイスの購入にあたって現れる呪文の数々を解説したあの記事でした！",
+          "link": "https://www.4gamer.net/games/040/G004099/20261227004/",
+          "publishedOn": "2026-12-31T06:00:00.000Z",
+          "wordCount": 9880,
+          "title": "4Gamerの1年を振り返る，Annual 4Gamer 2026。ポケモンと犬を抑えて，ムズカシイ横文字博士になれるゲームデバイスの用語解説が第1位！",
+          "imageUrl": "https://www.4gamer.net/games/040/G004099/20261227004/SS/001.jpg"
+        },
+        {
           "id": "https://www.4gamer.net/games/007/G100712/20261230002/",
           "author": null,
           "description": "ゲーム開発者のLEMORION氏は本日（2026年12月30日），かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと，自身のXで発表した。2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。また，同氏が新たな対戦ゲームを開発中であることも明らかにされた。",
@@ -2632,6 +2642,46 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/d2621ae386fcd3baf62808d488ea09e50ae39596?source=rss",
+          "author": null,
+          "description": "強い冬型の気圧配置の影響による大雪予報に伴い、ＪＲ西日本は、列車に運転取り止めや遅れが発生する可能性があると発表しました。【鉄道情報】ＪＲ西日本は臨時列車 京阪・近鉄は“夜通し”運転 大みそか夜～元日",
+          "link": "https://news.yahoo.co.jp/articles/d2621ae386fcd3baf62808d488ea09e50ae39596?source=rss",
+          "publishedOn": "2026-12-31T09:10:20.000Z",
+          "wordCount": 1728,
+          "title": "元日の大雪で北日本中心に運行に影響も　ＪＲ西日本が運転取り止めの可能性がある線区・区間を発表(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00084425-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/1e41ba9937d69a97ac15bf8589b6684db4064000?source=rss",
+          "author": null,
+          "description": "大みそかの夜から元日にかけて、ＪＲ西日本が臨時列車を運転するほか、京阪・近鉄は夜通し、列車を走らせます。元日にJR西日本で運転取りやめ可能性 大雪影響 ＪＲ西日本は、大阪環状線の内回りと外回りで１日午",
+          "link": "https://news.yahoo.co.jp/articles/1e41ba9937d69a97ac15bf8589b6684db4064000?source=rss",
+          "publishedOn": "2026-12-31T08:45:57.000Z",
+          "wordCount": 1642,
+          "title": "【鉄道情報】ＪＲ西日本は臨時列車　京阪・近鉄は“夜通し”運転　大みそか夜～元日朝の各社対応(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00084422-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/26055bddd9ec79fee83e44e01ffa053cfe300bcf?source=rss",
+          "author": null,
+          "description": "大みそかを迎え、大阪・梅田で、７０年以上の歴史がある老舗そば店は、年越しそばを楽しむ人たちでにぎわっています。正月の縁起物「にらみ鯛」に行列 「上向き」の願い込め 明石市・魚の棚商店街 大阪・梅田で１",
+          "link": "https://news.yahoo.co.jp/articles/26055bddd9ec79fee83e44e01ffa053cfe300bcf?source=rss",
+          "publishedOn": "2026-12-31T03:22:19.000Z",
+          "wordCount": 1645,
+          "title": "「年越しそば」に新年の願い込め　大阪・梅田の老舗そば店にぎわう(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00084421-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/f95d5a2d328cb6e1c73f0336ab87dfec1c05bb53?source=rss",
+          "author": null,
+          "description": "兵庫県豊岡市では、伝統工芸の「麦わら細工」を使った、「未」の絵馬作りが大詰めを迎えています。正月の縁起物「にらみ鯛」に行列 「上向き」の願い込め 明石市・魚の棚商店街 豊岡市・城崎温泉の「かみや民芸店",
+          "link": "https://news.yahoo.co.jp/articles/f95d5a2d328cb6e1c73f0336ab87dfec1c05bb53?source=rss",
+          "publishedOn": "2026-12-31T03:21:51.000Z",
+          "wordCount": 1629,
+          "title": "城崎温泉で「未」の絵馬作り　約３００年前から受け継がれる伝統工芸「麦わら細工」(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00084420-asahibcv-000-2-thumb.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/db36fd76aeb9ce35cd5bf1e7af49784d6665c40f?source=rss",
           "author": null,
@@ -7541,26 +7591,6 @@
           "wordCount": 1696,
           "title": "所得税など合計１億５０００万円あまりを脱税した罪で起訴された男を国の補助金１億円をだまし取った罪で再逮捕　男は府内でプラスチックフィルム加工業「大阪シール」などを経営か　大阪地検特捜部(ABCニュース)",
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00083908-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/8975a7ce46f2f47c7cc439dbce093f7f072e61d6?source=rss",
-          "author": null,
-          "description": "大阪大学医学部付属病院は１日、肺に袋状の異常な組織が生じる重い病気と診断された赤ちゃんについて、へその緒を切らずに母体とつながったまま手術したと発表しました。大阪大学が「免疫制御療法センター」を設立へ",
-          "link": "https://news.yahoo.co.jp/articles/8975a7ce46f2f47c7cc439dbce093f7f072e61d6?source=rss",
-          "publishedOn": "2026-12-01T21:30:00.000Z",
-          "wordCount": 1680,
-          "title": "大阪大学医学部付属病院が国内で初めてへその緒がつながった状態のまま赤ちゃんの手術に成功　肺の異常な組織を切除し母親も退院(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00083906-asahibcv-000-1-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/1a5fad10de4cf08dd44e6576012ac5006b40d834?source=rss",
-          "author": null,
-          "description": "２日未明、堺市の集合住宅で火事があり、消防によりますと２人が死亡、３人がけがをしました。 警察と消防は朝から現場を捜索し、他にもけが人がいないか調べる方針です。【詳報】辺野古沖転覆事故 同志社国際高校",
-          "link": "https://news.yahoo.co.jp/articles/1a5fad10de4cf08dd44e6576012ac5006b40d834?source=rss",
-          "publishedOn": "2026-12-01T20:30:43.000Z",
-          "wordCount": 1678,
-          "title": "【速報】大阪府堺市の木造２階建て集合住宅が全焼する火事　消防の情報で２人が死亡３人がけがとの情報も　警察・消防がほかにもけが人いないか捜索予定(ABCニュース)",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00083907-asahibcv-000-6-view.jpg?exp=10800"
         }
       ]
     },
@@ -11272,16 +11302,6 @@
           "wordCount": 723,
           "title": "「iPhone 18」標準モデルは廉価版「18e」と中身がほぼ同じ？製造工程の一部が共通化の噂",
           "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/12/b27e5b5bec1d5b4c9823623ba222c311.jpg"
-        },
-        {
-          "id": "https://gadget.phileweb.com/?p=135496",
-          "author": "リンクマン",
-          "description": "安心して使えることが何よりも大事 SDカードを選ぶとき、何を基準にしているだろうか。筆者の場合、まず気にするのは速度でも価格でもなく、信頼性だ。 筆者は「Gadgetouch（ガジェタッチ）」というテックメディアを運営しており、YouTubeの番組やレビュー動画を自分で作っている。取材や収録は、その […]",
-          "link": "https://gadget.phileweb.com/post-135496/",
-          "publishedOn": "2026-12-01T21:30:00.000Z",
-          "wordCount": 737,
-          "title": "映像クリエイターが選ぶべき“信頼”。LexarのV60／UHS-II対応SDXCカードを検証した",
-          "imageUrl": "https://gadget.phileweb.com/wp-content/uploads/2026/10/633862bcd6cb98b1bb85a757c2a4285b.jpg"
         }
       ]
     },
@@ -11290,6 +11310,26 @@
       "feedUrl": "https://www.2nn.jp/rss/dqnplus.rdf",
       "siteUrl": "http://www.2nn.jp/dqnplus/",
       "articles": [
+        {
+          "id": "http://www.2nn.jp/dqnplus/1798696172/",
+          "author": "牛乳トースト ★",
+          "description": "毎年恒例の『年末ジャンボ宝くじ』(第1134回全国自治宝くじ)、『年末ジャンボミニ』(第1135回全国自治宝くじ)の抽せん会が2026年12月31日に東京オペラシティで行われ、当せん番号が決まった。抽せんは、数字が書かれ...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1798696172/",
+          "link": "http://www.2nn.jp/dqnplus/1798696172/",
+          "publishedOn": "2026-12-31T05:49:32.000Z",
+          "wordCount": 1581,
+          "title": "【宝くじ】『年末ジャンボ宝くじ』抽せん会、ハプニングの嵐 超異例の風車板交換が2回も発生",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1798696172.jpg"
+        },
+        {
+          "id": "http://www.2nn.jp/dqnplus/1798693783/",
+          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
+          "description": "こたつぽかぽか、漁船クルーズ快適　　指宿・山川の「歳の市」で初実施…20分かけて港の町並みや巻き網漁船など見物2026/12/30 17:00\n指宿市の山川町漁協水揚げ場などで29日、年末恒例の「山川ふるさと歳の市」があ...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1798693783/",
+          "link": "http://www.2nn.jp/dqnplus/1798693783/",
+          "publishedOn": "2026-12-31T05:09:43.000Z",
+          "wordCount": 1536,
+          "title": "【こたつ記事】こたつぽかぽか、漁船クルーズ快適  指宿・山川の「歳の市」で初実施…20分かけて港の町並みや巻き網漁船など見物",
+          "imageUrl": "http://www.2nn.jp/img/dqnplus/1798693783.jpg"
+        },
         {
           "id": "http://www.2nn.jp/dqnplus/1798671518/",
           "author": "牛乳トースト ★",
@@ -12739,16 +12779,6 @@
           "wordCount": 1558,
           "title": "柳沢慎吾に続く中山秀征のバカバカしい伝統芸「ネカチモのエーイーのエルモミーゴ、贅沢すぎてクリビツテンギョ」",
           "imageUrl": "http://www.2nn.jp/img/dqnplus/1796181850.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796137279/",
-          "author": "朝一から閉店までφ ★",
-          "description": "2026年12月1日 20時09分\n大久保貴裕\n小沢一郎・前衆院議員が新たな政党の立ち上げを検討している。1日には記者団の取材に、立憲民主党や民主改革の会について「このままではダメ。どうしようもない」と批判し、「明...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796137279/",
-          "link": "http://www.2nn.jp/dqnplus/1796137279/",
-          "publishedOn": "2026-12-01T15:01:19.000Z",
-          "wordCount": 1639,
-          "title": "「政界の壊し屋」小沢一郎氏、新党立ち上げるか「今月中に結論出す」",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796137279.jpg"
         }
       ]
     },
@@ -13221,6 +13251,26 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=324551",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、セブンイレブンの新商品「浜田カレー」を世界一詳しく調査しました。   【セブンイレブン】浜田カレー（芸能人格付けチェ […]\n投稿 【セブンイレブン】浜田カレー（芸能人格付けチェック）【新作コンビニ弁当】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/711sej-hamada-curry",
+          "publishedOn": "2026-12-31T06:50:40.000Z",
+          "wordCount": 1956,
+          "title": "【セブンイレブン】浜田カレー（芸能人格付けチェック）【新作コンビニ弁当】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/08da069b721688883d9035977d4dea04.jpg"
+        },
+        {
+          "id": "https://foodfighter.jp/?p=324514",
+          "author": "foodfighter",
+          "description": "毎日、デカ盛り、大盛り、おかわり自由、食べ放題のお店を探しています。   今回は、新メニュー、”みんなの食卓でありたい。”安全・安心にこだわった牛めしが食べられる牛丼チェーン「松屋」へ進撃しました […]\n投稿 【松屋】MEGA牛ビビン丼（メガ盛り）【新メニュー】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/matsuya-2026-1231",
+          "publishedOn": "2026-12-31T04:26:40.000Z",
+          "wordCount": 1987,
+          "title": "【松屋】MEGA牛ビビン丼（メガ盛り）【新メニュー】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/298c624ada55573cd559e6248cefc309.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=324484",
           "author": "foodfighter",
@@ -13840,16 +13890,6 @@
           "wordCount": 1916,
           "title": "【セブンイレブン】日清の飲むどん兵衛 出汁缶（だしスープ）【新作ドリンク】",
           "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/941acd2e4d8f479f0d7488804208446a.jpg"
-        },
-        {
-          "id": "https://foodfighter.jp/?p=322836",
-          "author": "foodfighter",
-          "description": "毎日、デカ盛り、大盛り、おかわり自由、食べ放題のお店を探しています。   今回は、期間限定メニュー、日本で最も有名なハンバーガーチェーン「マクドナルド」へ進撃しました。   【マクドナル […]\n投稿 【マクドナルド】とろ～り3種のチーズのビーフシチューパイ【新メニュー】 は 進撃のグルメ に最初に表示されました。",
-          "link": "https://foodfighter.jp/mcdonalds-beef-stew-pie-2026",
-          "publishedOn": "2026-12-01T21:55:19.000Z",
-          "wordCount": 1917,
-          "title": "【マクドナルド】とろ～り3種のチーズのビーフシチューパイ【新メニュー】",
-          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/7a2b449adcef6e948e7ead68f3f2abc7.jpg"
         }
       ]
     },
@@ -13858,6 +13898,66 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/column/animehack_editors/128203/",
+          "author": null,
+          "description": "2026年も間もなく終わりを迎えます。本記事では、アニメハックで毎週水曜に掲載している「今期アニメランキング」を振り返り、26年の各クールにどんなアニメが注目を集めたのかを振り返ります。 「今期...",
+          "link": "https://anime.eiga.com/news/column/animehack_editors/128203/",
+          "publishedOn": "2026-12-31T10:00:00.000Z",
+          "wordCount": 823,
+          "title": "【2026年・今期アニメランキング振り返り】「転スラ」第4期が2クール連続で首位独走　続編シリーズの一強状態が続く",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128208/",
+          "author": null,
+          "description": "井澤詩織の声優デビュー20周年を記念して制作された2nd写真集が、井澤の誕生日である2027年2月1日に発売される。 同写真集は、タイを舞台に、民族衣装、水着やランジェリーなどさまざまな衣装の撮...",
+          "link": "https://anime.eiga.com/news/128208/",
+          "publishedOn": "2026-12-31T09:00:00.000Z",
+          "wordCount": 781,
+          "title": "井澤詩織、水着やランジェリーカット挑戦の最新写真集が27年2月1日発売【先行カット多数掲載】",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/128240/",
+          "author": null,
+          "description": "映画「ゴジラ－0.0」の入場特典第3弾が発表され、2027年1月1日より、劇中に登場する“あの新聞記事”の一部を再現した「新春特別号外」の配布が決定した。配布部数は「全国合計50万部」となってい...",
+          "link": "https://anime.eiga.com/news/128240/",
+          "publishedOn": "2026-12-31T04:00:00.000Z",
+          "wordCount": 732,
+          "title": "【明日から配布】「ゴジラ－0.0」入場特典第3弾は新春特別号外、1月1日より配布　劇中に登場した“あの新聞”を再現",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
+        {
+          "id": "https://anime.eiga.com/news/column/sudo_business/128145/",
+          "author": null,
+          "description": "今回は、毎年恒例のアニメビジネスの10大ニュース。コロナ禍から始まった2020年代は、アニメビジネスの立ち位置や仕組みも大きく変化した。しかし、2026年は特定の大きな出来事よりもトレンドの変化...",
+          "link": "https://anime.eiga.com/news/column/sudo_business/128145/",
+          "publishedOn": "2026-12-31T03:00:00.000Z",
+          "wordCount": 833,
+          "title": "【数土直志の「月刊アニメビジネス」】2026年アニメビジネス10大ニュース　「映画ちいかわ」「超かぐや姫！」大ヒットから配信会社のアニメスタジオ買収まで",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128242/",
           "author": null,
@@ -17421,6 +17521,56 @@
       "siteUrl": "https://ln-news.com",
       "articles": [
         {
+          "id": "https://ln-news.com/articles/127626",
+          "author": null,
+          "description": "電撃文庫発のアニメ『姫騎士様のヒモ』第1話「減らず口（ワイズクラック）」のあ...",
+          "link": "https://ln-news.com/articles/127626",
+          "publishedOn": "2026-12-31T10:00:00.000Z",
+          "wordCount": 270,
+          "title": "アニメ『姫騎士様のヒモ』第1話「減らず口（ワイズクラック）」のあらすじ＆先行カット解禁",
+          "imageUrl": "https://assets.ln-news.com/images/medias/e3e36cb56329494b87c4fff79c33adaa.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127615",
+          "author": null,
+          "description": "ダッシュエックス文庫刊『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出...",
+          "link": "https://ln-news.com/articles/127615",
+          "publishedOn": "2026-12-31T08:30:00.000Z",
+          "wordCount": 234,
+          "title": "『悪喰の最強魔獣使い ～兄のせいで『加護なしの無能は出て行け！』と実家を追放されたけど、最強の力が覚醒したので無双する～』のコミカライズ連載が開始",
+          "imageUrl": "https://assets.ln-news.com/images/medias/b55cdf6d2fa341f88710ccff561a2401.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127474",
+          "author": null,
+          "description": "HJ文庫発のアニメ『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の...",
+          "link": "https://ln-news.com/articles/127474",
+          "publishedOn": "2026-12-31T07:00:00.000Z",
+          "wordCount": 263,
+          "title": "『凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録』のオンラインくじが登場　アニメビジュアルなどを使用したオリジナルグッズがラインナップ",
+          "imageUrl": "https://assets.ln-news.com/images/medias/2539f36a0d824ecaa8bb6b70a9ecfc2f.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127624",
+          "author": null,
+          "description": "アース・スターノベル発のアニメ『転生した大聖女は、聖女であることをひた隠す』...",
+          "link": "https://ln-news.com/articles/127624",
+          "publishedOn": "2026-12-31T05:30:00.000Z",
+          "wordCount": 264,
+          "title": "アニメ『転生した大聖女は、聖女であることをひた隠す』第2期制作決定　豪華メインキャストが出演するスペシャルイベントの開催も",
+          "imageUrl": "https://assets.ln-news.com/images/medias/05165398cc0a4d419ef3a687044d5bcb.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127613",
+          "author": null,
+          "description": "MF文庫Jの新文芸単行本『崩壊世界の魔法杖職人』より、「このライトノベルがす...",
+          "link": "https://ln-news.com/articles/127613",
+          "publishedOn": "2026-12-31T04:00:00.000Z",
+          "wordCount": 241,
+          "title": "『崩壊世界の魔法杖職人』の「このラノ2027」単行本・ノベルズ部門第1位を記念したPVが公開　JR秋葉原駅では大型パノラマ広告も掲出中",
+          "imageUrl": "https://assets.ln-news.com/images/medias/3dad37110cd5430981bee9c1ca65b85f.jpg"
+        },
+        {
           "id": "https://ln-news.com/articles/127611",
           "author": null,
           "description": "2026年12月28日に発売されたヒーロー文庫12月刊行のラインナップ2冊の...",
@@ -19939,16 +20089,6 @@
           "wordCount": 244,
           "title": "『わたしが恋人になれるわけないじゃん、ムリムリ！（※ムリじゃなかった!?）』水着姿の瀬名紫陽花のノンスケールフィギュアが2027年6月発売",
           "imageUrl": "https://assets.ln-news.com/images/medias/2e1a50c3a0a8480abf180ce67ca5f672.jpg"
-        },
-        {
-          "id": "https://ln-news.com/articles/127328",
-          "author": null,
-          "description": "ビーンズ文庫刊『高慢悪女の品位 最強騎士のトラウマも王子の未練もすべてわたく...",
-          "link": "https://ln-news.com/articles/127328",
-          "publishedOn": "2026-12-01T21:00:00.000Z",
-          "wordCount": 231,
-          "title": "『高慢悪女の品位 最強騎士のトラウマも王子の未練もすべてわたくしが叩き折ってみせますわ』のコミカライズ連載が開始",
-          "imageUrl": "https://assets.ln-news.com/images/medias/f878186ee9d14430ba4b58a17226a6ed.jpg"
         }
       ]
     },
@@ -20197,6 +20337,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRaaCxSF8nEpfG3ZHesXKxw",
       "siteUrl": "https://www.youtube.com/channel/UCRaaCxSF8nEpfG3ZHesXKxw",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=RnJpaxHsuO8",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=RnJpaxHsuO8",
+          "publishedOn": "2026-12-31T04:47:54.000Z",
+          "wordCount": null,
+          "title": "カウントダウンでたか子と一緒に年越しを迎える気分を味わえる動画【ジェラードン】",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=7hvL0pSz1EQ",
           "author": null,
@@ -20495,6 +20645,16 @@
       "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfZs4ufKQCJfTLjFEtiZgAA",
       "siteUrl": "https://www.youtube.com/channel/UCfZs4ufKQCJfTLjFEtiZgAA",
       "articles": [
+        {
+          "id": "https://www.youtube.com/watch?v=KtJHRXREZb0",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=KtJHRXREZb0",
+          "publishedOn": "2026-12-31T08:27:56.000Z",
+          "wordCount": null,
+          "title": "さいごのどうが　みにら",
+          "imageUrl": null
+        },
         {
           "id": "https://www.youtube.com/watch?v=tO06Y4wQbKg",
           "author": null,
