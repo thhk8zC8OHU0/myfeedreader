@@ -6,6 +6,16 @@
       "siteUrl": "https://www.4gamer.net/",
       "articles": [
         {
+          "id": "https://www.4gamer.net/games/945/G094545/20261228017/",
+          "author": null,
+          "description": "Switch2「ファイアーエムブレム万紫千紅」の感想を語る。1週間で100時間遊んだゲームは人生初かもしれない。クリアは約3週間で計218時間。なお，本稿は“クリアした人にだけ”向けるので，未クリア者はよせ行くなバッカニア。",
+          "link": "https://www.4gamer.net/games/945/G094545/20261228017/",
+          "publishedOn": "2027-01-02T03:00:00.000Z",
+          "wordCount": 8852,
+          "title": "「ファイアーエムブレム 万紫千紅」の感想。私はたぶん，このゲームがけっこう嫌いだが，かなり大好きだ",
+          "imageUrl": "https://www.4gamer.net/games/945/G094545/20261228017/SS/001.jpg"
+        },
+        {
           "id": "https://www.4gamer.net/games/521/G052100/20261225063/",
           "author": null,
           "description": "PSO2 ニュージェネシス ver.2 PSO2 ニュージェネシス ver.2 PSO2 ニュージェネシス ver.2   配信元 セガ 配信日 2027/01/01     『PSO2 ニュージェネ…",
@@ -2364,16 +2374,6 @@
           "wordCount": 8647,
           "title": "ショップ経営＆アクションアドベンチャー「アコルニア：ミラーワールド」，Switch2版とPS5版の発売日が2027年3月4日に決定",
           "imageUrl": "https://www.4gamer.net/games/056/G105630/20261203046/SS/009.jpg"
-        },
-        {
-          "id": "https://www.4gamer.net/games/527/G052700/20261204003/",
-          "author": null,
-          "description": "アークシステムワークスは本日（2026年12月4日），対戦格闘ゲーム「GUILTYGEAR‐STRIVE‐」について，12月11日にアメリカで開催される「TheGameAwards2026」で新プレイアブルゲストキャラクターを発表予定であることを明らかにした。",
-          "link": "https://www.4gamer.net/games/527/G052700/20261204003/",
-          "publishedOn": "2026-12-03T16:55:17.000Z",
-          "wordCount": 8708,
-          "title": "「GUILTY GEAR ‐STRIVE‐」，次のゲストキャラクターを12月11日の「The Game Awards 2026」で発表予定",
-          "imageUrl": "https://www.4gamer.net/games/527/G052700/20261204003/SS/001.jpg"
         }
       ]
     },
@@ -2382,6 +2382,36 @@
       "feedUrl": "https://news.yahoo.co.jp/rss/media/asahibc/all.xml",
       "siteUrl": "https://news.yahoo.co.jp/media/asahibc?source=rss",
       "articles": [
+        {
+          "id": "https://news.yahoo.co.jp/articles/a0dd09d211f7a724cfab33554331a82844cdf5e9?source=rss",
+          "author": null,
+          "description": "阪神電鉄などによりますと２日午前９時半ごろ、兵庫県神戸市の高速神戸駅で発煙があり、一部区間で運転見合わせが続いています。ラウンドワンで男女１２人救急搬送 「粉っぽいもの吸って、のどの痛み」と通報 徳島",
+          "link": "https://news.yahoo.co.jp/articles/a0dd09d211f7a724cfab33554331a82844cdf5e9?source=rss",
+          "publishedOn": "2027-01-02T05:29:27.000Z",
+          "wordCount": 1657,
+          "title": "高速神戸駅で発煙　阪急線と阪神線などの一部区間で運転見合わせ続く(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00084437-asahibcv-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/83e47d0799f2defdf9124db113a8b21d5edc220c?source=rss",
+          "author": null,
+          "description": "京都の北野天満宮で、書道の上達を願って書き初めをする伝統行事「天満書」が行われています。２０２７年幕開けで初日の出や初詣 「周りの人を幸せに」新年の願い 北野天満宮の「天満書」は、学問の神様菅原道真が",
+          "link": "https://news.yahoo.co.jp/articles/83e47d0799f2defdf9124db113a8b21d5edc220c?source=rss",
+          "publishedOn": "2027-01-02T03:26:12.000Z",
+          "wordCount": 1616,
+          "title": "書道の上達願い書き初め　京都・北野天満宮で伝統の「天満書」(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00084436-asahibcv-000-2-thumb.jpg?exp=10800"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/20b347c0528b52eba53a19d7ce7a4231a4114f34?source=rss",
+          "author": null,
+          "description": "和歌山県田辺市で、今年一年の健康を願う恒例の新春初泳ぎがありました。 扇ヶ浜海岸で開かれた初泳ぎは、今年で１０１回目となる新年の恒例行事で、参加した１歳から７６歳までの約１４０人が勢いよく海に駆け込み",
+          "link": "https://news.yahoo.co.jp/articles/20b347c0528b52eba53a19d7ce7a4231a4114f34?source=rss",
+          "publishedOn": "2027-01-02T03:25:25.000Z",
+          "wordCount": 1641,
+          "title": "一年の健康願い…約１４０人が冬の海へ！　和歌山・田辺市で恒例「新春初泳ぎ」(ABCニュース)",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00084435-asahibcv-000-1-thumb.jpg?exp=10800"
+        },
         {
           "id": "https://news.yahoo.co.jp/articles/567b2bc05d8142f6dad2f7f5fb5b0d64f14a1c6f?source=rss",
           "author": null,
@@ -6889,6 +6919,46 @@
       "feedUrl": "https://feeds.bbci.co.uk/japanese/rss.xml",
       "siteUrl": "https://www.bbc.com/japanese",
       "articles": [
+        {
+          "id": "https://www.bbc.com/japanese/articles/cw4ggr70jne9o#0",
+          "author": null,
+          "description": "キューバ政府は1日、アメリカに昨年12月28日に攻撃された軍事施設で製造された空中・海上ドローンは、「防衛」目的のみを意図したものだったと主張し、自国のドローン計画を擁護した。一方、アメリカの情報当局者は、キューバのドローン計画の詳細を示し、キューバのドローンがアメリカにとって脅威になり得ると警告する文書を公開した。",
+          "link": "https://www.bbc.com/japanese/articles/cw4ggr70jne9o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2027-01-02T05:03:04.000Z",
+          "wordCount": 1554,
+          "title": "キューバ、アメリカが攻撃したドローンは「防衛」用と主張　米当局は脅威と評価",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/japanese/articles/cmx22exqp2wvo#0",
+          "author": null,
+          "description": "アメリカとイスラエルが1日、イランへの攻撃を再開した。イラン・メディアが現地時間2日未明、北東部マシュハドで3回の爆発があったと伝えた後、首都テヘランと中部イスファハンでも爆発の報告があった。トランプ米大統領は1日、アメリカが「ミサイルと航空機とドローン攻撃」をイランに対して実施したとソーシャルメディアで発表。イスラエル国防軍（IDF）は声明で、アメリカとの共同作戦を実施したと発表した。イランは、反撃したと発表した。",
+          "link": "https://www.bbc.com/japanese/articles/cmx22exqp2wvo?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2027-01-02T03:54:16.000Z",
+          "wordCount": 1616,
+          "title": "米・イスラエル、イラン攻撃を再開　核施設が標的とイラン報道",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/c6a4/live/47a99480-0646-11f2-ab06-e103654200b9.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/japanese/articles/cmy88d56l768o#0",
+          "author": null,
+          "description": "パレスチナ・ガザ地区の医療関係者によると、新年が明けて間もなく、ガザ地区でイスラエル軍の空爆と砲撃によりパレスチナ人20人が殺害された。",
+          "link": "https://www.bbc.com/japanese/articles/cmy88d56l768o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2027-01-02T03:31:56.000Z",
+          "wordCount": 1570,
+          "title": "イスラエル軍の攻撃でパレスチナ人20人が死亡、ガザ地区の医療関係者らが証言",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/japanese/articles/c6p9928jgn41o#0",
+          "author": null,
+          "description": "ウクライナとロシアの間で昨年12月30日に始まった48時間の停戦が、1日午後11時1分（日本時間2日午前6時1分）に終了した。双方とも相手側が停戦協定に数千回違反したと非難し合ったが、大規模な空爆は報告されなかった。",
+          "link": "https://www.bbc.com/japanese/articles/c6p9928jgn41o?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2027-01-02T03:09:13.000Z",
+          "wordCount": 1564,
+          "title": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
+        },
         {
           "id": "https://www.bbc.com/japanese/articles/cmreeqevlrgeo#0",
           "author": null,
@@ -11619,56 +11689,6 @@
           "wordCount": 1566,
           "title": "女子学生に対し、小太りの分際で「結婚したい、電話番号教えて」",
           "imageUrl": "http://www.2nn.jp/img/dqnplus/1796381146.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796311148/",
-          "author": "牛乳トースト ★",
-          "description": "自宅にあったシカの角で部下の男性を殴り重傷を負わせたとして、北海道警旭川東署は3日、東神楽町の運送業の男性(50)を逮捕した。「角で頭を1回たたいたが、十数回もたたいていない」と容疑を一部否認している。逮捕...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796311148/",
-          "link": "http://www.2nn.jp/dqnplus/1796311148/",
-          "publishedOn": "2026-12-03T15:19:08.000Z",
-          "wordCount": 1526,
-          "title": "【北海道】シカの角で部下殴り重傷負わせたか 50歳を逮捕   旭川市",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796311148.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796310981/",
-          "author": "牛乳トースト ★",
-          "description": "自動車講習中に女性に睡眠薬を飲ませてわいせつな行為をしたとして、警視庁大崎署は不同意わいせつの疑いで、埼玉県日高市下鹿山の自営業、高野和久容疑者(52)を逮捕した。調べに対し、「具合が悪そうなので、ゆすっ...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796310981/",
-          "link": "http://www.2nn.jp/dqnplus/1796310981/",
-          "publishedOn": "2026-12-03T15:16:21.000Z",
-          "wordCount": 1667,
-          "title": "【東京】ペーパードライバー講習で女性に睡眠薬飲ませわいせつ容疑、自営業の男を逮捕 警視庁",
-          "imageUrl": "http://www.2nn.jp/img/og/default.png"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796308772/",
-          "author": "牛乳トースト ★",
-          "description": "去年1月、福岡県八女市でスポーツカーが道路脇の電柱に衝突し3人が死傷した事故で、警察は3日、車を運転していた男を危険運転致死傷の疑いで逮捕しました。逮捕されたのは、福岡県八女市黒木町の無職・東大和(ひがし...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796308772/",
-          "link": "http://www.2nn.jp/dqnplus/1796308772/",
-          "publishedOn": "2026-12-03T14:39:32.000Z",
-          "wordCount": 1563,
-          "title": "【福岡】“時速約179キロ”でスポーツカーを運転し…衝突炎上事故で3人死傷 東大和容疑者を逮捕 八女市",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796308772.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796303911/",
-          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
-          "description": "チン・ヴィエット・フン大臣は、バヌアツの首相と会談し、農業協力の促進について協議した。チン・ヴィエット・フン大臣は、バヌアツのジョサム・ナパット首相と会談し、農業、農産物貿易、技術移転、海洋経済におけ...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796303911/",
-          "link": "http://www.2nn.jp/dqnplus/1796303911/",
-          "publishedOn": "2026-12-03T13:18:31.000Z",
-          "wordCount": 1524,
-          "title": "チン・ヴィエット・フン大臣は、バヌアツの首相と会談し、農業協力の促進について協議した。",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796303911.jpg"
-        },
-        {
-          "id": "http://www.2nn.jp/dqnplus/1796303171/",
-          "author": "◆u4IbeIQ07Y 武者小路バヌアツ ★",
-          "description": "(大阪)堺市北区百舌鳥陵南町3丁付近で声かけ　11月30日\n2026/12/01\n大阪府警によると、11月30日午後10時頃、堺市北区百舌鳥陵南町3丁付近の路上で、男性への声かけが発生しました。(実行者の特徴:男性、60歳位、黒色...\nhttps://egg.5ch.io/test/read.cgi/dqnplus/1796303171/",
-          "link": "http://www.2nn.jp/dqnplus/1796303171/",
-          "publishedOn": "2026-12-03T13:06:11.000Z",
-          "wordCount": 1527,
-          "title": "「おい、見たぞ、お前、スパイやろ、黒の組織やろ」",
-          "imageUrl": "http://www.2nn.jp/img/dqnplus/1796303171.jpg"
         }
       ]
     },
@@ -11677,6 +11697,16 @@
       "feedUrl": "https://atsugi-lab.com/feed",
       "siteUrl": "https://atsugi-lab.com",
       "articles": [
+        {
+          "id": "https://atsugi-lab.com/?p=64509",
+          "author": "田原",
+          "description": "こんにちは、タハラ＠あつらぼです。 年明けましたね～！ 2027年も厚木の気になる情報をたくさんお届けしてまいりますので、今年もどうぞよろしくお願いいたします♪ さて今回は、新年恒例のイベント「消防出初め式」のお知らせです！ 毎年楽しみにさ…",
+          "link": "https://atsugi-lab.com/event-dezomeshiki-atsugi2027/",
+          "publishedOn": "2027-01-02T02:45:39.000Z",
+          "wordCount": 822,
+          "title": "【イベント】今年は会場が変更に！「令和9年厚木市消防出初め式」1月10日開催。迫力ある一斉放水や消防車両の行進も！［神奈川県消防学校］",
+          "imageUrl": "https://atsugi-lab.com/wp-content/uploads/2027/01/dezomeshiki2027.jpg"
+        },
         {
           "id": "https://atsugi-lab.com/?p=64351",
           "author": "田原",
@@ -12123,16 +12153,6 @@
           "wordCount": 4066,
           "title": "We Need Your Help",
           "imageUrl": null
-        },
-        {
-          "id": "https://image-sensors-world.blogspot.com/2026/12/issw-2027-final-call-for-papers.html",
-          "author": null,
-          "description": "A reminder for readers of Image Sensors World from Andreas Suess, Technical Program Chair of the 2027 International Image Sensor Workshop, to submit abstracts for the meeting by December 10, 2026.\n\nFINAL CALL FOR PAPERS \nABSTRACTS DUE Dec 10, 2026 \n\n\n2027 International Image Sensor\nWorkshop\nThe Westin Resort & Spa,\nWhistler, BC, Canada\n June 13-17, 2027\nThe 2027 International Image Sensor Workshop (IISW) provides\na biennial opportunity to present innovative work in the area of solid-state\nimage sensors and share new results with the image sensor community. The event\nis intended for image sensor technologists; in order to encourage attendee interaction\nand a shared experience, attendance is limited, with strong acceptance\npreference given to workshop presenters. As is its tradition, the 202…",
-          "link": "https://image-sensors-world.blogspot.com/2026/12/issw-2027-final-call-for-papers.html",
-          "publishedOn": "2026-12-03T17:22:47.505Z",
-          "wordCount": 4476,
-          "title": "IISW 2027 Final Call for Papers",
-          "imageUrl": null
         }
       ]
     },
@@ -12141,6 +12161,16 @@
       "feedUrl": "https://foodfighter.jp/feed",
       "siteUrl": "https://foodfighter.jp/",
       "articles": [
+        {
+          "id": "https://foodfighter.jp/?p=324684",
+          "author": "foodfighter",
+          "description": "毎日、コンビニ、チェーン店の最新グルメを紹介しています。   今回は、セブンイレブンの新商品「浜田酢豚＆チャーハン」を世界一詳しく調査しました。   【セブンイレブン】浜田酢豚＆チャーハ […]\n投稿 【セブンイレブン】浜田酢豚＆チャーハン（芸能人格付けチェック）【新作コンビニ弁当】 は 進撃のグルメ に最初に表示されました。",
+          "link": "https://foodfighter.jp/711sej-hamada-chahan",
+          "publishedOn": "2027-01-02T03:23:59.000Z",
+          "wordCount": 1957,
+          "title": "【セブンイレブン】浜田酢豚＆チャーハン（芸能人格付けチェック）【新作コンビニ弁当】",
+          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2027/01/b181621cfb9a4162ce1a61a76cd56403.jpg"
+        },
         {
           "id": "https://foodfighter.jp/?p=324659",
           "author": "foodfighter",
@@ -12770,16 +12800,6 @@
           "wordCount": 1946,
           "title": "【ほっともっと】カニクリームコロッケ弁当・ごはん大盛り【新メニュー】",
           "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/3a961552e92a70491e6677e592bdbfdf.jpg"
-        },
-        {
-          "id": "https://foodfighter.jp/?p=322970",
-          "author": "foodfighter",
-          "description": "毎日、チェーン店の新メニュー、コンビニ新商品（スイーツ・アイス・弁当など）を探しています。   今回は、新メニュー、いつも同じ味のコーヒーを楽しめる有名人気喫茶店チェーン「珈琲所 コメダ珈琲店」へ […]\n投稿 【コメダ珈琲店】おぐらミニバーガー バナナホイップ＆ミルク【期間限定メニュー】 は 進撃のグルメ に最初に表示されました。",
-          "link": "https://foodfighter.jp/komeda-mini-burger-ogura",
-          "publishedOn": "2026-12-03T14:59:19.000Z",
-          "wordCount": 2182,
-          "title": "【コメダ珈琲店】おぐらミニバーガー バナナホイップ＆ミルク【期間限定メニュー】",
-          "imageUrl": "https://foodfighter.jp/wp-content/uploads/2026/12/53d7f557bbb3e137898abc8e7843a938.jpg"
         }
       ]
     },
@@ -12788,6 +12808,21 @@
       "feedUrl": "https://anime.eiga.com/feed/news/rss.xml",
       "siteUrl": "https://anime.eiga.com/news/",
       "articles": [
+        {
+          "id": "https://anime.eiga.com/news/128202/",
+          "author": null,
+          "description": "テレビアニメ「つり球」の放送15周年を記念して、1月4日深夜12時30分からTOKYO MX、BS11で再放送がスタートする。 同作は、2012年にフジテレビのアニメ枠「ノイタミナ」で放送された...",
+          "link": "https://anime.eiga.com/news/128202/",
+          "publishedOn": "2027-01-02T03:00:00.000Z",
+          "wordCount": 754,
+          "title": "【放送15周年】中村健治×宇木敦哉「つり球」1月4日からTOKYO MX、BS11で再放送スタート",
+          "enclosure": {
+            "url": "https://media.eiga.com/images/movie/gallery.gif",
+            "type": "image/gif",
+            "length": ""
+          },
+          "imageUrl": "https://media.eiga.com/images/movie/gallery.gif"
+        },
         {
           "id": "https://anime.eiga.com/news/128181/",
           "author": null,
@@ -16321,6 +16356,36 @@
       "siteUrl": "https://ln-news.com",
       "articles": [
         {
+          "id": "https://ln-news.com/articles/127622",
+          "author": null,
+          "description": "ヒーロー文庫発の映画『劇場版 薬屋のひとりごと 亡妃の秘宝』より、らーめんと...",
+          "link": "https://ln-news.com/articles/127622",
+          "publishedOn": "2027-01-02T07:00:00.000Z",
+          "wordCount": 258,
+          "title": "映画『劇場版 薬屋のひとりごと 亡妃の秘宝』×「麺や虎鉄」のコラボキャンペーンが開催中",
+          "imageUrl": "https://assets.ln-news.com/images/medias/d4b07f8d81714e3194b059aa373862e3.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127631",
+          "author": null,
+          "description": "講談社BOX発のアニメ『＜物語＞シリーズ オフ＆モンスターシーズン』の続編制...",
+          "link": "https://ln-news.com/articles/127631",
+          "publishedOn": "2027-01-02T05:30:00.000Z",
+          "wordCount": 248,
+          "title": "アニメ『＜物語＞シリーズ オフ＆モンスターシーズン』続編制作決定　『宵物語 まよいスネイル』予告映像公開",
+          "imageUrl": "https://assets.ln-news.com/images/medias/fd030c4f3b0b40e38867a0e8b6b55426.jpg"
+        },
+        {
+          "id": "https://ln-news.com/articles/127386",
+          "author": null,
+          "description": "ファンタジア文庫刊『ハイスクールD×D』より、オリジナルグッズが手に入る「【...",
+          "link": "https://ln-news.com/articles/127386",
+          "publishedOn": "2027-01-02T04:00:00.000Z",
+          "wordCount": 252,
+          "title": "『ハイスクールD×D』姫島朱乃にフォーカスをあてたオンラインくじが再登場　2024年に発売されたオンラインくじが再販に",
+          "imageUrl": "https://assets.ln-news.com/images/medias/ecfa7d97f87d4f9b8d4f299f1e492c22.jpg"
+        },
+        {
           "id": "https://ln-news.com/articles/127607",
           "author": null,
           "description": "MF文庫J刊『死亡遊戯で飯を食う。』の本編完結を記念したPVが公開された。本...",
@@ -19710,16 +19775,6 @@
           "wordCount": 2756,
           "title": "東京湾夜景クルーズに行ってきました",
           "imageUrl": "https://logipara.com/wp/wp-content/uploads/2026/12/image.png"
-        },
-        {
-          "id": "https://logipara.com/?p=13764",
-          "author": "watanabe@logipara.com",
-          "description": "朝の占いコーナーを見ていたら、 　 「1位はうお座のあなた！ラッキーアイテムはビンタ！」 　 って書いてあって、いやビンタがラッキーアイテムって……。まあ人によってはご褒美的な？そういう人も？いるかもしれないけど？？ 　 […]",
-          "link": "https://logipara.com/diary-text/2026-12-04/",
-          "publishedOn": "2026-12-03T13:25:29.000Z",
-          "wordCount": 2755,
-          "title": "ある種の人にはラッキーなのかもしれない",
-          "imageUrl": "https://logipara.com/wp/wp-content/uploads/2018/10/ろじキノコ-01.png"
         }
       ]
     },
